@@ -1,313 +1,308 @@
 {
- "issue_no": 48,
- "tagline": "ไทยเตรียมแบนส่งออกสารถลุงแร่ แก้มลพิษแม่น้ำ · เนทันยาฮูนั่งคุยตั้งรัฐบาลกับไอเซนคอต · เพลง Italiana ฮิต TikTok ไทย",
+ "issue_no": 49,
+ "tagline": "ไทยเริ่มห้ามส่งออกสารเคมีถลุงแร่วันนี้ · สเปนฝ่ายขวากลางนำเลือกตั้ง · Whoscall 'ไหว้ล่ะ โหลดเถอะ' ปังเกือบ 22 ล้านวิว",
  "thailand": [
   {
    "lead": true,
-   "title": "Thailand plans to ban exports of ore-smelting chemicals",
-   "th": "นายกฯ อนุทินเผยไทยเตรียมห้ามส่งออกสารเคมีที่ใช้ถลุงแร่ และหยุดซื้อผลผลิตเกษตรที่เชื่อมโยงกับการเผา เพื่อแก้มลพิษข้ามแดน กระทรวงกลาโหมจะดูแลการห้ามส่งออกตั้งแต่วันจันทร์ ท่ามกลางความกังวลเรื่องสารปนเปื้อนในแม่น้ำกก รวก และสาย",
-   "en": "The move targets mining pollution flowing into northern rivers.",
+   "title": "Thailand's ban on mining-chemical exports starts today",
+   "th": "นายกฯ อนุทินเผยว่ากระทรวงกลาโหมจะออกคำสั่งห้ามส่งออกสารเคมีที่ใช้ในการทำเหมือง วันจันทร์นี้ (30 พ.ย.) โดยเล็งไปที่เหมืองแรร์เอิร์ธในเมียนมา ท่ามกลางความกังวลเรื่องแม่น้ำปนเปื้อนในภาคเหนือ",
+   "en": "The order targets rare earth mining linked to polluted northern rivers.",
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501"
+  },
+  {
+   "title": "Listed firms' profits up nearly 30% in nine months",
+   "th": "กำไรสุทธิของบริษัทจดทะเบียนใน SET ช่วง 9 เดือนแรกปี 2569 เพิ่มขึ้นเกือบ 30% เทียบปีก่อน แตะ 1.18 ล้านล้านบาท กลุ่มอุตสาหกรรมและบริการโตเด่น",
+   "en": "Industrial and service businesses led the growth.",
    "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3362899/govt-plans-chemical-export-ban-over-pollution"
+   "url": "https://www.bangkokpost.com/business/investment/3363499/listed-firms-profits-rise-nearly-30-over-9-months"
   },
   {
-   "title": "Immigration: no six-hour waits at Suvarnabhumi",
-   "th": "ตม.สุวรรณภูมิชี้แจงหลังมีคนบ่นในโซเชียลเรื่องคิวยาว ว่าเดือนที่ผ่านมาไม่พบกรณีรอตรวจหนังสือเดินทาง 6 ชั่วโมง ช่วงพีครอนานสุดราว 45 นาที ชาวต่างชาติที่เข้าไทยครั้งแรกต้องเก็บใบหน้าและลายนิ้วมือที่เคาน์เตอร์ก่อนใช้ประตูอัตโนมัติ",
-   "en": "Missing the TDAC arrival card also causes delays.",
+   "title": "BNPL apps may need a licence, with a 20,000-baht cap",
+   "th": "รัฐบาลเตรียมคุมบริการ 'ซื้อก่อนจ่ายทีหลัง' (BNPL) ตามร่างของ ธปท. ผู้ให้บริการบนแพลตฟอร์มดิจิทัลต้องมีใบอนุญาต วงเงินไม่เกิน 20,000 บาท ดอกเบี้ยไม่เกิน 15% ต่อปี เพื่อลดการก่อหนี้เกินตัว",
+   "en": "The rules aim to curb excessive consumer borrowing.",
+   "source": "GMT Eight",
+   "url": "https://gmteight.com/flash/detail/1561948"
+  },
+  {
+   "title": "Accused hornbill smuggler arrested in Bangkok",
+   "th": "ตำรวจจับชายชาวอินเดียวัย 36 ปี ผู้ต้องสงสัยเป็นหัวหน้าแก๊งลักลอบส่งนกชนหินออกนอกประเทศ ที่สำนักงานตรวจคนเข้าเมืองแจ้งวัฒนะ และพบว่าเปิดโรงแรมย่านนานาโดยผิดกฎหมายด้วย",
+   "en": "The arrest followed a seizure of the protected birds in India.",
    "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3363069/no-six-hour-airport-wait-immigration"
-  },
-  {
-   "title": "Record 71,435 runners at Amazing Thailand Marathon",
-   "th": "งานวิ่ง Amazing Thailand Marathon 2 วันในกรุงเทพฯ มีผู้สมัครทำสถิติ 71,435 คนจาก 92 ประเทศ แต่การปิดถนนก็ทำให้มีคนบ่นในโลกออนไลน์เรื่องรถติดและรายได้ที่หายไป",
-   "en": "A record crowd, and a lot of online complaints about traffic.",
-   "source": "Bangkok Post (via Magzter)",
-   "url": "https://www.magzter.com/en/TH/Bangkok-Post-Plc/Bangkok-Post/Newspaper/2603484"
-  },
-  {
-   "title": "Thailand aims to finish EU trade deal talks",
-   "th": "รัฐบาลเร่งเจรจา FTA ไทย-อียูให้จบภายในปลายปี 2026 เพื่อเปิดตลาดส่งออก พร้อมชั่งผลกระทบจากการเปิดตลาดให้ธุรกิจยุโรป",
-   "en": "Better access for Thai exports is the goal.",
-   "source": "Bangkok Post (via Magzter)",
-   "url": "https://www.magzter.com/en/TH/Bangkok-Post-Plc/Bangkok-Post/Newspaper/2603484"
+   "url": "https://www.bangkokpost.com/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office"
   }
  ],
  "world": [
   {
    "lead": true,
-   "title": "Netanyahu and Eisenkot meet for coalition talks",
-   "th": "เนทันยาฮูและกาดี ไอเซนคอต นัดคุยตั้งรัฐบาลเช้าวันนี้ (29 พ.ย.) ที่เฮิร์ซลิยา หลังเนทันยาฮูเสนอรัฐบาลเอกภาพแบบสลับกันเป็นนายกฯ โดยให้ไอเซนคอตเป็นก่อน เลือกตั้งปลาย ต.ค. ไม่มีฝ่ายไหนได้เสียงข้างมาก",
-   "en": "Israel's October election left no clear majority.",
+   "title": "Spain's centre-right on course to win most seats",
+   "th": "เลือกตั้งด่วนสเปน (29 พ.ย.) นับไป 26.3% พรรค PP ฝ่ายขวากลางคาดได้ 133 ที่นั่ง ถ้าจับมือพรรค Vox (48 ที่นั่ง) อาจได้เสียงข้างมาก ขณะที่พรรคสังคมนิยมของนายกฯ ซานเชซคาดได้ 114 ที่นั่ง",
+   "en": "A PP-Vox deal would bring the far right into government.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
   },
   {
-   "title": "UK pensions department hit by cyber attack",
-   "th": "กระทรวงแรงงานและบำนาญอังกฤษ (DWP) ยืนยันว่าเหตุบริการล่มที่ตรวจพบ 26 พ.ย. เป็นการโจมตีทางไซเบอร์โดยเจตนา มีความพยายามเข้าถึงระบบโดยไม่ได้รับอนุญาต",
-   "en": "Cyber attacks keep rising worldwide.",
-   "source": "The Straits Times / Reuters",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026"
+   "title": "Israel approves pilot of Gaza stabilisation force",
+   "th": "คณะรัฐมนตรีอิสราเอลอนุมัติให้กองกำลังรักษาเสถียรภาพนานาชาติ (ISF) เข้ากาซาแบบนำร่อง โดยมีภารกิจเดียวคือปลดอาวุธฮามาส",
+   "en": "The force is part of the October 2025 ceasefire deal.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
   },
   {
-   "title": "Trump family's crypto token WLFI halves in a day",
-   "th": "เหรียญ WLFI ของ World Liberty Financial ร่วงกว่าครึ่งใน 24 ชม. ต่ำกว่า 2 เซนต์ ลดลงราว 94% จากจุดสูงสุดปี 2025 ส่วน stablecoin USD1 หลุดไปถึง 94 เซนต์ชั่วครู่ก่อนฟื้น",
-   "en": "Its stablecoin briefly lost its dollar peg.",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026"
+   "title": "Duterte's trial begins in The Hague",
+   "th": "การพิจารณาคดีอดีตประธานาธิบดีฟิลิปปินส์ โรดริโก ดูเตอร์เต ที่กรุงเฮก เริ่มขึ้นแล้ว",
+   "en": "The case is heard at the International Criminal Court.",
+   "source": "SBS News",
+   "url": "https://www.sbs.com.au/news/podcast-episode/spain-votes-in-a-snap-election-morning-news-bulletin-30-november-2026/85xrsanp8"
   },
   {
-   "title": "Man United lose 4-0 to Brentford at home",
-   "th": "แมนยูแพ้เบรนท์ฟอร์ด 0-4 ที่โอลด์แทรฟฟอร์ด เกมเหย้าแรกของโปเช็ตติโน่ เบรนท์ฟอร์ดชนะที่นี่ครั้งแรกในรอบ 89 ปี โปเช็ตติโน่ยอมรับว่าทีมต้องสู้หนีตกชั้น",
-   "en": "Two Premier League games, two 4-0 defeats for Pochettino.",
+   "title": "Antonelli wins Qatar GP; Arsenal draw with City",
+   "th": "คิมิ อันโตเนลลี แชมป์โลก F1 คนใหม่วัย 20 ปี คว้าชัยกาตาร์ กรังด์ปรีซ์ ส่วนพรีเมียร์ลีก อาร์เซนอลเสมอแมนซิตี้ 2-2 จากประตูตีเสมอช่วงท้ายของทิมเบอร์",
+   "en": "Two big sports results from Sunday night.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
   }
  ],
  "social": [
   {
-   "title": "Thai TikTok's week was all Loy Krathong",
-   "th": "สัปดาห์ 19–25 พ.ย. #ลอยกระทง ขึ้นอันดับ 1 บน TikTok ไทย 277,371 โพสต์ 603.9 ล้านวิว ตามด้วย #gta6 #แมนยู #ลิเวอร์พูล และ #แดงเดือด",
-   "why": "เทศกาลไทยยังเป็นช่วงพีคที่สุดของ TikTok ควรวางคอนเทนต์ล่วงหน้าตามปฏิทินเทศกาล และฟุตบอลเป็นอีกมุมที่คนดูเยอะ",
-   "source": "TokConnect",
-   "url": "https://tokconnect.com/trends/thailand/"
+   "title": "Whoscall's 'ไหว้ล่ะ โหลดเถอะ' hits ~22M views in week one",
+   "th": "แคมเปญกันมิจฉาชีพของ Whoscall ร่วมกับ SOUR Bangkok ทำคลิปแยกตามภาษา อาชีพ และวิถีชีวิตของแต่ละพื้นที่ ภายใต้แนวคิด 'รับสายจริง ตัดสายโจร' ได้ยอดวิวรวมเกือบ 22 ล้านในสัปดาห์แรก",
+   "why": "การทำคอนเทนต์แบบโลคัลแยกพื้นที่ช่วยให้คนรู้สึกว่า 'นี่พูดกับเรา' ใช้กับแบรนด์ที่มีลูกค้าหลายกลุ่มได้",
+   "source": "Brand Inside",
+   "url": "https://brandinside.asia/whoscall-please-just-download-it-campaign-hits-nearly-22-million-views-in-one-week/"
   },
   {
-   "title": "'Italiana' Racing Remix is a Thai TikTok dance hit",
-   "th": "เพลง Italiana ของ Severina (ปี 2012) กลับมาไวรัลผ่านเวอร์ชัน Racing Remix สไตล์แดนซ์ไทยเร็วๆ มีคลิปเต้นพร้อมกันทั้งในโรงเรียนและยิม ไทยเป็นสัดส่วนราวครึ่งหนึ่งของคลิปที่ใช้เสียงนี้",
-   "why": "เสียงที่คนไทยเป็นเจ้าของเทรนด์ เหมาะกับคลิปทีมงานหรือแบรนด์เต้นตาม ถ้าทำต้องรีบก่อนกระแสตก",
-   "source": "Karlobag.eu",
-   "url": "https://karlobag.eu/en/entertainment/severina-s-2012-hit-italiana-goes-viral-again-as-racing-remix-spreads-across-tik-91klq/"
+   "title": "KFC Thailand launches its own manga, 'Dumb Luck'",
+   "th": "KFC ไทยทำมังงะต้นฉบับเรื่องแรก เล่าเรื่อง 'โชค' พนักงานดวงซวย LUCK -99 ที่กิน The Box Kaisen แล้วดวงพุ่ง +999999 พิมพ์หนังสือลิมิเต็ด 4,500 เล่ม",
+   "why": "แบรนด์อาหารกระโดดไปทำ 'ความบันเทิง' เอง เป็นไอเดียที่น่าเอามาคิดต่อกับคาแรกเตอร์เป็ดของ Duckling Sort",
+   "source": "Campaign Brief Asia",
+   "url": "https://campaignbriefasia.com/2026/11/19/kfc-thailand-blends-japanese-manga-and-thai-humour-in-debut-title-dumb-luck/"
   },
   {
-   "title": "LINE Labs adds scheduled messages",
-   "th": "LINE เปิดฟีเจอร์ตั้งเวลาส่งข้อความผ่าน LINE Labs ตั้งได้ตั้งแต่ 5 นาทีถึง 1 ปีล่วงหน้า ทั้งแชต 1:1 กลุ่ม และ Keep Memo สูงสุด 500 ข้อความต่อบัญชี",
-   "why": "ตั้งเวลาส่งงานหรือเตือนลูกค้า/ทีมในกลุ่ม LINE ได้ ไม่ต้องรอส่งนอกเวลางาน",
-   "source": "Rainmaker",
-   "url": "https://www.rainmaker.in.th/line-labs-let-you-schedule-your-messages/"
+   "title": "#GMMTVStarlympics2026 tops Thai X with ~3M posts",
+   "th": "เทรนด์ X ไทยช่วง 24 ชม. ล่าสุด #GMMTVStarlympics2026 นำราว 3 ล้านโพสต์ ตามด้วยคอนเสิร์ต Rebecca Runaway (~591K) และแฮชแท็กแฟนมีตที่ผูกกับแบรนด์อีกเพียบ เช่น CeraVe, Shopee",
+   "why": "แฮชแท็กแฟนด้อมพ่วงชื่อแบรนด์ยังเป็นสูตรดันเทรนด์ X ไทยที่แรงที่สุด ถ้าจะทำคอลแลบกับศิลปินต้องวางแฮชแท็กให้ชัด",
+   "source": "trends24.in",
+   "url": "https://trends24.in/thailand/"
   },
   {
-   "title": "YouTube lets creators set Shorts thumbnails on phones",
-   "th": "YouTube ให้ครีเอเตอร์ตั้งภาพปก Shorts เองได้จากมือถือแล้ว",
-   "why": "ปก Shorts ของแบรนด์ทำให้เข้า CI ได้ ควรเตรียมไฟล์ปกแนวตั้งไปพร้อมคลิปทุกครั้ง",
-   "source": "PPC Land",
-   "url": "https://ppc.land/youtube-lets-creators-add-shorts-thumbnails-from-their-phones/"
+   "title": "Brand clips dominate Thai TikTok's top views",
+   "th": "คลิปที่ยอดวิวสูงสุดในฟีดเทรนด์ TikTok ไทยรอบ 24 ชม. มีทั้งแบรนด์ @acneaid.th (209.1M วิว), @julaherbthailand (140.2M) และ @laysthailand (92.5M) ส่วน 'iPhone 5555' ของ @win.william_official ได้ 120.1M วิว 12.8M ไลก์",
+   "why": "ยอดวิวแอดสูงแต่ไลก์น้อย ส่วนคลิปครีเอเตอร์ได้ไลก์มากกว่าหลายเท่า ใช้ engagement rate วัดผลจริง ไม่ใช่แค่วิว",
+   "source": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/thailand"
   },
   {
-   "title": "Australia moves ahead with algorithm opt-out law",
-   "th": "รัฐบาลออสเตรเลียเดินหน้ากฎหมายให้ผู้ใช้เลือกปิดฟีดอัลกอริทึมบนโซเชียลได้",
-   "why": "ถ้าแนวคิดนี้แพร่หลาย การพึ่ง reach จากอัลกอริทึมจะลดลง คนที่กดติดตามเพจจริงจะสำคัญขึ้น",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/australian-government-moves-ahead-with-algorithm-opt-out-legislation/875698/"
+   "title": "X posts can now hold up to 20 photos and videos",
+   "th": "X อัปเดตเครื่องมือครีเอเตอร์เน้นวิดีโอแนวตั้ง มี editor ใหม่ อัดเป็นท่อน กรีนสกรีน แปลงแนวนอนเป็นแนวตั้ง แคปชันอัตโนมัติ และโพสต์เดียวใส่รูป/วิดีโอได้สูงสุด 20 ชิ้นแบบปัดดู",
+   "why": "เหมาะทำโพสต์รีแคปอีเวนต์หรือเบื้องหลังแบบยาวในโพสต์เดียว",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/"
+  },
+  {
+   "title": "Spotify Wrapped 2026 expected around Dec 2",
+   "th": "Spotify ยังไม่ประกาศวันเปิด Wrapped 2026 แต่จากรูปแบบปีก่อนๆ คาดว่าจะมาราววันพุธที่ 2 ธ.ค.",
+   "why": "ช่วง Wrapped คนแชร์สรุปปีเยอะมาก เตรียมเทมเพลต 'สรุปปี' ของแบรนด์ไว้เกาะกระแสได้เลย",
+   "source": "Official Charts",
+   "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
   }
  ],
  "lifestyle": {
-  "title": "Slow Sunday",
-  "body": "งานวิ่งจบแล้ว ถนนกลับมาปกติ วันอาทิตย์นี้ลองพักจอสักชั่วโมง แล้วออกไปเดินรับลมเย็นปลายพฤศจิกาฯ",
-  "note": "Have a gentle Sunday"
+  "title": "A gentle Monday",
+  "body": "วันจันทร์สิ้นเดือนแล้ว เริ่มวันช้าๆ ด้วยน้ำเปล่าหนึ่งแก้ว แล้วค่อยเลือกงานสำคัญที่สุดสักหนึ่งอย่าง ทำให้เสร็จก่อนเที่ยง",
+  "note": "Small steps, big week"
  },
  "word": {
-  "word": "contamination",
+  "word": "milestone",
   "pos": "n.",
-  "ipa": "/kənˌtæmɪˈneɪʃən/",
-  "th": "การปนเปื้อน",
-  "def": "the act of making something dirty or harmful by adding a bad substance.",
-  "ex": "The government is worried about contamination in northern rivers."
+  "ipa": "/ˈmaɪlstoʊn/",
+  "th": "หมุดหมายสำคัญ",
+  "def": "an important event or stage in someone's life or progress.",
+  "ex": "Finishing one chapter of your career is a real milestone."
  },
  "english": {
-  "title": "Asking a client about the timing",
+  "title": "Saying goodbye to the team",
   "dialogue": [
    [
     "Nadda",
-    "Shall I schedule the post for Monday morning?"
+    "Thank you all for everything. I learned so much here."
    ],
    [
-    "Client",
-    "Can you send it to the group at 9 a.m.?"
-   ],
-   [
-    "Nadda",
-    "Sure. LINE can schedule messages now."
-   ],
-   [
-    "Client",
-    "Great, so you don't have to be online."
+    "Colleague",
+    "We'll miss you! What's next for you?"
    ],
    [
     "Nadda",
-    "Exactly. I'll set it tonight."
+    "I'm focusing on my own brands for a while."
+   ],
+   [
+    "Colleague",
+    "That's exciting. Let's keep in touch."
+   ],
+   [
+    "Nadda",
+    "Definitely. Coffee soon?"
    ]
   ],
   "vocab": [
    [
-    "schedule",
-    "ตั้งเวลา"
+    "learned so much",
+    "ได้เรียนรู้เยอะมาก"
    ],
    [
-    "send it to",
-    "ส่งไปที่"
+    "what's next",
+    "ต่อไปจะทำอะไร"
    ],
    [
-    "be online",
-    "ออนไลน์อยู่"
+    "focus on",
+    "ทุ่มเทให้กับ"
    ],
    [
-    "set it",
-    "ตั้งค่าไว้"
+    "keep in touch",
+    "ติดต่อกันไว้นะ"
    ]
   ]
  },
  "know": [
   {
-   "title": "What is a stablecoin?",
-   "body": "สเตเบิลคอยน์คือเหรียญคริปโตที่ออกแบบให้ราคาคงที่ มักผูกกับ 1 ดอลลาร์สหรัฐ ถ้าราคาหลุดจาก 1 ดอลลาร์เรียกว่า 'หลุดหมุด' (depeg)"
+   "title": "What is BNPL?",
+   "body": "Buy Now, Pay Later คือบริการซื้อของก่อนแล้วผ่อนจ่ายทีหลังเป็นงวด สะดวกแต่ถ้าใช้หลายเจ้าพร้อมกันอาจหนี้พอกโดยไม่รู้ตัว"
   },
   {
-   "title": "What is a coalition government?",
-   "body": "รัฐบาลผสมคือรัฐบาลที่หลายพรรคมารวมกันเพราะไม่มีพรรคไหนได้ที่นั่งเกินครึ่งในสภาเอง"
+   "title": "What are rare earths?",
+   "body": "แรร์เอิร์ธคือกลุ่มธาตุ 17 ชนิดที่ใช้ทำแม่เหล็กในมือถือ รถไฟฟ้า และกังหันลม การถลุงต้องใช้สารเคมีมาก ถ้าจัดการไม่ดีจะปนเปื้อนแหล่งน้ำ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1947",
-   "text": "The UN General Assembly voted to approve a plan to partition Palestine."
+   "year": "1872",
+   "text": "The first international football match was played, between Scotland and England in Glasgow."
   },
   {
-   "year": "1972",
-   "text": "Atari released Pong, one of the first commercially successful video games."
+   "year": "1982",
+   "text": "Michael Jackson's album 'Thriller' was released."
   }
  ],
  "three_things": [
-  "Try LINE's scheduled message for a Monday reminder",
-  "Save one Thai trending sound for next week's ideas",
-  "Use the word 'contamination' in a sentence today"
+  "Save one local-language ad idea from the Whoscall campaign",
+  "Sketch a 'year in review' post template before Wrapped drops",
+  "Use the word 'milestone' in a sentence today"
  ],
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "weather": {
   "max": 33,
-  "min": 25,
-  "rain": 16,
+  "min": 26,
+  "rain": 68,
   "uv": 7,
-  "cond": "Overcast",
-  "humidity": 70,
+  "cond": "Drizzle",
+  "humidity": 73,
   "source": "Open-Meteo",
-  "fetched": "06:21"
+  "fetched": "06:22"
  },
  "wordsearch": {
   "grid": [
-   "LECAWONHJG",
-   "SCANTIKTOK",
-   "KRDANCEUMV",
-   "RYRWAGKFSH",
-   "IPOSHORTSI",
-   "VTOGYWVKIL",
-   "EOCBKOAUKI",
-   "RSUNDAYVFN",
-   "BNTBEFRBGE",
-   "PPRUNNERAN"
+   "HCKPODKKWK",
+   "TWHFOTLUCK",
+   "JLMONDAYNH",
+   "WTWJAMKDDD",
+   "TSWRFALURM",
+   "RPOMANGAFG",
+   "EAKFHPCBYG",
+   "NISLTRPJDI",
+   "DNOJTTPEKT",
+   "GRIVERUDDN"
   ],
   "words": [
    {
-    "word": "TIKTOK",
+    "word": "WRAPPED",
     "cells": [
      [
-      1,
-      4
-     ],
-     [
-      1,
-      5
-     ],
-     [
-      1,
-      6
-     ],
-     [
-      1,
-      7
-     ],
-     [
-      1,
-      8
-     ],
-     [
-      1,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "SHORTS",
-    "cells": [
-     [
-      4,
-      3
-     ],
-     [
-      4,
-      4
-     ],
-     [
-      4,
-      5
-     ],
-     [
-      4,
-      6
-     ],
-     [
-      4,
-      7
-     ],
-     [
-      4,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "RUNNER",
-    "cells": [
-     [
-      9,
+      3,
       2
      ],
      [
-      9,
+      4,
       3
      ],
      [
-      9,
+      5,
       4
      ],
      [
-      9,
+      6,
       5
      ],
      [
-      9,
+      7,
       6
      ],
      [
+      8,
+      7
+     ],
+     [
       9,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "MONDAY",
+    "cells": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
       7
      ]
     ]
    },
    {
-    "word": "CRYPTO",
+    "word": "MANGA",
     "cells": [
      [
-      1,
-      1
+      5,
+      3
      ],
      [
-      2,
-      1
+      5,
+      4
      ],
      [
-      3,
-      1
+      5,
+      5
      ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "SPAIN",
+    "cells": [
      [
       4,
       1
@@ -319,35 +314,39 @@
      [
       6,
       1
-     ]
-    ]
-   },
-   {
-    "word": "SUNDAY",
-    "cells": [
+     ],
      [
       7,
       1
      ],
      [
-      7,
-      2
+      8,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "TREND",
+    "cells": [
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
      ],
      [
       7,
-      3
+      0
      ],
      [
-      7,
-      4
-     ],
-     [
-      7,
-      5
-     ],
-     [
-      7,
-      6
+      8,
+      0
      ]
     ]
    },
@@ -355,69 +354,65 @@
     "word": "RIVER",
     "cells": [
      [
-      3,
-      0
+      9,
+      1
      ],
      [
-      4,
-      0
-     ],
-     [
-      5,
-      0
-     ],
-     [
-      6,
-      0
-     ],
-     [
-      7,
-      0
-     ]
-    ]
-   },
-   {
-    "word": "DANCE",
-    "cells": [
-     [
-      2,
+      9,
       2
      ],
      [
-      2,
+      9,
       3
      ],
      [
-      2,
+      9,
       4
      ],
      [
-      2,
+      9,
       5
-     ],
-     [
-      2,
-      6
      ]
     ]
    },
    {
-    "word": "LINE",
+    "word": "CARD",
     "cells": [
      [
-      5,
-      9
-     ],
-     [
       6,
-      9
+      6
      ],
      [
-      7,
-      9
+      5,
+      7
      ],
      [
-      8,
+      4,
+      8
+     ],
+     [
+      3,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "LUCK",
+    "cells": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
       9
      ]
     ]
@@ -427,102 +422,102 @@
  "sudoku": {
   "puzzle": [
    [
-    3,
-    0,
-    0,
-    0,
-    1,
-    2
-   ],
-   [
     6,
-    0,
-    0,
-    0,
-    0,
-    5
-   ],
-   [
-    4,
     0,
     0,
     1,
     2,
-    3
-   ],
-   [
-    1,
-    0,
-    3,
-    0,
-    0,
-    6
-   ],
-   [
-    0,
-    6,
-    0,
-    2,
-    0,
     4
    ],
    [
+    1,
+    2,
     0,
     0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   [
     4,
-    0,
     6,
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
     1
+   ],
+   [
+    0,
+    5,
+    1,
+    2,
+    4,
+    0
    ]
   ],
   "solution": [
    [
-    3,
-    4,
-    5,
     6,
+    3,
+    5,
+    1,
+    2,
+    4
+   ],
+   [
+    1,
+    2,
+    4,
+    6,
+    3,
+    5
+   ],
+   [
+    5,
+    1,
+    2,
+    4,
+    6,
+    3
+   ],
+   [
+    4,
+    6,
+    3,
+    5,
     1,
     2
    ],
    [
-    6,
-    1,
     2,
-    3,
     4,
-    5
-   ],
-   [
-    4,
-    5,
     6,
-    1,
-    2,
-    3
-   ],
-   [
-    1,
-    2,
     3,
-    4,
     5,
-    6
-   ],
-   [
-    5,
-    6,
-    1,
-    2,
-    3,
-    4
-   ],
-   [
-    2,
-    3,
-    4,
-    5,
-    6,
     1
+   ],
+   [
+    3,
+    5,
+    1,
+    2,
+    4,
+    6
    ]
   ]
  }

@@ -1,0 +1,201 @@
+{
+ "issue_no": 49,
+ "tagline": "ไทยเริ่มห้ามส่งออกสารเคมีถลุงแร่วันนี้ · สเปนฝ่ายขวากลางนำเลือกตั้ง · Whoscall 'ไหว้ล่ะ โหลดเถอะ' ปังเกือบ 22 ล้านวิว",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Thailand's ban on mining-chemical exports starts today",
+   "th": "นายกฯ อนุทินเผยว่ากระทรวงกลาโหมจะออกคำสั่งห้ามส่งออกสารเคมีที่ใช้ในการทำเหมือง วันจันทร์นี้ (30 พ.ย.) โดยเล็งไปที่เหมืองแรร์เอิร์ธในเมียนมา ท่ามกลางความกังวลเรื่องแม่น้ำปนเปื้อนในภาคเหนือ",
+   "en": "The order targets rare earth mining linked to polluted northern rivers.",
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501"
+  },
+  {
+   "title": "Listed firms' profits up nearly 30% in nine months",
+   "th": "กำไรสุทธิของบริษัทจดทะเบียนใน SET ช่วง 9 เดือนแรกปี 2569 เพิ่มขึ้นเกือบ 30% เทียบปีก่อน แตะ 1.18 ล้านล้านบาท กลุ่มอุตสาหกรรมและบริการโตเด่น",
+   "en": "Industrial and service businesses led the growth.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/business/investment/3363499/listed-firms-profits-rise-nearly-30-over-9-months"
+  },
+  {
+   "title": "BNPL apps may need a licence, with a 20,000-baht cap",
+   "th": "รัฐบาลเตรียมคุมบริการ 'ซื้อก่อนจ่ายทีหลัง' (BNPL) ตามร่างของ ธปท. ผู้ให้บริการบนแพลตฟอร์มดิจิทัลต้องมีใบอนุญาต วงเงินไม่เกิน 20,000 บาท ดอกเบี้ยไม่เกิน 15% ต่อปี เพื่อลดการก่อหนี้เกินตัว",
+   "en": "The rules aim to curb excessive consumer borrowing.",
+   "source": "GMT Eight",
+   "url": "https://gmteight.com/flash/detail/1561948"
+  },
+  {
+   "title": "Accused hornbill smuggler arrested in Bangkok",
+   "th": "ตำรวจจับชายชาวอินเดียวัย 36 ปี ผู้ต้องสงสัยเป็นหัวหน้าแก๊งลักลอบส่งนกชนหินออกนอกประเทศ ที่สำนักงานตรวจคนเข้าเมืองแจ้งวัฒนะ และพบว่าเปิดโรงแรมย่านนานาโดยผิดกฎหมายด้วย",
+   "en": "The arrest followed a seizure of the protected birds in India.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office"
+  }
+ ],
+ "world": [
+  {
+   "lead": true,
+   "title": "Spain's centre-right on course to win most seats",
+   "th": "เลือกตั้งด่วนสเปน (29 พ.ย.) นับไป 26.3% พรรค PP ฝ่ายขวากลางคาดได้ 133 ที่นั่ง ถ้าจับมือพรรค Vox (48 ที่นั่ง) อาจได้เสียงข้างมาก ขณะที่พรรคสังคมนิยมของนายกฯ ซานเชซคาดได้ 114 ที่นั่ง",
+   "en": "A PP-Vox deal would bring the far right into government.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
+  },
+  {
+   "title": "Israel approves pilot of Gaza stabilisation force",
+   "th": "คณะรัฐมนตรีอิสราเอลอนุมัติให้กองกำลังรักษาเสถียรภาพนานาชาติ (ISF) เข้ากาซาแบบนำร่อง โดยมีภารกิจเดียวคือปลดอาวุธฮามาส",
+   "en": "The force is part of the October 2025 ceasefire deal.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
+  },
+  {
+   "title": "Duterte's trial begins in The Hague",
+   "th": "การพิจารณาคดีอดีตประธานาธิบดีฟิลิปปินส์ โรดริโก ดูเตอร์เต ที่กรุงเฮก เริ่มขึ้นแล้ว",
+   "en": "The case is heard at the International Criminal Court.",
+   "source": "SBS News",
+   "url": "https://www.sbs.com.au/news/podcast-episode/spain-votes-in-a-snap-election-morning-news-bulletin-30-november-2026/85xrsanp8"
+  },
+  {
+   "title": "Antonelli wins Qatar GP; Arsenal draw with City",
+   "th": "คิมิ อันโตเนลลี แชมป์โลก F1 คนใหม่วัย 20 ปี คว้าชัยกาตาร์ กรังด์ปรีซ์ ส่วนพรีเมียร์ลีก อาร์เซนอลเสมอแมนซิตี้ 2-2 จากประตูตีเสมอช่วงท้ายของทิมเบอร์",
+   "en": "Two big sports results from Sunday night.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-30-2026"
+  }
+ ],
+ "social": [
+  {
+   "title": "Whoscall's 'ไหว้ล่ะ โหลดเถอะ' hits ~22M views in week one",
+   "th": "แคมเปญกันมิจฉาชีพของ Whoscall ร่วมกับ SOUR Bangkok ทำคลิปแยกตามภาษา อาชีพ และวิถีชีวิตของแต่ละพื้นที่ ภายใต้แนวคิด 'รับสายจริง ตัดสายโจร' ได้ยอดวิวรวมเกือบ 22 ล้านในสัปดาห์แรก",
+   "why": "การทำคอนเทนต์แบบโลคัลแยกพื้นที่ช่วยให้คนรู้สึกว่า 'นี่พูดกับเรา' ใช้กับแบรนด์ที่มีลูกค้าหลายกลุ่มได้",
+   "source": "Brand Inside",
+   "url": "https://brandinside.asia/whoscall-please-just-download-it-campaign-hits-nearly-22-million-views-in-one-week/"
+  },
+  {
+   "title": "KFC Thailand launches its own manga, 'Dumb Luck'",
+   "th": "KFC ไทยทำมังงะต้นฉบับเรื่องแรก เล่าเรื่อง 'โชค' พนักงานดวงซวย LUCK -99 ที่กิน The Box Kaisen แล้วดวงพุ่ง +999999 พิมพ์หนังสือลิมิเต็ด 4,500 เล่ม",
+   "why": "แบรนด์อาหารกระโดดไปทำ 'ความบันเทิง' เอง เป็นไอเดียที่น่าเอามาคิดต่อกับคาแรกเตอร์เป็ดของ Duckling Sort",
+   "source": "Campaign Brief Asia",
+   "url": "https://campaignbriefasia.com/2026/11/19/kfc-thailand-blends-japanese-manga-and-thai-humour-in-debut-title-dumb-luck/"
+  },
+  {
+   "title": "#GMMTVStarlympics2026 tops Thai X with ~3M posts",
+   "th": "เทรนด์ X ไทยช่วง 24 ชม. ล่าสุด #GMMTVStarlympics2026 นำราว 3 ล้านโพสต์ ตามด้วยคอนเสิร์ต Rebecca Runaway (~591K) และแฮชแท็กแฟนมีตที่ผูกกับแบรนด์อีกเพียบ เช่น CeraVe, Shopee",
+   "why": "แฮชแท็กแฟนด้อมพ่วงชื่อแบรนด์ยังเป็นสูตรดันเทรนด์ X ไทยที่แรงที่สุด ถ้าจะทำคอลแลบกับศิลปินต้องวางแฮชแท็กให้ชัด",
+   "source": "trends24.in",
+   "url": "https://trends24.in/thailand/"
+  },
+  {
+   "title": "Brand clips dominate Thai TikTok's top views",
+   "th": "คลิปที่ยอดวิวสูงสุดในฟีดเทรนด์ TikTok ไทยรอบ 24 ชม. มีทั้งแบรนด์ @acneaid.th (209.1M วิว), @julaherbthailand (140.2M) และ @laysthailand (92.5M) ส่วน 'iPhone 5555' ของ @win.william_official ได้ 120.1M วิว 12.8M ไลก์",
+   "why": "ยอดวิวแอดสูงแต่ไลก์น้อย ส่วนคลิปครีเอเตอร์ได้ไลก์มากกว่าหลายเท่า ใช้ engagement rate วัดผลจริง ไม่ใช่แค่วิว",
+   "source": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/thailand"
+  },
+  {
+   "title": "X posts can now hold up to 20 photos and videos",
+   "th": "X อัปเดตเครื่องมือครีเอเตอร์เน้นวิดีโอแนวตั้ง มี editor ใหม่ อัดเป็นท่อน กรีนสกรีน แปลงแนวนอนเป็นแนวตั้ง แคปชันอัตโนมัติ และโพสต์เดียวใส่รูป/วิดีโอได้สูงสุด 20 ชิ้นแบบปัดดู",
+   "why": "เหมาะทำโพสต์รีแคปอีเวนต์หรือเบื้องหลังแบบยาวในโพสต์เดียว",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/"
+  },
+  {
+   "title": "Spotify Wrapped 2026 expected around Dec 2",
+   "th": "Spotify ยังไม่ประกาศวันเปิด Wrapped 2026 แต่จากรูปแบบปีก่อนๆ คาดว่าจะมาราววันพุธที่ 2 ธ.ค.",
+   "why": "ช่วง Wrapped คนแชร์สรุปปีเยอะมาก เตรียมเทมเพลต 'สรุปปี' ของแบรนด์ไว้เกาะกระแสได้เลย",
+   "source": "Official Charts",
+   "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+  }
+ ],
+ "lifestyle": {
+  "title": "A gentle Monday",
+  "body": "วันจันทร์สิ้นเดือนแล้ว เริ่มวันช้าๆ ด้วยน้ำเปล่าหนึ่งแก้ว แล้วค่อยเลือกงานสำคัญที่สุดสักหนึ่งอย่าง ทำให้เสร็จก่อนเที่ยง",
+  "note": "Small steps, big week"
+ },
+ "word": {
+  "word": "milestone",
+  "pos": "n.",
+  "ipa": "/ˈmaɪlstoʊn/",
+  "th": "หมุดหมายสำคัญ",
+  "def": "an important event or stage in someone's life or progress.",
+  "ex": "Finishing one chapter of your career is a real milestone."
+ },
+ "english": {
+  "title": "Saying goodbye to the team",
+  "dialogue": [
+   [
+    "Nadda",
+    "Thank you all for everything. I learned so much here."
+   ],
+   [
+    "Colleague",
+    "We'll miss you! What's next for you?"
+   ],
+   [
+    "Nadda",
+    "I'm focusing on my own brands for a while."
+   ],
+   [
+    "Colleague",
+    "That's exciting. Let's keep in touch."
+   ],
+   [
+    "Nadda",
+    "Definitely. Coffee soon?"
+   ]
+  ],
+  "vocab": [
+   [
+    "learned so much",
+    "ได้เรียนรู้เยอะมาก"
+   ],
+   [
+    "what's next",
+    "ต่อไปจะทำอะไร"
+   ],
+   [
+    "focus on",
+    "ทุ่มเทให้กับ"
+   ],
+   [
+    "keep in touch",
+    "ติดต่อกันไว้นะ"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "What is BNPL?",
+   "body": "Buy Now, Pay Later คือบริการซื้อของก่อนแล้วผ่อนจ่ายทีหลังเป็นงวด สะดวกแต่ถ้าใช้หลายเจ้าพร้อมกันอาจหนี้พอกโดยไม่รู้ตัว"
+  },
+  {
+   "title": "What are rare earths?",
+   "body": "แรร์เอิร์ธคือกลุ่มธาตุ 17 ชนิดที่ใช้ทำแม่เหล็กในมือถือ รถไฟฟ้า และกังหันลม การถลุงต้องใช้สารเคมีมาก ถ้าจัดการไม่ดีจะปนเปื้อนแหล่งน้ำ"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1872",
+   "text": "The first international football match was played, between Scotland and England in Glasgow."
+  },
+  {
+   "year": "1982",
+   "text": "Michael Jackson's album 'Thriller' was released."
+  }
+ ],
+ "three_things": [
+  "Save one local-language ad idea from the Whoscall campaign",
+  "Sketch a 'year in review' post template before Wrapped drops",
+  "Use the word 'milestone' in a sentence today"
+ ],
+ "wordsearch_words": [
+  "MANGA",
+  "WRAPPED",
+  "SPAIN",
+  "CARD",
+  "TREND",
+  "MONDAY",
+  "LUCK",
+  "RIVER"
+ ]
+}
