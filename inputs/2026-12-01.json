@@ -1,0 +1,204 @@
+{
+ "issue_no": 50,
+ "tagline": "อนุทินมั่นใจไทยเข้า OECD ปี 2028 · คิม จองอึน เยือนจีน · Instagram เปิด Content Protection กันคนก๊อปคลิป",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "PM Anutin says Thailand is 'on track' to join the OECD in 2028",
+   "th": "นายกฯ อนุทินระบุว่าไทยกำลังเดินหน้าตามแผน เพื่อเข้าเป็นสมาชิก OECD ภายในปี 2028",
+   "en": "OECD membership is seen as a stamp of quality for policy and investment.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/business/general/3364004/pm-anutin-says-nation-on-track-to-join-oecd-in-2028"
+  },
+  {
+   "title": "Protesters near Government House stay, but pause during ceremonies",
+   "th": "กลุ่มผู้ชุมนุมใกล้ทำเนียบรัฐบาลจะยังปักหลักต่อ แต่จะจัดพื้นที่ใหม่และงดชุมนุมช่วงพิธีของรัฐและพระราชพิธี",
+   "en": "Leader Mano Khrueakaew announced the change on Monday.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/politics/3363994/protesters-stay-put-but-pledge-to-respect-ceremonies"
+  },
+  {
+   "title": "Ford eyes more than US$1 billion in new Thai investment",
+   "th": "Ford ยืนยันจะลงทุนในไทยเพิ่มกว่า 1 พันล้านดอลลาร์ (ราว 3.38 หมื่นล้านบาท) และยังใช้ชิ้นส่วนผลิตในประเทศมูลค่า 3 พันล้านบาท พร้อมหนุนน้ำมันไบโอดีเซล B20",
+   "en": "A big vote of confidence in Thailand's auto industry.",
+   "source": "Bangkok Post (via Magzter)",
+   "url": "https://www.magzter.com/TH/Bangkok-Post-Plc/Bangkok-Post/Newspaper/2605313"
+  },
+  {
+   "title": "Truck convoys head into Bangkok over diesel prices",
+   "th": "ขบวนรถบรรทุกเข้ากรุงเทพฯ วันนี้ (1 ธ.ค.) เรียกร้องให้ตรึงราคาดีเซล B7 ไว้ที่ 35 บาทต่อลิตรเป็นเวลา 1 ปี เช็กเส้นทางก่อนออกจากบ้านนะ",
+   "en": "Expect possible traffic around the city today.",
+   "source": "Thai.News",
+   "url": "https://thai.news/news/thailand/bangkok-truck-convoy-dec1-diesel-35-baht"
+  }
+ ],
+ "world": [
+  {
+   "title": "Kim Jong Un heads to China for a state visit",
+   "th": "สำนักข่าวซินหัวรายงานว่า คิม จองอึน ผู้นำเกาหลีเหนือจะเยือนจีนอย่างเป็นทางการเพื่อพบสี จิ้นผิง",
+   "en": "It is the pair's third meeting in just over a year.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/china/north-korean-leader-kim-jong-un-will-visit-china-xinhua-reports-2026-11-30/"
+  },
+  {
+   "title": "Duterte's ICC trial opens in The Hague",
+   "th": "การพิจารณาคดีอดีตประธานาธิบดีฟิลิปปินส์ โรดริโก ดูเตอร์เต ที่ศาลอาญาระหว่างประเทศเริ่มแล้ว อัยการกล่าวหาว่าเขาอยู่เบื้องหลังการสังหารพลเรือนในสงครามยาเสพติด",
+   "en": "It is a landmark case for the court.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+  },
+  {
+   "title": "UK PM cites warning that AI could outpace human control",
+   "th": "นายกฯ อังกฤษยกคำเตือนว่าความสามารถของ AI อาจพัฒนาเร็วจนเกินการควบคุมของมนุษย์",
+   "en": "AI safety stays high on the global agenda.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/technology/uk-pm-cites-warning-ai-capabilities-could-outpace-human-control-2026-11-30/"
+  },
+  {
+   "title": "Rising costs dent UK business optimism",
+   "th": "ผลสำรวจชี้ต้นทุนที่สูงขึ้นทำให้ความเชื่อมั่นของภาคธุรกิจอังกฤษลดลง",
+   "en": "Cost pressure is squeezing companies' plans for next year.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/uk/rising-cost-pressures-crimp-uk-business-optimism-surveys-show-2026-11-30/"
+  }
+ ],
+ "social": [
+  {
+   "title": "Instagram launches Content Protection for creators",
+   "th": "Instagram ตรวจจับคลิปที่ภาพตรงกับวิดีโอต้นฉบับของครีเอเตอร์ที่เข้าเงื่อนไขให้อัตโนมัติ แล้วเลือกได้ว่าจะติดตาม ซ่อน ขอเครดิต หรือปล่อยไว้",
+   "why": "ช่วยปกป้องคลิปและคอมมิกต้นฉบับของแบรนด์เราเองอย่าง Duckling Sort จากเพจที่เอาไปลงซ้ำ",
+   "source": "Instagram for Creators",
+   "url": "https://creators.instagram.com/blog/introducing-content-protection/"
+  },
+  {
+   "title": "TikTok adds new AI transparency tools",
+   "th": "TikTok เปิดตัวเครื่องมือเช็กว่าคอนเทนต์สร้างจาก AI หรือไม่ และ Likeness Detection (ตรวจจับคนใช้หน้าตาเรา) แบบสมัครใจสำหรับครีเอเตอร์ที่เข้าเงื่อนไข",
+   "why": "ถ้าใช้ภาพหรือวิดีโอจาก AI ในโพสต์ ต้องติดป้ายให้ชัด คนดูจะไว้ใจแบรนด์มากขึ้น",
+   "source": "TikTok Newsroom",
+   "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150"
+  },
+  {
+   "title": "Meta brings its Muse AI assistant into Instagram DMs",
+   "th": "Meta ใส่ผู้ช่วย AI 'Muse' เข้าไปในแชต DM ของ Instagram โดยตรง",
+   "why": "พฤติกรรมคนคุยใน DM จะเปลี่ยนไป ลองคิดว่าแบรนด์จะตอบแชตลูกค้าให้ยังรู้สึกเป็นคนจริงได้อย่างไร",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+  },
+  {
+   "title": "YouTube adds estimated TV co-views to public view counts",
+   "th": "YouTube เริ่มนับยอดวิวประมาณการจากคนที่ดูทีวีด้วยกันหลายคนรวมเข้าไปในยอดวิวสาธารณะ พร้อมอัปเดตอื่นๆ สำหรับครีเอเตอร์",
+   "why": "ยอดวิวคลิปบนทีวีอาจขึ้นสูงกว่าเดิม เวลาเทียบผลงานกับเดือนก่อนๆ ต้องเผื่อเรื่องนี้ไว้",
+   "source": "TubeBuddy",
+   "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026/"
+  },
+  {
+   "title": "Loveza drink goes viral on TikTok and sells out",
+   "th": "เครื่องดื่ม 'เลิฟซ่า' ดังจากคลิปเสียงเปิดกระป๋อง ชาเลนจ์เต้นและเสียงบน TikTok และ UGC จากไมโครอินฟลูฯ จนคนแห่ซื้อ",
+   "why": "เสียงเฉพาะตัวของสินค้า (sound branding) ทำให้คนจำและเอาไปเล่นต่อเองได้ เกมเป็ดของเราก็ลองหาเสียงประจำแบรนด์ได้",
+   "source": "ผู้จัดการออนไลน์",
+   "url": "https://mgronline.com/smes/detail/9690000104871"
+  },
+  {
+   "title": "Shake Shack x POP MART Nyota collectible keychains",
+   "th": "Shake Shack จับมือ POP MART ออกเซ็ตเมนูพิเศษพร้อมพวงกุญแจคาแรกเตอร์ Nyota ให้สะสม 5 แบบ",
+   "why": "ตัวอย่างคอลแลปแบบของสะสมกับคาเฟ่/ร้านอาหาร ใช้ต่อยอดไอเดียคอลแลปคาเฟ่ระยะยาวของ Duckling Sort ได้",
+   "source": "The Happening Around",
+   "url": "https://www.thehappeningaround.com/post/shake-shack-x-pop-mart"
+  }
+ ],
+ "lifestyle": {
+  "title": "Hello, December",
+  "body": "วันแรกของเดือนสุดท้ายของปี ลองเขียนสามเรื่องที่ภูมิใจจากปีนี้ แล้วเลือกหนึ่งเรื่องเล็กๆ ที่อยากทำให้เสร็จก่อนสิ้นเดือน",
+  "note": "New month, fresh page"
+ },
+ "word": {
+  "word": "fresh start",
+  "pos": "n.",
+  "ipa": "/ˌfreʃ ˈstɑːrt/",
+  "th": "การเริ่มต้นใหม่",
+  "def": "an opportunity to begin something again in a new way.",
+  "ex": "December feels like a fresh start for my own brands."
+ },
+ "english": {
+  "title": "Planning your first free week",
+  "dialogue": [
+   [
+    "Friend",
+    "How does it feel not going to the office today?"
+   ],
+   [
+    "Nadda",
+    "Strange, but exciting! I'm setting my own schedule now."
+   ],
+   [
+    "Friend",
+    "What's on your list this week?"
+   ],
+   [
+    "Nadda",
+    "Mostly my game apps and some new content ideas."
+   ],
+   [
+    "Friend",
+    "Don't forget to take breaks too."
+   ],
+   [
+    "Nadda",
+    "I won't. Rest is part of the plan."
+   ]
+  ],
+  "vocab": [
+   [
+    "set my own schedule",
+    "จัดตารางเวลาเอง"
+   ],
+   [
+    "on your list",
+    "อยู่ในลิสต์ที่ต้องทำ"
+   ],
+   [
+    "take breaks",
+    "พักบ้าง"
+   ],
+   [
+    "part of the plan",
+    "เป็นส่วนหนึ่งของแผน"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "What is the OECD?",
+   "body": "OECD คือองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา มีสมาชิกเป็นประเทศเศรษฐกิจขนาดใหญ่ การเข้าร่วมต้องปรับมาตรฐานนโยบายหลายด้าน เช่น ภาษี การค้า และสิ่งแวดล้อม"
+  },
+  {
+   "title": "What is sound branding?",
+   "body": "Sound branding คือการใช้เสียงเฉพาะเป็นเอกลักษณ์ของแบรนด์ เช่น เสียงเปิดเครื่องหรือจิงเกิ้ลสั้นๆ ทำให้คนจำแบรนด์ได้แม้ไม่เห็นโลโก้"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1955",
+   "text": "Rosa Parks refused to give up her bus seat in Montgomery, Alabama, sparking the Montgomery bus boycott."
+  },
+  {
+   "year": "1990",
+   "text": "Workers digging the Channel Tunnel from Britain and France met in the middle under the sea."
+  }
+ ],
+ "three_things": [
+  "Write three things you're proud of from 2026",
+  "Try Instagram's Content Protection check on one original post",
+  "Use 'fresh start' in a sentence today"
+ ],
+ "wordsearch_words": [
+  "FRESH",
+  "START",
+  "OECD",
+  "TIKTOK",
+  "DUCK",
+  "SOUND",
+  "WINTER",
+  "KEYS"
+ ]
+}
