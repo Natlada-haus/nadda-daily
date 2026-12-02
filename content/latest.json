@@ -1,310 +1,284 @@
 {
- "issue_no": 51,
- "tagline": "ครม.ยกเว้นค่าทางด่วนช่วงพระราชพิธีและปีใหม่ · Threads เปิดให้โหวตตั้งคอมมูนิตี้ · YouTube ให้ตั้งปก Shorts เองได้แล้ว",
+ "issue_no": 52,
+ "tagline": "ยูเนสโกขึ้นทะเบียน 'ชุดไทย' มรดกโลก · IG/FB เข้มป้าย AI · YouTube Recap 2026 มาแล้ว",
  "thailand": [
   {
    "lead": true,
-   "title": "Cabinet waives motorway tolls for the royal cremation and New Year 2027",
-   "th": "ครม.อนุมัติยกเว้นค่าผ่านทางบนมอเตอร์เวย์ 3 สาย ในช่วงพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง และช่วงเทศกาลปีใหม่ 2570",
-   "en": "Good news for anyone planning a New Year road trip.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3364624/tolls-axed-for-royal-cremation"
+   "title": "UNESCO inscribes Chud Thai as Intangible Cultural Heritage",
+   "th": "ยูเนสโกขึ้นทะเบียน \"ชุดไทย\" เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ กระทรวงวัฒนธรรมเตรียมจัดฉลองใหญ่ต้นปีหน้า และที่รัฐสภา-ทำเนียบฯ หลายคนแต่งชุดไทยร่วมยินดี",
+   "en": "A proud day for Thai fashion and craft.",
+   "source": "Thai Post",
+   "url": "https://www.thaipost.net/e-pub-news/1120092/"
   },
   {
-   "title": "Government targets illegal e-waste imports",
-   "th": "รัฐบาลเร่งจัดการการนำเข้าขยะอิเล็กทรอนิกส์ผิดกฎหมายและมลพิษจากโรงงาน ขณะที่ผู้เชี่ยวชาญเตือนว่าช่องโหว่เรื่องใบอนุญาตยังทำให้มาตรการไม่ได้ผลเต็มที่",
-   "en": "Pollution control is high on the agenda this week.",
+   "title": "Appeal Court upholds Thaksin's lese majeste acquittal",
+   "th": "ศาลอุทธรณ์พิพากษายืนยกฟ้อง ทักษิณ ชินวัตร ในคดีมาตรา 112 กรณีให้สัมภาษณ์สื่อต่างประเทศ",
+   "en": "The lower court's verdict stands.",
    "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3364574/ewaste-imports-in-crosshairs-of-govt"
+   "url": "https://www.bangkokpost.com/thailand/politics/3365004/appeal-court-upholds-lese-majeste-acquittal-for-thaksin"
   },
   {
-   "title": "Bangchak's Bangkok refinery stays shut until Jan 8 after fire",
-   "th": "บางจากแจ้งว่าโรงกลั่นพระโขนงจะหยุดดำเนินการถึง 8 ม.ค. ตามคำสั่งของรัฐบาลหลังเกิดเหตุเพลิงไหม้",
-   "en": "The shutdown follows a government order after the fire.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/business/general/3364370/bangchak-to-shut-bangkok-refinery-until-jan-8-after-fire"
+   "title": "Petrol and E10 prices rise 0.75 baht a litre from Dec 3",
+   "th": "ราคาน้ำมันเบนซินและแก๊สโซฮอล์ E10 ขึ้น 0.75 บาทต่อลิตร ตั้งแต่วันที่ 3 ธ.ค. ส่วนดีเซลและ E20 คงเดิม",
+   "en": "Worth filling up on E20 or diesel if your car can.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/business/economy/40074193"
   },
   {
-   "title": "Senate approves the Clean Air Bill",
-   "th": "วุฒิสภาผ่านร่าง พ.ร.บ.อากาศสะอาด ส่งต่อให้นายกฯ เพื่อนำขึ้นทูลเกล้าฯ ประกาศใช้ ขณะที่ภาคใต้ 8 จังหวัดต้องระวังฝนตกหนักและน้ำป่า",
-   "en": "A long-awaited law on PM2.5 and air pollution moves forward.",
-   "source": "The Bangkok Guide",
-   "url": "https://www.thebangkokguide.org/news/2026-12-01/"
+   "title": "Bank of Thailand wants to shorten bad loan records",
+   "th": "ธนาคารแห่งประเทศไทยเสนอให้ลดระยะเวลาเก็บประวัติหนี้เสียในเครดิตบูโร เพื่อช่วยให้คนกลับมาเข้าถึงสินเชื่อได้เร็วขึ้น",
+   "en": "A possible fresh start for borrowers.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/business/general/3364599/bot-wants-to-shorten-bad-loan-records"
   }
  ],
  "world": [
   {
-   "title": "Russian strike on Kyiv damages UK ambassador's residence",
-   "th": "การโจมตีของรัสเซียในเคียฟทำให้บ้านพักเอกอัครราชทูตอังกฤษเสียหาย ไม่มีผู้บาดเจ็บ",
-   "en": "No one at the residence was hurt.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/3fec1b0a85a0/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/"
+   "title": "Russian strikes on Ukraine kill at least 19, damage German embassy",
+   "th": "การโจมตีระลอกใหญ่ของรัสเซียทั่วยูเครนคร่าชีวิตอย่างน้อย 19 คน สถานทูตเยอรมนีและโรงอุปรากรแห่งชาติในเคียฟได้รับความเสียหาย",
+   "en": "Zelensky called it an act of terror.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-3-2026"
   },
   {
-   "title": "Kim Jong Un begins state visit to China",
-   "th": "คิม จองอึน เริ่มการเยือนจีนอย่างเป็นทางการแล้ว",
-   "en": "Follow-up to yesterday's announcement.",
-   "source": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4014622-reuters-world-news-summary"
+   "title": "UAE pulls out of Sudan peace group",
+   "th": "สหรัฐอาหรับเอมิเรตส์ถอนตัวจากกลุ่ม 4 ประเทศที่ตั้งขึ้นเพื่อไกล่เกลี่ยยุติสงครามในซูดาน ทำให้ความพยายามสร้างสันติภาพยิ่งไม่แน่นอน",
+   "en": "Peace talks for Sudan face fresh doubt.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/world-news/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan-5060614"
   },
   {
-   "title": "Roads blocked in Beirut over Hezbollah explosives case",
-   "th": "ผู้สนับสนุนฮิซบอลเลาะห์ปิดถนนในเบรุต หลังรัฐบาลเลบานอนส่งคดีลักลอบขนวัตถุระเบิดให้ศาลพิจารณา",
-   "en": "Tensions rise in Lebanon's capital.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/hezbollah-supporters-block-beirut-roads-lebanese-cabinet-discusses-explosives-2026-12-01/"
-  },
-  {
-   "title": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
-   "th": "กาดี ไอเซนคอต นักการเมืองอิสราเอล คุยกับทรัมป์ ขณะที่การเจรจาตั้งรัฐบาลผสมคืบหน้า",
-   "en": "Israeli politics is reshuffling.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/5f374b32b07b/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/"
+   "title": "Oil extends rally on attacks on Gulf shipping",
+   "th": "ราคาน้ำมันดิบขยับขึ้นต่อ หลังเรือขนส่งในอ่าวเปอร์เซียถูกโจมตีหลายครั้ง สร้างความกังวลเรื่องอุปทาน",
+   "en": "One reason fuel prices keep creeping up.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
   }
  ],
  "social": [
   {
-   "title": "Threads lets users propose and vote on new communities",
-   "th": "Threads เปิดให้ผู้ใช้เสนอและโหวตตั้งคอมมูนิตี้ใหม่ พร้อมแนะนำคอมมูนิตี้ในหน้า For You และ Search และตอบได้เฉพาะสมาชิก",
-   "why": "โอกาสสร้างคอมมูนิตี้แฟนเกมเป็ดหรือคนรักเกมแคชชวลบน Threads ตั้งแต่ต้น ก่อนพื้นที่จะแน่น",
+   "title": "Instagram & Facebook tighten rules on realistic AI content",
+   "th": "Meta ให้ติดป้ายภาพ วิดีโอ และเสียง AI ที่ดูสมจริง ถ้าไม่ติดป้ายจะไม่ถูกนำไปแนะนำในฟีด ครีเอเตอร์เพิ่มป้ายหรือขอรีวิวได้",
+   "why": "งานภาพ/วิดีโอ AI ของเกมเป็ดที่ดูสมจริงต้องติดป้ายก่อนโพสต์ ไม่งั้นรีชหาย",
+   "source": "Instagram for Creators",
+   "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+  },
+  {
+   "title": "Facebook Creator Dashboard tools now on web",
+   "th": "Facebook ย้ายเครื่องมือครีเอเตอร์ทั้งหมดขึ้นเว็บ ทั้งโพสต์ ตั้งเวลา จัดการคอนเทนต์ ดูอินไซต์ กล่องข้อความ และตั้งค่าสร้างรายได้",
+   "why": "วางแผนและตั้งเวลาโพสต์เพจ Duckling Sort จากคอมได้สะดวกขึ้นในที่เดียว",
+   "source": "Facebook for Creators",
+   "url": "https://creators.facebook.com/blog/creator-dashboard-web-tools"
+  },
+  {
+   "title": "Instagram lets you edit Stories for 15 minutes after posting",
+   "th": "IG ให้แก้ข้อความ เพลง สติกเกอร์ และลายเส้นใน Story ได้ภายใน 15 นาทีหลังโพสต์ โดยยอดเอนเกจไม่หาย",
+   "why": "พิมพ์ผิดหรือแปะลิงก์ผิดใน Story แบรนด์ แก้ได้ทันทีไม่ต้องลบโพสต์ใหม่",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1036941/instagram-now-lets-you-edit-your-stories-after-you-post-them"
+  },
+  {
+   "title": "YouTube adds 'Ask YouTube' AI recaps to live streams",
+   "th": "YouTube ให้คนเข้าไลฟ์ช้ากดไอคอน Gemini เพื่อดูสรุปสิ่งที่ผ่านมาและถามต่อได้ โดยไม่ต้องหยุดดู",
+   "why": "ถ้าทำไลฟ์เปิดตัวเกม คนที่มาทีหลังก็ตามทันได้ ไม่หลุดกลางทาง",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/social-media/youtube-now-lets-ai-handle-the-what-did-i-miss-questions-on-live-streams/"
+  },
+  {
+   "title": "YouTube Recap 2026 is here",
+   "th": "YouTube เปิดสรุปการดูประจำปี 2026 มีการ์ดทริเวีย สมุดภาพประวัติการดู และป้ายสถานะแฟน",
+   "why": "กระแสสรุปปลายปีกำลังมา ทำโพสต์ 'Recap ปีนี้ของเป็ด' ให้เข้ากับเทรนด์ได้",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
-  },
-  {
-   "title": "YouTube opens custom Shorts thumbnails to all creators",
-   "th": "YouTube ให้ครีเอเตอร์ทุกคนตั้งปก Shorts เองได้ รวมถึงตอนอัปจากมือถือ และมีไอเดียปกจาก Ask Studio",
-   "why": "ปก Shorts ที่ออกแบบเองช่วยให้คลิปเกมดูเป็นแบรนด์เดียวกันบนหน้าช่อง ไม่ต้องพึ่งเฟรมสุ่ม",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/875687/"
-  },
-  {
-   "title": "Instagram Stories can now be edited for 15 minutes after posting",
-   "th": "Instagram ให้แก้ไข Story ได้ภายใน 15 นาทีหลังโพสต์",
-   "why": "พิมพ์ผิดหรือลืมแท็กใน Story แคมเปญ แก้ได้ทันทีโดยไม่ต้องลบแล้วเสียยอดวิว",
-   "source": "NapoleonCat",
-   "url": "https://napoleoncat.com/blog/instagram-new-features-and-updates/"
-  },
-  {
-   "title": "TikTok builds a Christmas hub for Mariah Carey's Christmastime LIVE",
-   "th": "TikTok ทำ Search Hub เฉพาะ มีลูกเล่นซ่อน (Easter eggs) และกรอบโปรไฟล์พิเศษ ฉลองไลฟ์คริสต์มาสของ Mariah Carey",
-   "why": "ฤดูเพลงคริสต์มาสเริ่มแล้ว เป็นจังหวะดีวางคอนเทนต์เทศกาลที่ใช้เสียง/บรรยากาศคริสต์มาสใกล้วันจริง",
-   "source": "TikTok Newsroom",
-   "url": "https://newsroom.tiktok.com/its-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live?lang=en"
-  },
-  {
-   "title": "Thai TikTok: Loy Krathong hashtags led late November",
-   "th": "เทรนด์ TikTok ไทยช่วง 23–29 พ.ย. แฮชแท็ก #ลอยกระทง ยอดวิวกว่า 712 ล้าน และ #วันลอยกระทง ราว 77 ล้าน",
-   "why": "ยืนยันว่าคอนเทนต์ผูกเทศกาลใหญ่ของไทยได้ยอดสูงจริง ใช้วางแผนโพสต์ปีใหม่/สงกรานต์ต่อได้",
-   "source": "TokConnect",
-   "url": "https://tokconnect.com/trends/thailand/"
-  },
-  {
-   "title": "Levi's 'The Cover-Up' turns a logo ban into a campaign",
-   "th": "Levi's เปลี่ยนกฎที่ต้องปิดโลโก้ ให้กลายเป็นแคมเปญผ้าขาวคลุมระดับโลก รายงานว่าได้กว่า 2.06 พันล้านอิมเพรสชัน",
-   "why": "ตัวอย่างการพลิกข้อจำกัดเป็นไอเดีย ใช้ได้กับเงื่อนไขที่ห้ามพูดบางเรื่องก่อนเปิดตัวเกม",
-   "source": "LLLLITL",
-   "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
+   "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"
   }
  ],
  "lifestyle": {
-  "title": "Small wins in week one",
-  "body": "สัปดาห์แรกของการเป็นนายตัวเอง ลองจดสิ่งเล็กๆ ที่ทำเสร็จทุกเย็น จะเห็นว่าเดินหน้ามาไกลกว่าที่คิด",
-  "note": "Progress over perfection"
+  "title": "Wear a little Thai today",
+  "body": "ฉลองชุดไทยขึ้นทะเบียนมรดกโลกแบบง่ายๆ ลองหยิบผ้าไทยหรือเครื่องประดับลายไทยมาแมตช์กับชุดประจำวัน ถ่ายรูปเก็บไว้เป็นแรงบันดาลใจ",
+  "note": "Small details, big pride"
  },
  "word": {
-  "word": "momentum",
+  "word": "heritage",
   "pos": "n.",
-  "ipa": "/moʊˈmen.təm/",
-  "th": "แรงส่ง, ความต่อเนื่องที่เดินหน้า",
-  "def": "the force that keeps something moving or developing.",
-  "ex": "Small daily wins help me build momentum for my brands."
+  "ipa": "/ˈher.ɪ.tɪdʒ/",
+  "th": "มรดก, สิ่งที่สืบทอดต่อกันมา",
+  "def": "traditions, culture or objects passed down from earlier generations.",
+  "ex": "Chud Thai is now part of the world's cultural heritage."
  },
  "english": {
-  "title": "Talking about a community idea",
+  "title": "Chatting about the Chud Thai news",
   "dialogue": [
    [
     "Friend",
-    "Have you seen the new Threads communities?"
+    "Did you hear Chud Thai is now UNESCO heritage?"
    ],
    [
     "Nadda",
-    "Yes! People can vote to start one now."
+    "Yes! I'm so proud this morning."
    ],
    [
     "Friend",
-    "Would you make one for your games?"
+    "Will you wear Thai fabric this week?"
    ],
    [
     "Nadda",
-    "Maybe. A cozy space for duck game fans sounds fun."
+    "Maybe a silk scarf with a simple outfit."
    ],
    [
     "Friend",
-    "You'd need to post regularly, though."
+    "That sounds chic."
    ],
    [
     "Nadda",
-    "True. I'll start small and keep it consistent."
+    "Thanks! Classic but still modern."
    ]
   ],
   "vocab": [
    [
-    "vote to start",
-    "โหวตเพื่อเริ่มตั้ง"
+    "so proud",
+    "ภูมิใจมาก"
    ],
    [
-    "cozy space",
-    "พื้นที่อบอุ่นสบายๆ"
+    "Thai fabric",
+    "ผ้าไทย"
    ],
    [
-    "post regularly",
-    "โพสต์อย่างสม่ำเสมอ"
+    "simple outfit",
+    "ชุดเรียบๆ"
    ],
    [
-    "start small",
-    "เริ่มจากเล็กๆ"
+    "classic but modern",
+    "คลาสสิกแต่ทันสมัย"
    ]
   ]
  },
  "know": [
   {
-   "title": "What is the Clean Air Bill?",
-   "body": "ร่าง พ.ร.บ.อากาศสะอาด เป็นกฎหมายที่ตั้งใจจัดการปัญหามลพิษทางอากาศอย่างฝุ่น PM2.5 แบบบูรณาการ หลังวุฒิสภาผ่านแล้วจะนำขึ้นทูลเกล้าฯ เพื่อประกาศใช้"
+   "title": "What is Intangible Cultural Heritage?",
+   "body": "มรดกวัฒนธรรมที่จับต้องไม่ได้ คือภูมิปัญญา ประเพณี ศิลปะการแสดง และงานช่างที่คนในชุมชนสืบทอดกันมา ยูเนสโกขึ้นทะเบียนเพื่อช่วยปกป้องและส่งต่อให้คนรุ่นหลัง"
   },
   {
-   "title": "What is a custom thumbnail?",
-   "body": "ภาพปกที่ครีเอเตอร์เลือกหรือออกแบบเองแทนเฟรมที่ระบบสุ่ม ช่วยให้คนหยุดดูและจำสไตล์ของช่องได้"
+   "title": "What is an AI label?",
+   "body": "ป้ายที่บอกผู้ชมว่าภาพ วิดีโอ หรือเสียงนั้นสร้างหรือแก้ไขด้วย AI ช่วยให้คนดูแยกได้ว่าอะไรคือของจริง"
   }
  ],
  "on_this_day": [
   {
-   "year": "1804",
-   "text": "Napoleon Bonaparte was crowned Emperor of the French at Notre-Dame in Paris."
+   "year": "1967",
+   "text": "Surgeon Christiaan Barnard performed the first human heart transplant in Cape Town, South Africa."
   },
   {
-   "year": "1971",
-   "text": "The United Arab Emirates was formed; 2 December is now its National Day."
+   "year": "1992",
+   "text": "The first SMS text message, \"Merry Christmas\", was sent in the UK."
   }
  ],
  "three_things": [
-  "Write down one small win before bed",
-  "Browse Threads communities for game or design fans",
-  "Use 'momentum' in a sentence today"
+  "Add one Thai-fabric touch to today's outfit",
+  "Check that AI visuals for your brands are labeled",
+  "Use 'heritage' in a sentence today"
  ],
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "weather": {
   "error": "<urlopen error _ssl.c:1012: The handshake operation timed out>"
  },
  "wordsearch": {
   "grid": [
-   "JESHULKDDB",
-   "RDCKSHORTS",
-   "OHITIISMUF",
-   "GYIHYJTOVA",
-   "VJCRJCOMUI",
-   "OMWEOLREIR",
-   "TCOAEEYNDL",
-   "EWKDWABTUT",
-   "VHPSANNUCN",
-   "OCSYWMWMKU"
+   "BRGLABELTS",
+   "HCAMMFDEPV",
+   "VHERITAGEM",
+   "MSBRREVHAL",
+   "PIHTESBOUI",
+   "BLSGCGLUFV",
+   "YKTAAETFHE",
+   "TROVPRVHUK",
+   "MERKDUCKAP",
+   "DLYIWIHAVI"
   ],
   "words": [
    {
-    "word": "MOMENTUM",
+    "word": "HERITAGE",
     "cells": [
      [
       2,
-      7
+      1
      ],
      [
-      3,
-      7
+      2,
+      2
      ],
-     [
-      4,
-      7
-     ],
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      7
-     ],
-     [
-      7,
-      7
-     ],
-     [
-      8,
-      7
-     ],
-     [
-      9,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "THREADS",
-    "cells": [
      [
       2,
       3
      ],
      [
-      3,
-      3
-     ],
-     [
-      4,
-      3
-     ],
-     [
-      5,
-      3
-     ],
-     [
-      6,
-      3
-     ],
-     [
-      7,
-      3
-     ],
-     [
-      8,
-      3
-     ]
-    ]
-   },
-   {
-    "word": "SHORTS",
-    "cells": [
-     [
-      1,
+      2,
       4
      ],
      [
-      1,
+      2,
       5
      ],
      [
-      1,
+      2,
       6
      ],
      [
-      1,
+      2,
       7
      ],
      [
-      1,
+      2,
       8
+     ]
+    ]
+   },
+   {
+    "word": "RECAP",
+    "cells": [
+     [
+      3,
+      4
      ],
      [
-      1,
-      9
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "LABEL",
+    "cells": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
      ]
     ]
    },
@@ -312,70 +286,66 @@
     "word": "STORY",
     "cells": [
      [
-      2,
-      6
-     ],
-     [
-      3,
-      6
-     ],
-     [
-      4,
-      6
-     ],
-     [
       5,
-      6
+      2
      ],
      [
       6,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "CLEAN",
-    "cells": [
-     [
-      4,
-      5
-     ],
-     [
-      5,
-      5
-     ],
-     [
-      6,
-      5
+      2
      ],
      [
       7,
-      5
+      2
      ],
      [
       8,
-      5
+      2
+     ],
+     [
+      9,
+      2
      ]
     ]
    },
    {
-    "word": "VOTE",
+    "word": "SILK",
     "cells": [
      [
+      3,
+      1
+     ],
+     [
       4,
-      0
+      1
      ],
      [
       5,
-      0
+      1
      ],
      [
       6,
-      0
+      1
+     ]
+    ]
+   },
+   {
+    "word": "LIVE",
+    "cells": [
+     [
+      3,
+      9
      ],
      [
-      7,
-      0
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
      ]
     ]
    },
@@ -383,12 +353,33 @@
     "word": "DUCK",
     "cells": [
      [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      8,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "THAI",
+    "cells": [
+     [
       6,
-      8
+      6
      ],
      [
       7,
-      8
+      7
      ],
      [
       8,
@@ -396,23 +387,6 @@
      ],
      [
       9,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "AIR",
-    "cells": [
-     [
-      3,
-      9
-     ],
-     [
-      4,
-      9
-     ],
-     [
-      5,
       9
      ]
     ]
@@ -422,102 +396,102 @@
  "sudoku": {
   "puzzle": [
    [
-    3,
-    0,
-    0,
-    0,
+    5,
     6,
+    4,
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
     4
    ],
    [
+    6,
     0,
-    0,
-    0,
-    0,
-    0,
-    2
-   ],
-   [
-    0,
-    0,
-    3,
-    5,
     2,
+    0,
+    1,
     0
    ],
    [
-    5,
-    2,
+    3,
     1,
-    0,
-    4,
-    3
-   ],
-   [
-    2,
     0,
     6,
     0,
-    0,
-    5
+    0
    ],
    [
+    4,
+    2,
     0,
     0,
     5,
-    0,
+    0
+   ],
+   [
     1,
-    6
+    5,
+    0,
+    0,
+    0,
+    3
    ]
   ],
   "solution": [
    [
-    3,
     5,
+    6,
+    4,
     2,
+    3,
+    1
+   ],
+   [
+    2,
+    3,
     1,
+    5,
     6,
     4
    ],
    [
-    1,
     6,
     4,
-    3,
-    5,
-    2
-   ],
-   [
-    6,
-    4,
-    3,
-    5,
     2,
-    1
-   ],
-   [
-    5,
-    2,
-    1,
-    6,
-    4,
-    3
-   ],
-   [
-    2,
-    1,
-    6,
-    4,
     3,
+    1,
     5
    ],
    [
-    4,
     3,
-    5,
-    2,
     1,
+    5,
+    6,
+    4,
+    2
+   ],
+   [
+    4,
+    2,
+    3,
+    1,
+    5,
     6
+   ],
+   [
+    1,
+    5,
+    6,
+    4,
+    2,
+    3
    ]
   ]
  }
