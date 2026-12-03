@@ -1,0 +1,505 @@
+{
+ "issue_no": 53,
+ "tagline": "กทม.เตรียมรับฝุ่น PM2.5 จาก 5 ธ.ค. · ชุดไทยดันเศรษฐกิจหมื่นล้าน · LINE เปิด Chat Ads",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Bangkok orders dust controls before December 5 air alert",
+   "th": "ผู้ว่าฯ ชัชชาติสั่งทุกเขตเตรียมรับมือ PM2.5 ที่คาดว่าจะแย่ลงตั้งแต่ 5 ธ.ค. เพราะลมอ่อนและอากาศนิ่ง โดยเฉพาะฝั่งธนฯ และเขตรอบนอก เริ่มตรวจแหล่งกำเนิดฝุ่น ห้ามเผาในที่โล่ง และเตรียมห้องปลอดฝุ่น",
+   "en": "Keep a mask handy from tomorrow.",
+   "source": "Thailand News (via Thai PBS)",
+   "url": "https://thailandnews.org/bangkok/bangkok-orders-dust-controls-before-december-5-air-alert"
+  },
+  {
+   "title": "Thai dress demand tipped to drive 10–20 billion baht boost",
+   "th": "ม.หอการค้าไทยคาดกระแสชุดไทยหลังยูเนสโกขึ้นทะเบียน จะสร้างเงินสะพัด 1-2 หมื่นล้านบาทถึงไตรมาสแรกปีหน้า ทั้งเช่าชุด ผ้า เครื่องประดับ แต่งหน้า ถ่ายภาพ และท่องเที่ยว",
+   "en": "Heritage is becoming a real business.",
+   "source": "Thailand News",
+   "url": "https://thailandnews.org/business/thai-dress-demand-tipped-to-drive-10-20-billion-baht-boost"
+  },
+  {
+   "title": "No-confidence debate set for December 7–11",
+   "th": "ฝ่ายค้านเตรียมอภิปรายไม่ไว้วางใจรัฐบาล 7-11 ธ.ค. ประชาธิปัตย์จะซักรัฐมนตรี 5 คน ส่วนพรรคประชาชนเน้นประเด็นการเลือก สว.",
+   "en": "A busy political week ahead.",
+   "source": "Thailand News (via Thai PBS)",
+   "url": "https://thailandnews.org/politics/thailand-faces-no-confidence-debate-on-december-7-11"
+  },
+  {
+   "title": "EV buying rush expected before January tax rise",
+   "th": "SCB EIC คาดคนเร่งซื้อรถไฟฟ้านำเข้าราว 51,000 คันก่อนภาษีสรรพสามิตขึ้นเป็น 35% ตั้งแต่ 1 ม.ค. 2570",
+   "en": "Thinking of an EV? Prices may change in January.",
+   "source": "Thailand News (via THE STANDARD)",
+   "url": "https://thailandnews.org/business/scb-eic-sees-ev-buying-rush-before-january-tax-rise"
+  }
+ ],
+ "world": [
+  {
+   "title": "UN-mandated force of 500 troops to deploy to Gaza within two months",
+   "th": "กองกำลังรักษาเสถียรภาพที่ยูเอ็นรับรอง ทหารนานาชาติ 500 นาย คาดว่าจะเข้าประจำการในกาซาภายใน 2 เดือน",
+   "en": "A step toward stability in Gaza.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+  },
+  {
+   "title": "Russian strikes hit Kyiv shopping centre for a third day",
+   "th": "รัสเซียโจมตีเคียฟต่อเนื่องเป็นวันที่ 3 รวมถึงห้างในเขตโอโบลอน มีผู้เสียชีวิต 5 คน",
+   "en": "The war shows no sign of easing.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+  },
+  {
+   "title": "China proposes 'emotions kill switch' for robot companions",
+   "th": "จีนเสนอกฎให้หุ่นยนต์เพื่อนคุยมีปุ่มปิดฟีเจอร์อารมณ์ เพื่อป้องกันผู้ใช้ผูกพันมากเกินไป",
+   "en": "Rules for AI friends are arriving.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+  }
+ ],
+ "social": [
+  {
+   "title": "Chud Thai is Thailand's biggest social trend this week",
+   "th": "หลังยูเนสโกขึ้นทะเบียน คนแห่โพสต์รูป-คลิปใส่ชุดไทย เช่าชุดไปวัด และถ่ายรูปบัตรประชาชนในชุดไทย",
+   "why": "ทำคอนเทนต์เป็ดใส่ชุดไทยให้ทันกระแส แต่ต้องเคารพและสวยงาม ไม่ล้อเลียน",
+   "source": "Amarin TV",
+   "url": "https://www.amarintv.com/spotlight/business-marketing/564362"
+  },
+  {
+   "title": "LINE launches Chat Ads in Thailand",
+   "th": "คลิกโฆษณาแล้วเข้าห้องแชต LINE OA ของแบรนด์ได้ทันทีโดยไม่ต้องเพิ่มเพื่อน ตั้งข้อความต้อนรับและ FAQ อัตโนมัติได้ พร้อมเปิด AI Agent ช่วยทำแคมเปญ",
+   "why": "ถ้าแบรนด์หรือลูกค้าใช้ LINE OA นี่คือทางใหม่ดึงคนเข้าแชตโดยไม่ต้องรอแอดเพื่อน",
+   "source": "beartai",
+   "url": "https://www.beartai.com/read/1513569/"
+  },
+  {
+   "title": "TikTok adds Close Friends posts and AI Highlight Previews for LIVE",
+   "th": "TikTok เพิ่มตัวเลือกโพสต์ให้เฉพาะเพื่อนสนิท (iOS) และใช้ AI ตัดช่วงเด็ดจากไลฟ์ไปโชว์ในฟีด For You ให้คนกดเข้าไลฟ์ได้ทันที",
+   "why": "ไลฟ์เกมมีโอกาสถูกเห็นในฟีดมากขึ้น ต้องมีช่วงไฮไลต์ที่ดึงดูดตลอดไลฟ์",
+   "source": "SocialBee",
+   "url": "https://socialbee.com/blog/tiktok-updates-news-features/"
+  },
+  {
+   "title": "Spotify Wrapped 2026 launches with 'Audio twin' and 'Sound status'",
+   "th": "Spotify Wrapped ปีนี้มี Audio twin จับคู่คนฟังเพลงคล้ายกันต่างประเทศ, Sound status แบ่งสถานะแบบความรัก 6 แบบ และการ์ดศิลปินแชร์ได้",
+   "why": "ฤดูสรุปปลายปีมาแล้ว ไอเดีย 'สถานะเป็ดของคุณ' หรือการ์ดสรุปปีเล่นเกมกำลังเข้ากับกระแส",
+   "source": "Marketing-Interactive",
+   "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune"
+  },
+  {
+   "title": "Instagram adds saved-post search and a copyright check in Edits",
+   "th": "IG ให้ค้นหาโพสต์ที่เซฟไว้บน iOS ได้ และแอป Edits มีเครื่องมือเช็กลิขสิทธิ์เพลงก่อนโพสต์",
+   "why": "เช็กเพลงในรีลก่อนโพสต์ได้ ลดความเสี่ยงคลิปโดนปิดเสียงหรือโดนลบ",
+   "source": "SocialBee",
+   "url": "https://socialbee.com/blog/instagram-updates-news-features/"
+  },
+  {
+   "title": "EU accuses Meta of failing to stop scam ads",
+   "th": "คณะกรรมาธิการยุโรประบุว่า Meta ละเมิดกฎหมาย DSA เพราะไม่ปกป้องผู้ใช้ FB/IG จากโฆษณาหลอกลวง",
+   "why": "การคัดกรองโฆษณาบน Meta อาจเข้มขึ้น ยิงแอดต้องชัดเจนและโปร่งใส",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+  }
+ ],
+ "lifestyle": {
+  "title": "Get ready for dusty days",
+  "body": "ฝุ่นจะเริ่มหนาตั้งแต่พรุ่งนี้ เตรียมหน้ากาก N95 ไว้ในกระเป๋า เช็กค่าฝุ่นก่อนออกจากบ้าน และย้ายการเดินออกกำลังเบาๆ เข้าในร่มช่วงที่ค่าฝุ่นสูง",
+  "note": "Breathe easy, move gently"
+ },
+ "word": {
+  "word": "stagnant",
+  "pos": "adj.",
+  "ipa": "/ˈstæɡ.nənt/",
+  "th": "นิ่ง ไม่เคลื่อนไหว (อากาศ น้ำ)",
+  "def": "not moving or flowing, often becoming unpleasant.",
+  "ex": "Stagnant air lets dust build up over the city."
+ },
+ "english": {
+  "title": "Talking about the dust",
+  "dialogue": [
+   [
+    "Friend",
+    "The air looks hazy today, doesn't it?"
+   ],
+   [
+    "Nadda",
+    "Yes, they say the dust gets worse from tomorrow."
+   ],
+   [
+    "Friend",
+    "Do you have a mask?"
+   ],
+   [
+    "Nadda",
+    "I keep an N95 in my bag just in case."
+   ],
+   [
+    "Friend",
+    "Smart. Let's walk indoors this week."
+   ],
+   [
+    "Nadda",
+    "Good idea. The mall it is!"
+   ]
+  ],
+  "vocab": [
+   [
+    "hazy",
+    "มัว มีหมอกควัน"
+   ],
+   [
+    "get worse",
+    "แย่ลง"
+   ],
+   [
+    "just in case",
+    "เผื่อไว้"
+   ],
+   [
+    "indoors",
+    "ในร่ม"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "What is PM2.5?",
+   "body": "ฝุ่นละอองขนาดเล็กไม่เกิน 2.5 ไมครอน เล็กจนเข้าปอดและกระแสเลือดได้ หน้ากากผ้าธรรมดากันไม่ได้ ควรใช้ N95"
+  },
+  {
+   "title": "What are Chat Ads?",
+   "body": "โฆษณาที่กดแล้วพาเข้าห้องแชตกับแบรนด์ทันที ให้ลูกค้าถามก่อนซื้อ เหมาะกับคนไทยที่ชอบ 'แชตก่อนช้อป'"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1791",
+   "text": "The Observer, the world's first Sunday newspaper, was first published in London."
+  },
+  {
+   "year": "1872",
+   "text": "The ship Mary Celeste was found drifting in the Atlantic with no one on board."
+  }
+ ],
+ "three_things": [
+  "Put an N95 mask in your bag",
+  "Sketch one respectful Chud Thai duck idea",
+  "Use 'stagnant' in a sentence today"
+ ],
+ "date": "2026-12-04",
+ "weather": {
+  "error": "<urlopen error _ssl.c:1012: The handshake operation timed out>"
+ },
+ "wordsearch": {
+  "grid": [
+   "LMBDJTAWCA",
+   "MCMCISORDI",
+   "AMGAHTBAOG",
+   "SVHOTAGPLH",
+   "KTOSVGTPDS",
+   "ABUTONLEUI",
+   "LDBRIABDCM",
+   "KIGORNOJKR",
+   "YFVHDTJKTT",
+   "EEPETGCRPN"
+  ],
+  "words": [
+   {
+    "word": "STAGNANT",
+    "cells": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "WRAPPED",
+    "cells": [
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "DUST",
+    "cells": [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "MASK",
+    "cells": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "CHAT",
+    "cells": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "LIVE",
+    "cells": [
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "THAI",
+    "cells": [
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "DUCK",
+    "cells": [
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    1,
+    0,
+    0,
+    3,
+    0,
+    6
+   ],
+   [
+    0,
+    5,
+    0,
+    0,
+    2,
+    4
+   ],
+   [
+    6,
+    0,
+    2,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    4,
+    3,
+    5,
+    0,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    1,
+    2,
+    4,
+    3,
+    5,
+    6
+   ],
+   [
+    3,
+    5,
+    6,
+    1,
+    2,
+    4
+   ],
+   [
+    6,
+    1,
+    2,
+    4,
+    3,
+    5
+   ],
+   [
+    4,
+    3,
+    5,
+    6,
+    1,
+    2
+   ],
+   [
+    5,
+    6,
+    1,
+    2,
+    4,
+    3
+   ],
+   [
+    2,
+    4,
+    3,
+    5,
+    6,
+    1
+   ]
+  ]
+ }
+}
