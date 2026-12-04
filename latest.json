@@ -1,329 +1,283 @@
 {
- "issue_no": 53,
- "tagline": "กทม.เตรียมรับฝุ่น PM2.5 จาก 5 ธ.ค. · ชุดไทยดันเศรษฐกิจหมื่นล้าน · LINE เปิด Chat Ads",
+ "issue_no": 54,
+ "tagline": "วันพ่อแห่งชาติ 5 ธ.ค. · ทำเนียบฯ ยืนยันระบบถูกเจาะ · ชุดไทยกวาด 52 ล้านเอ็นเกจเมนต์",
  "thailand": [
   {
    "lead": true,
-   "title": "Bangkok orders dust controls before December 5 air alert",
-   "th": "ผู้ว่าฯ ชัชชาติสั่งทุกเขตเตรียมรับมือ PM2.5 ที่คาดว่าจะแย่ลงตั้งแต่ 5 ธ.ค. เพราะลมอ่อนและอากาศนิ่ง โดยเฉพาะฝั่งธนฯ และเขตรอบนอก เริ่มตรวจแหล่งกำเนิดฝุ่น ห้ามเผาในที่โล่ง และเตรียมห้องปลอดฝุ่น",
-   "en": "Keep a mask handy from tomorrow.",
-   "source": "Thailand News (via Thai PBS)",
-   "url": "https://thailandnews.org/bangkok/bangkok-orders-dust-controls-before-december-5-air-alert"
+   "title": "Today is Father's Day; the public holiday moves to Monday, December 7",
+   "th": "วันนี้ 5 ธ.ค. วันพ่อแห่งชาติ ตรงกับวันเสาร์ จึงมีวันหยุดชดเชยวันจันทร์ที่ 7 ธ.ค. ได้หยุดยาว 3 วัน",
+   "en": "A long weekend to spend with family.",
+   "source": "timeanddate.com",
+   "url": "https://www.timeanddate.com/holidays/thailand/fathers-day"
   },
   {
-   "title": "Thai dress demand tipped to drive 10–20 billion baht boost",
-   "th": "ม.หอการค้าไทยคาดกระแสชุดไทยหลังยูเนสโกขึ้นทะเบียน จะสร้างเงินสะพัด 1-2 หมื่นล้านบาทถึงไตรมาสแรกปีหน้า ทั้งเช่าชุด ผ้า เครื่องประดับ แต่งหน้า ถ่ายภาพ และท่องเที่ยว",
-   "en": "Heritage is becoming a real business.",
+   "title": "Government confirms cyberattack on PM's Office systems",
+   "th": "รัฐบาลยืนยันระบบสารสนเทศของสำนักนายกฯ ถูกเจาะ และข้อมูลกรมการกงสุลบางส่วนรั่ว สั่ง สกมช. ตรวจสอบด่วน ขณะที่โฆษกฯ ระบุว่าไม่มีความลับราชการหลุด",
+   "en": "A good day to change your passwords.",
+   "source": "Thai Enquirer",
+   "url": "https://www.thaienquirer.com/76743/thai-enquirer-news-summary-december-4-2026/"
+  },
+  {
+   "title": "Police cut links to 40 Myanmar scam bases",
+   "th": "ตำรวจไซเบอร์ร่วม FBI, Meta และ 12 ประเทศ ตัดอินเทอร์เน็ตและโทรศัพท์ของแก๊งคอลเซ็นเตอร์ 40 แห่งในเมียนมา จับผู้ต้องหา 50 คน และระงับบัญชี Facebook จำนวนมาก",
+   "en": "Fewer scam calls, hopefully.",
    "source": "Thailand News",
-   "url": "https://thailandnews.org/business/thai-dress-demand-tipped-to-drive-10-20-billion-baht-boost"
+   "url": "https://thailandnews.org/crime/police-cut-links-to-40-myanmar-scam-bases"
   },
   {
-   "title": "No-confidence debate set for December 7–11",
-   "th": "ฝ่ายค้านเตรียมอภิปรายไม่ไว้วางใจรัฐบาล 7-11 ธ.ค. ประชาธิปัตย์จะซักรัฐมนตรี 5 คน ส่วนพรรคประชาชนเน้นประเด็นการเลือก สว.",
-   "en": "A busy political week ahead.",
-   "source": "Thailand News (via Thai PBS)",
-   "url": "https://thailandnews.org/politics/thailand-faces-no-confidence-debate-on-december-7-11"
-  },
-  {
-   "title": "EV buying rush expected before January tax rise",
-   "th": "SCB EIC คาดคนเร่งซื้อรถไฟฟ้านำเข้าราว 51,000 คันก่อนภาษีสรรพสามิตขึ้นเป็น 35% ตั้งแต่ 1 ม.ค. 2570",
-   "en": "Thinking of an EV? Prices may change in January.",
-   "source": "Thailand News (via THE STANDARD)",
-   "url": "https://thailandnews.org/business/scb-eic-sees-ev-buying-rush-before-january-tax-rise"
+   "title": "Chinese safety fears weigh on tourism recovery",
+   "th": "นักท่องเที่ยวจีนเดือน พ.ย. ลดลง 16.5% เทียบปีก่อน จากความกังวลเรื่องความปลอดภัย",
+   "en": "Tourism is still finding its feet.",
+   "source": "Thailand News",
+   "url": "https://thailandnews.org/business/chinese-safety-fears-weigh-on-thailand-s-tourism-recovery"
   }
  ],
  "world": [
   {
-   "title": "UN-mandated force of 500 troops to deploy to Gaza within two months",
-   "th": "กองกำลังรักษาเสถียรภาพที่ยูเอ็นรับรอง ทหารนานาชาติ 500 นาย คาดว่าจะเข้าประจำการในกาซาภายใน 2 เดือน",
-   "en": "A step toward stability in Gaza.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+   "title": "OpenAI, Anthropic and Microsoft urge switch to post-quantum encryption",
+   "th": "บริษัทเทคใหญ่ออกแถลงการณ์ร่วม เรียกร้องให้เปลี่ยนไปใช้การเข้ารหัสแบบทนควอนตัมโดยเร็ว หลังการค้นพบใหม่ด้าน AI",
+   "en": "\"No longer a drill\" for online security.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/theguardian/2026/dec/04"
   },
   {
-   "title": "Russian strikes hit Kyiv shopping centre for a third day",
-   "th": "รัสเซียโจมตีเคียฟต่อเนื่องเป็นวันที่ 3 รวมถึงห้างในเขตโอโบลอน มีผู้เสียชีวิต 5 คน",
-   "en": "The war shows no sign of easing.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+   "title": "Strike on Kyiv shopping centre kills at least five",
+   "th": "รัสเซียโจมตีห้างในเคียฟช่วงกลางวัน มีผู้เสียชีวิตอย่างน้อย 5 คน",
+   "en": "Daytime attacks on Ukraine continue.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
   },
   {
-   "title": "China proposes 'emotions kill switch' for robot companions",
-   "th": "จีนเสนอกฎให้หุ่นยนต์เพื่อนคุยมีปุ่มปิดฟีเจอร์อารมณ์ เพื่อป้องกันผู้ใช้ผูกพันมากเกินไป",
-   "en": "Rules for AI friends are arriving.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+   "title": "Deadly unrest in Indonesia's Papua region",
+   "th": "ความไม่สงบในภูมิภาคปาปัวของอินโดนีเซีย มีผู้เสียชีวิตอย่างน้อย 62 คน",
+   "en": "A tense time for our neighbour.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261204/621645776c5a498aa57e1af3c9f86bad/c.html"
   }
  ],
  "social": [
   {
-   "title": "Chud Thai is Thailand's biggest social trend this week",
-   "th": "หลังยูเนสโกขึ้นทะเบียน คนแห่โพสต์รูป-คลิปใส่ชุดไทย เช่าชุดไปวัด และถ่ายรูปบัตรประชาชนในชุดไทย",
-   "why": "ทำคอนเทนต์เป็ดใส่ชุดไทยให้ทันกระแส แต่ต้องเคารพและสวยงาม ไม่ล้อเลียน",
-   "source": "Amarin TV",
-   "url": "https://www.amarintv.com/spotlight/business-marketing/564362"
+   "title": "Wisesight: Chud Thai drew 52 million engagements in three months",
+   "th": "195,190 ข้อความ 52 ล้านเอ็นเกจเมนต์ Facebook มีโพสต์มากสุด แต่ TikTok แค่ 7% ของโพสต์กลับได้ 19 ล้านเอ็นเกจเมนต์ คลิปฮิตคือถ่ายบัตรประชาชนในชุดไทย และน้องคอร์กี้ใส่ชุดไทยเดินปากคลองตลาด",
+   "why": "ข้อมูลยืนยันว่าคลิปสั้นแนวน่ารัก/สัตว์ใส่ชุดไทยได้ผลดีบน TikTok ทำเป็ดใส่ชุดไทยแบบสุภาพได้",
+   "source": "THE STANDARD",
+   "url": "https://thestandard.co/wisesight-thai-dress-unesco-social-data/"
   },
   {
-   "title": "LINE launches Chat Ads in Thailand",
-   "th": "คลิกโฆษณาแล้วเข้าห้องแชต LINE OA ของแบรนด์ได้ทันทีโดยไม่ต้องเพิ่มเพื่อน ตั้งข้อความต้อนรับและ FAQ อัตโนมัติได้ พร้อมเปิด AI Agent ช่วยทำแคมเปญ",
-   "why": "ถ้าแบรนด์หรือลูกค้าใช้ LINE OA นี่คือทางใหม่ดึงคนเข้าแชตโดยไม่ต้องรอแอดเพื่อน",
-   "source": "beartai",
-   "url": "https://www.beartai.com/read/1513569/"
+   "title": "TikTok launches 'The Year on TikTok 2026'",
+   "th": "TikTok เปิดฟีเจอร์สรุปปีในแอป พร้อมประกาศคลิป/เพลงฮิตแห่งปี เพลงอันดับ 1 คือ 'hate that i made you love me' ของ Ariana Grande",
+   "why": "ฤดูสรุปปีมาแล้ว ทำคอนเทนต์ 'สรุปปีของเป็ด' ให้ทันกระแสได้",
+   "source": "TikTok Newsroom",
+   "url": "https://newsroom.tiktok.com/?lang=en"
   },
   {
-   "title": "TikTok adds Close Friends posts and AI Highlight Previews for LIVE",
-   "th": "TikTok เพิ่มตัวเลือกโพสต์ให้เฉพาะเพื่อนสนิท (iOS) และใช้ AI ตัดช่วงเด็ดจากไลฟ์ไปโชว์ในฟีด For You ให้คนกดเข้าไลฟ์ได้ทันที",
-   "why": "ไลฟ์เกมมีโอกาสถูกเห็นในฟีดมากขึ้น ต้องมีช่วงไฮไลต์ที่ดึงดูดตลอดไลฟ์",
-   "source": "SocialBee",
-   "url": "https://socialbee.com/blog/tiktok-updates-news-features/"
+   "title": "YouTube Insights launches for advertisers",
+   "th": "YouTube อัปเกรด Insights Finder เป็น YouTube Insights ใช้ AI จับเทรนด์ที่กำลังขึ้น ดูครีเอเตอร์ที่กำลังพูดถึงสินค้า และวัดการมองเห็นแบรนด์ทั้งแบบโฆษณาและออร์แกนิก",
+   "why": "เครื่องมือใหม่ช่วยหาเทรนด์ก่อนพีกได้ ถ้าทำแคมเปญ YouTube ให้ลองใช้",
+   "source": "Google Blog",
+   "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
   },
   {
-   "title": "Spotify Wrapped 2026 launches with 'Audio twin' and 'Sound status'",
-   "th": "Spotify Wrapped ปีนี้มี Audio twin จับคู่คนฟังเพลงคล้ายกันต่างประเทศ, Sound status แบ่งสถานะแบบความรัก 6 แบบ และการ์ดศิลปินแชร์ได้",
-   "why": "ฤดูสรุปปลายปีมาแล้ว ไอเดีย 'สถานะเป็ดของคุณ' หรือการ์ดสรุปปีเล่นเกมกำลังเข้ากับกระแส",
-   "source": "Marketing-Interactive",
-   "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune"
+   "title": "Meta and Videowise turn live shopping streams into ads",
+   "th": "แบรนด์สามารถถ่ายทอดไลฟ์ขายของเป็นโฆษณา Facebook Live Video Ads ได้ ส่วน Instagram จะตามมาเร็วๆ นี้",
+   "why": "ไลฟ์ขายของบน FB ยิงแอดได้ตรงขึ้น น่าจับตาถ้าทำงานกับแบรนด์ขายของ",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261204948321/en/Videowise-Partners-with-Meta-to-Help-Brands-Run-Live-Shopping-Streams-as-Ads"
   },
   {
-   "title": "Instagram adds saved-post search and a copyright check in Edits",
-   "th": "IG ให้ค้นหาโพสต์ที่เซฟไว้บน iOS ได้ และแอป Edits มีเครื่องมือเช็กลิขสิทธิ์เพลงก่อนโพสต์",
-   "why": "เช็กเพลงในรีลก่อนโพสต์ได้ ลดความเสี่ยงคลิปโดนปิดเสียงหรือโดนลบ",
+   "title": "Instagram adds Theme Song for chats and saving sounds to Apple Music",
+   "th": "IG ให้ตั้งเพลงประจำแชตส่วนตัว และเซฟเสียงที่ชอบไปไว้ใน Apple Music ได้",
+   "why": "เสียงที่ชอบในรีลเก็บไว้ใช้ต่อได้ง่ายขึ้น สะดวกตอนหาเพลงทำคอนเทนต์",
    "source": "SocialBee",
    "url": "https://socialbee.com/blog/instagram-updates-news-features/"
-  },
-  {
-   "title": "EU accuses Meta of failing to stop scam ads",
-   "th": "คณะกรรมาธิการยุโรประบุว่า Meta ละเมิดกฎหมาย DSA เพราะไม่ปกป้องผู้ใช้ FB/IG จากโฆษณาหลอกลวง",
-   "why": "การคัดกรองโฆษณาบน Meta อาจเข้มขึ้น ยิงแอดต้องชัดเจนและโปร่งใส",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
   }
  ],
  "lifestyle": {
-  "title": "Get ready for dusty days",
-  "body": "ฝุ่นจะเริ่มหนาตั้งแต่พรุ่งนี้ เตรียมหน้ากาก N95 ไว้ในกระเป๋า เช็กค่าฝุ่นก่อนออกจากบ้าน และย้ายการเดินออกกำลังเบาๆ เข้าในร่มช่วงที่ค่าฝุ่นสูง",
-  "note": "Breathe easy, move gently"
+  "title": "A gentle Father's Day weekend",
+  "body": "วันหยุดยาว 3 วัน ชวนครอบครัวเดินเล่นเบาๆ ในสวนหรือในห้าง ทานอาหารที่มีธาตุเหล็กอย่างผักใบเขียวกับไข่ และออกรับแดดเช้าสักนิดเพื่อวิตามินดี อย่าออกกำลังตอนท้องว่างนะ",
+  "note": "Slow down, enjoy family time"
  },
  "word": {
-  "word": "stagnant",
-  "pos": "adj.",
-  "ipa": "/ˈstæɡ.nənt/",
-  "th": "นิ่ง ไม่เคลื่อนไหว (อากาศ น้ำ)",
-  "def": "not moving or flowing, often becoming unpleasant.",
-  "ex": "Stagnant air lets dust build up over the city."
+  "word": "breach",
+  "pos": "n.",
+  "ipa": "/briːtʃ/",
+  "th": "การเจาะระบบ การละเมิด",
+  "def": "an act of breaking into a system or breaking a rule.",
+  "ex": "After the data breach, everyone changed their passwords."
  },
  "english": {
-  "title": "Talking about the dust",
+  "title": "Plans for Father's Day",
   "dialogue": [
    [
     "Friend",
-    "The air looks hazy today, doesn't it?"
+    "Any plans for the long weekend?"
    ],
    [
     "Nadda",
-    "Yes, they say the dust gets worse from tomorrow."
+    "I'm having lunch with my family for Father's Day."
    ],
    [
     "Friend",
-    "Do you have a mask?"
+    "That's lovely. Where are you going?"
    ],
    [
     "Nadda",
-    "I keep an N95 in my bag just in case."
+    "A quiet café near home. Dad loves their coffee."
    ],
    [
     "Friend",
-    "Smart. Let's walk indoors this week."
+    "Sounds perfect. Enjoy your family time!"
    ],
    [
     "Nadda",
-    "Good idea. The mall it is!"
+    "Thanks, you too!"
    ]
   ],
   "vocab": [
    [
-    "hazy",
-    "มัว มีหมอกควัน"
+    "long weekend",
+    "วันหยุดยาว"
    ],
    [
-    "get worse",
-    "แย่ลง"
+    "quiet",
+    "เงียบสงบ"
    ],
    [
-    "just in case",
-    "เผื่อไว้"
+    "near home",
+    "ใกล้บ้าน"
    ],
    [
-    "indoors",
-    "ในร่ม"
+    "family time",
+    "เวลาของครอบครัว"
    ]
   ]
  },
  "know": [
   {
-   "title": "What is PM2.5?",
-   "body": "ฝุ่นละอองขนาดเล็กไม่เกิน 2.5 ไมครอน เล็กจนเข้าปอดและกระแสเลือดได้ หน้ากากผ้าธรรมดากันไม่ได้ ควรใช้ N95"
+   "title": "Why is the holiday on Monday?",
+   "body": "เมื่อวันหยุดราชการตรงกับเสาร์หรืออาทิตย์ จะมีวันหยุดชดเชยวันทำการถัดไป ปีนี้ 5 ธ.ค. ตรงกับวันเสาร์ จึงหยุดชดเชยวันจันทร์ 7 ธ.ค."
   },
   {
-   "title": "What are Chat Ads?",
-   "body": "โฆษณาที่กดแล้วพาเข้าห้องแชตกับแบรนด์ทันที ให้ลูกค้าถามก่อนซื้อ เหมาะกับคนไทยที่ชอบ 'แชตก่อนช้อป'"
+   "title": "What is post-quantum encryption?",
+   "body": "การเข้ารหัสแบบใหม่ที่ออกแบบให้คอมพิวเตอร์ควอนตัมในอนาคตถอดรหัสไม่ได้ เพื่อปกป้องข้อมูลอย่างรหัสผ่านและธุรกรรมธนาคาร"
   }
  ],
  "on_this_day": [
   {
-   "year": "1791",
-   "text": "The Observer, the world's first Sunday newspaper, was first published in London."
+   "year": "1927",
+   "text": "King Bhumibol Adulyadej was born; Thailand marks his birthday as National Father's Day."
   },
   {
-   "year": "1872",
-   "text": "The ship Mary Celeste was found drifting in the Atlantic with no one on board."
+   "year": "1933",
+   "text": "Prohibition ended in the United States."
   }
  ],
  "three_things": [
-  "Put an N95 mask in your bag",
-  "Sketch one respectful Chud Thai duck idea",
-  "Use 'stagnant' in a sentence today"
+  "Plan a small treat for Dad this weekend",
+  "Change one important password",
+  "Use 'breach' in a sentence today"
  ],
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "weather": {
-  "error": "<urlopen error _ssl.c:1012: The handshake operation timed out>"
+  "max": 35,
+  "min": 26,
+  "rain": 49,
+  "uv": 7,
+  "cond": "Light drizzle",
+  "humidity": 86,
+  "source": "Open-Meteo",
+  "fetched": "06:20"
  },
  "wordsearch": {
   "grid": [
-   "LMBDJTAWCA",
-   "MCMCISORDI",
-   "AMGAHTBAOG",
-   "SVHOTAGPLH",
-   "KTOSVGTPDS",
-   "ABUTONLEUI",
-   "LDBRIABDCM",
-   "KIGORNOJKR",
-   "YFVHDTJKTT",
-   "EEPETGCRPN"
+   "UFDFTFDVSR",
+   "CWUFRAEBVF",
+   "YECBCTVPBN",
+   "TEKFWHSFAB",
+   "RKEILEGBWR",
+   "AEUGERUDOE",
+   "FNFAMILYCA",
+   "ODSLOVETHC",
+   "VYGEIFVNUH",
+   "LTIKTOKODT"
   ],
   "words": [
    {
-    "word": "STAGNANT",
+    "word": "WEEKEND",
     "cells": [
      [
       1,
-      5
+      1
      ],
      [
       2,
-      5
+      1
      ],
      [
       3,
-      5
+      1
      ],
      [
       4,
-      5
+      1
      ],
      [
       5,
-      5
+      1
      ],
      [
       6,
-      5
+      1
      ],
      [
       7,
-      5
-     ],
-     [
-      8,
-      5
+      1
      ]
     ]
    },
    {
-    "word": "WRAPPED",
+    "word": "BREACH",
+    "cells": [
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "FATHER",
     "cells": [
      [
       0,
-      7
+      5
      ],
      [
       1,
-      7
+      5
      ],
      [
       2,
-      7
-     ],
-     [
-      3,
-      7
-     ],
-     [
-      4,
-      7
-     ],
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "DUST",
-    "cells": [
-     [
-      6,
-      1
-     ],
-     [
-      5,
-      2
-     ],
-     [
-      4,
-      3
-     ],
-     [
-      3,
-      4
-     ]
-    ]
-   },
-   {
-    "word": "MASK",
-    "cells": [
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      4,
-      0
-     ]
-    ]
-   },
-   {
-    "word": "CHAT",
-    "cells": [
-     [
-      1,
-      3
-     ],
-     [
-      2,
-      4
+      5
      ],
      [
       3,
@@ -331,49 +285,90 @@
      ],
      [
       4,
-      6
+      5
+     ],
+     [
+      5,
+      5
      ]
     ]
    },
    {
-    "word": "LIVE",
+    "word": "FAMILY",
     "cells": [
      [
       6,
-      0
+      2
      ],
      [
-      7,
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "TIKTOK",
+    "cells": [
+     [
+      9,
       1
      ],
      [
-      8,
+      9,
       2
      ],
      [
       9,
       3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
      ]
     ]
    },
    {
-    "word": "THAI",
+    "word": "CHUD",
     "cells": [
      [
-      4,
-      1
+      6,
+      8
      ],
      [
-      3,
-      2
+      7,
+      8
      ],
      [
-      2,
-      3
+      8,
+      8
      ],
      [
-      1,
-      4
+      9,
+      8
      ]
     ]
    },
@@ -381,20 +376,41 @@
     "word": "DUCK",
     "cells": [
      [
-      4,
-      8
+      0,
+      2
      ],
      [
-      5,
-      8
+      1,
+      2
      ],
      [
-      6,
-      8
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "LOVE",
+    "cells": [
+     [
+      7,
+      3
      ],
      [
       7,
-      8
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
      ]
     ]
    }
@@ -403,50 +419,50 @@
  "sudoku": {
   "puzzle": [
    [
-    1,
     0,
-    0,
-    3,
-    0,
-    6
-   ],
-   [
     0,
     5,
     0,
+    6,
+    2
+   ],
+   [
     0,
+    0,
+    0,
+    0,
+    3,
+    5
+   ],
+   [
+    5,
+    0,
+    6,
     2,
-    4
+    1,
+    3
+   ],
+   [
+    2,
+    0,
+    3,
+    0,
+    0,
+    0
    ],
    [
     6,
     0,
-    2,
-    4,
-    0,
-    0
-   ],
-   [
-    0,
-    3,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    5,
-    0,
     1,
     0,
     0,
-    0
+    4
    ],
    [
-    0,
-    4,
     3,
-    5,
+    0,
+    0,
+    6,
     0,
     0
    ]
@@ -454,50 +470,50 @@
   "solution": [
    [
     1,
-    2,
-    4,
     3,
     5,
-    6
-   ],
-   [
-    3,
-    5,
-    6,
-    1,
-    2,
-    4
-   ],
-   [
-    6,
-    1,
-    2,
     4,
+    6,
+    2
+   ],
+   [
+    4,
+    6,
+    2,
+    1,
     3,
     5
    ],
    [
+    5,
     4,
-    3,
-    5,
     6,
-    1,
-    2
-   ],
-   [
-    5,
-    6,
-    1,
     2,
-    4,
+    1,
     3
    ],
    [
     2,
-    4,
+    1,
     3,
     5,
+    4,
+    6
+   ],
+   [
     6,
+    2,
+    1,
+    3,
+    5,
+    4
+   ],
+   [
+    3,
+    5,
+    4,
+    6,
+    2,
     1
    ]
   ]

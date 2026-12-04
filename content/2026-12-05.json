@@ -1,0 +1,521 @@
+{
+ "issue_no": 54,
+ "tagline": "วันพ่อแห่งชาติ 5 ธ.ค. · ทำเนียบฯ ยืนยันระบบถูกเจาะ · ชุดไทยกวาด 52 ล้านเอ็นเกจเมนต์",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Today is Father's Day; the public holiday moves to Monday, December 7",
+   "th": "วันนี้ 5 ธ.ค. วันพ่อแห่งชาติ ตรงกับวันเสาร์ จึงมีวันหยุดชดเชยวันจันทร์ที่ 7 ธ.ค. ได้หยุดยาว 3 วัน",
+   "en": "A long weekend to spend with family.",
+   "source": "timeanddate.com",
+   "url": "https://www.timeanddate.com/holidays/thailand/fathers-day"
+  },
+  {
+   "title": "Government confirms cyberattack on PM's Office systems",
+   "th": "รัฐบาลยืนยันระบบสารสนเทศของสำนักนายกฯ ถูกเจาะ และข้อมูลกรมการกงสุลบางส่วนรั่ว สั่ง สกมช. ตรวจสอบด่วน ขณะที่โฆษกฯ ระบุว่าไม่มีความลับราชการหลุด",
+   "en": "A good day to change your passwords.",
+   "source": "Thai Enquirer",
+   "url": "https://www.thaienquirer.com/76743/thai-enquirer-news-summary-december-4-2026/"
+  },
+  {
+   "title": "Police cut links to 40 Myanmar scam bases",
+   "th": "ตำรวจไซเบอร์ร่วม FBI, Meta และ 12 ประเทศ ตัดอินเทอร์เน็ตและโทรศัพท์ของแก๊งคอลเซ็นเตอร์ 40 แห่งในเมียนมา จับผู้ต้องหา 50 คน และระงับบัญชี Facebook จำนวนมาก",
+   "en": "Fewer scam calls, hopefully.",
+   "source": "Thailand News",
+   "url": "https://thailandnews.org/crime/police-cut-links-to-40-myanmar-scam-bases"
+  },
+  {
+   "title": "Chinese safety fears weigh on tourism recovery",
+   "th": "นักท่องเที่ยวจีนเดือน พ.ย. ลดลง 16.5% เทียบปีก่อน จากความกังวลเรื่องความปลอดภัย",
+   "en": "Tourism is still finding its feet.",
+   "source": "Thailand News",
+   "url": "https://thailandnews.org/business/chinese-safety-fears-weigh-on-thailand-s-tourism-recovery"
+  }
+ ],
+ "world": [
+  {
+   "title": "OpenAI, Anthropic and Microsoft urge switch to post-quantum encryption",
+   "th": "บริษัทเทคใหญ่ออกแถลงการณ์ร่วม เรียกร้องให้เปลี่ยนไปใช้การเข้ารหัสแบบทนควอนตัมโดยเร็ว หลังการค้นพบใหม่ด้าน AI",
+   "en": "\"No longer a drill\" for online security.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/theguardian/2026/dec/04"
+  },
+  {
+   "title": "Strike on Kyiv shopping centre kills at least five",
+   "th": "รัสเซียโจมตีห้างในเคียฟช่วงกลางวัน มีผู้เสียชีวิตอย่างน้อย 5 คน",
+   "en": "Daytime attacks on Ukraine continue.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
+  },
+  {
+   "title": "Deadly unrest in Indonesia's Papua region",
+   "th": "ความไม่สงบในภูมิภาคปาปัวของอินโดนีเซีย มีผู้เสียชีวิตอย่างน้อย 62 คน",
+   "en": "A tense time for our neighbour.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261204/621645776c5a498aa57e1af3c9f86bad/c.html"
+  }
+ ],
+ "social": [
+  {
+   "title": "Wisesight: Chud Thai drew 52 million engagements in three months",
+   "th": "195,190 ข้อความ 52 ล้านเอ็นเกจเมนต์ Facebook มีโพสต์มากสุด แต่ TikTok แค่ 7% ของโพสต์กลับได้ 19 ล้านเอ็นเกจเมนต์ คลิปฮิตคือถ่ายบัตรประชาชนในชุดไทย และน้องคอร์กี้ใส่ชุดไทยเดินปากคลองตลาด",
+   "why": "ข้อมูลยืนยันว่าคลิปสั้นแนวน่ารัก/สัตว์ใส่ชุดไทยได้ผลดีบน TikTok ทำเป็ดใส่ชุดไทยแบบสุภาพได้",
+   "source": "THE STANDARD",
+   "url": "https://thestandard.co/wisesight-thai-dress-unesco-social-data/"
+  },
+  {
+   "title": "TikTok launches 'The Year on TikTok 2026'",
+   "th": "TikTok เปิดฟีเจอร์สรุปปีในแอป พร้อมประกาศคลิป/เพลงฮิตแห่งปี เพลงอันดับ 1 คือ 'hate that i made you love me' ของ Ariana Grande",
+   "why": "ฤดูสรุปปีมาแล้ว ทำคอนเทนต์ 'สรุปปีของเป็ด' ให้ทันกระแสได้",
+   "source": "TikTok Newsroom",
+   "url": "https://newsroom.tiktok.com/?lang=en"
+  },
+  {
+   "title": "YouTube Insights launches for advertisers",
+   "th": "YouTube อัปเกรด Insights Finder เป็น YouTube Insights ใช้ AI จับเทรนด์ที่กำลังขึ้น ดูครีเอเตอร์ที่กำลังพูดถึงสินค้า และวัดการมองเห็นแบรนด์ทั้งแบบโฆษณาและออร์แกนิก",
+   "why": "เครื่องมือใหม่ช่วยหาเทรนด์ก่อนพีกได้ ถ้าทำแคมเปญ YouTube ให้ลองใช้",
+   "source": "Google Blog",
+   "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+  },
+  {
+   "title": "Meta and Videowise turn live shopping streams into ads",
+   "th": "แบรนด์สามารถถ่ายทอดไลฟ์ขายของเป็นโฆษณา Facebook Live Video Ads ได้ ส่วน Instagram จะตามมาเร็วๆ นี้",
+   "why": "ไลฟ์ขายของบน FB ยิงแอดได้ตรงขึ้น น่าจับตาถ้าทำงานกับแบรนด์ขายของ",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261204948321/en/Videowise-Partners-with-Meta-to-Help-Brands-Run-Live-Shopping-Streams-as-Ads"
+  },
+  {
+   "title": "Instagram adds Theme Song for chats and saving sounds to Apple Music",
+   "th": "IG ให้ตั้งเพลงประจำแชตส่วนตัว และเซฟเสียงที่ชอบไปไว้ใน Apple Music ได้",
+   "why": "เสียงที่ชอบในรีลเก็บไว้ใช้ต่อได้ง่ายขึ้น สะดวกตอนหาเพลงทำคอนเทนต์",
+   "source": "SocialBee",
+   "url": "https://socialbee.com/blog/instagram-updates-news-features/"
+  }
+ ],
+ "lifestyle": {
+  "title": "A gentle Father's Day weekend",
+  "body": "วันหยุดยาว 3 วัน ชวนครอบครัวเดินเล่นเบาๆ ในสวนหรือในห้าง ทานอาหารที่มีธาตุเหล็กอย่างผักใบเขียวกับไข่ และออกรับแดดเช้าสักนิดเพื่อวิตามินดี อย่าออกกำลังตอนท้องว่างนะ",
+  "note": "Slow down, enjoy family time"
+ },
+ "word": {
+  "word": "breach",
+  "pos": "n.",
+  "ipa": "/briːtʃ/",
+  "th": "การเจาะระบบ การละเมิด",
+  "def": "an act of breaking into a system or breaking a rule.",
+  "ex": "After the data breach, everyone changed their passwords."
+ },
+ "english": {
+  "title": "Plans for Father's Day",
+  "dialogue": [
+   [
+    "Friend",
+    "Any plans for the long weekend?"
+   ],
+   [
+    "Nadda",
+    "I'm having lunch with my family for Father's Day."
+   ],
+   [
+    "Friend",
+    "That's lovely. Where are you going?"
+   ],
+   [
+    "Nadda",
+    "A quiet café near home. Dad loves their coffee."
+   ],
+   [
+    "Friend",
+    "Sounds perfect. Enjoy your family time!"
+   ],
+   [
+    "Nadda",
+    "Thanks, you too!"
+   ]
+  ],
+  "vocab": [
+   [
+    "long weekend",
+    "วันหยุดยาว"
+   ],
+   [
+    "quiet",
+    "เงียบสงบ"
+   ],
+   [
+    "near home",
+    "ใกล้บ้าน"
+   ],
+   [
+    "family time",
+    "เวลาของครอบครัว"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "Why is the holiday on Monday?",
+   "body": "เมื่อวันหยุดราชการตรงกับเสาร์หรืออาทิตย์ จะมีวันหยุดชดเชยวันทำการถัดไป ปีนี้ 5 ธ.ค. ตรงกับวันเสาร์ จึงหยุดชดเชยวันจันทร์ 7 ธ.ค."
+  },
+  {
+   "title": "What is post-quantum encryption?",
+   "body": "การเข้ารหัสแบบใหม่ที่ออกแบบให้คอมพิวเตอร์ควอนตัมในอนาคตถอดรหัสไม่ได้ เพื่อปกป้องข้อมูลอย่างรหัสผ่านและธุรกรรมธนาคาร"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1927",
+   "text": "King Bhumibol Adulyadej was born; Thailand marks his birthday as National Father's Day."
+  },
+  {
+   "year": "1933",
+   "text": "Prohibition ended in the United States."
+  }
+ ],
+ "three_things": [
+  "Plan a small treat for Dad this weekend",
+  "Change one important password",
+  "Use 'breach' in a sentence today"
+ ],
+ "date": "2026-12-05",
+ "weather": {
+  "max": 35,
+  "min": 26,
+  "rain": 49,
+  "uv": 7,
+  "cond": "Light drizzle",
+  "humidity": 86,
+  "source": "Open-Meteo",
+  "fetched": "06:20"
+ },
+ "wordsearch": {
+  "grid": [
+   "UFDFTFDVSR",
+   "CWUFRAEBVF",
+   "YECBCTVPBN",
+   "TEKFWHSFAB",
+   "RKEILEGBWR",
+   "AEUGERUDOE",
+   "FNFAMILYCA",
+   "ODSLOVETHC",
+   "VYGEIFVNUH",
+   "LTIKTOKODT"
+  ],
+  "words": [
+   {
+    "word": "WEEKEND",
+    "cells": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "BREACH",
+    "cells": [
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "FATHER",
+    "cells": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "FAMILY",
+    "cells": [
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "TIKTOK",
+    "cells": [
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "CHUD",
+    "cells": [
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      9,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "DUCK",
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "LOVE",
+    "cells": [
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    0,
+    0,
+    5,
+    0,
+    6,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    3,
+    5
+   ],
+   [
+    5,
+    0,
+    6,
+    2,
+    1,
+    3
+   ],
+   [
+    2,
+    0,
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    0,
+    1,
+    0,
+    0,
+    4
+   ],
+   [
+    3,
+    0,
+    0,
+    6,
+    0,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    1,
+    3,
+    5,
+    4,
+    6,
+    2
+   ],
+   [
+    4,
+    6,
+    2,
+    1,
+    3,
+    5
+   ],
+   [
+    5,
+    4,
+    6,
+    2,
+    1,
+    3
+   ],
+   [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6
+   ],
+   [
+    6,
+    2,
+    1,
+    3,
+    5,
+    4
+   ],
+   [
+    3,
+    5,
+    4,
+    6,
+    2,
+    1
+   ]
+  ]
+ }
+}
