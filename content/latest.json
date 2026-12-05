@@ -1,359 +1,258 @@
 {
- "issue_no": 54,
- "tagline": "วันพ่อแห่งชาติ 5 ธ.ค. · ทำเนียบฯ ยืนยันระบบถูกเจาะ · ชุดไทยกวาด 52 ล้านเอ็นเกจเมนต์",
+ "issue_no": 55,
+ "tagline": "สัปดาห์หน้าเริ่มอภิปรายไม่ไว้วางใจ · ไทยเพิ่ม 7 มาตรการดูแลนักท่องเที่ยวจีน · IG เปิดฟีเจอร์ Series",
  "thailand": [
   {
    "lead": true,
-   "title": "Today is Father's Day; the public holiday moves to Monday, December 7",
-   "th": "วันนี้ 5 ธ.ค. วันพ่อแห่งชาติ ตรงกับวันเสาร์ จึงมีวันหยุดชดเชยวันจันทร์ที่ 7 ธ.ค. ได้หยุดยาว 3 วัน",
-   "en": "A long weekend to spend with family.",
-   "source": "timeanddate.com",
-   "url": "https://www.timeanddate.com/holidays/thailand/fathers-day"
+   "title": "No-confidence debate against 18 ministers starts Monday",
+   "th": "นายกฯ อนุทิน สั่งรัฐมนตรี 18 คนที่ถูกยื่นอภิปรายไม่ไว้วางใจเตรียมคำชี้แจงให้พร้อม การอภิปรายเริ่มวันจันทร์ และลงมติรายบุคคลวันที่ 11 ธ.ค.",
+   "en": "A busy week in parliament ahead.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/politics/40074311"
   },
   {
-   "title": "Government confirms cyberattack on PM's Office systems",
-   "th": "รัฐบาลยืนยันระบบสารสนเทศของสำนักนายกฯ ถูกเจาะ และข้อมูลกรมการกงสุลบางส่วนรั่ว สั่ง สกมช. ตรวจสอบด่วน ขณะที่โฆษกฯ ระบุว่าไม่มีความลับราชการหลุด",
-   "en": "A good day to change your passwords.",
-   "source": "Thai Enquirer",
-   "url": "https://www.thaienquirer.com/76743/thai-enquirer-news-summary-december-4-2026/"
+   "title": "Thailand unveils seven safety measures to win back Chinese tourists",
+   "th": "รัฐบาลประกาศ 7 มาตรการความปลอดภัย ทั้งคัดกรองที่สนามบินและด่านชายแดน แลกข้อมูลผู้เดินทางกับจีน และมาตรฐาน Trusted Thailand หลังนักท่องเที่ยวจีนเดือน พ.ย. ลดลง 16.5%",
+   "en": "Safety first for tourism.",
+   "source": "The Bangkok Guide",
+   "url": "https://www.thebangkokguide.org/news/2026-12-05/"
   },
   {
-   "title": "Police cut links to 40 Myanmar scam bases",
-   "th": "ตำรวจไซเบอร์ร่วม FBI, Meta และ 12 ประเทศ ตัดอินเทอร์เน็ตและโทรศัพท์ของแก๊งคอลเซ็นเตอร์ 40 แห่งในเมียนมา จับผู้ต้องหา 50 คน และระงับบัญชี Facebook จำนวนมาก",
-   "en": "Fewer scam calls, hopefully.",
-   "source": "Thailand News",
-   "url": "https://thailandnews.org/crime/police-cut-links-to-40-myanmar-scam-bases"
+   "title": "DSI weighs Gun Jompalang Foundation fund case",
+   "th": "DSI เตรียมพิจารณารับคดีกล่าวหาการใช้เงินบริจาคมูลนิธิกันจอมพลังไม่เหมาะสม",
+   "en": "Donors are watching closely.",
+   "source": "Thai PBS World",
+   "url": "https://www.thaipbsworld.com/world/573792"
   },
   {
-   "title": "Chinese safety fears weigh on tourism recovery",
-   "th": "นักท่องเที่ยวจีนเดือน พ.ย. ลดลง 16.5% เทียบปีก่อน จากความกังวลเรื่องความปลอดภัย",
-   "en": "Tourism is still finding its feet.",
-   "source": "Thailand News",
-   "url": "https://thailandnews.org/business/chinese-safety-fears-weigh-on-thailand-s-tourism-recovery"
+   "title": "Thailand and Myanmar urged to run joint water checks",
+   "th": "รัฐบาลผลักดันให้ไทยและเมียนมาตรวจคุณภาพน้ำในแม่น้ำชายแดนร่วมกัน",
+   "en": "Clean rivers matter to everyone.",
+   "source": "Bangkok Post (Magzter)",
+   "url": "https://www.magzter.com/stories/newspaper/Bangkok-Post/GOVT-PRESSES-FOR-JOINT-INSPECTIONS"
   }
  ],
  "world": [
   {
-   "title": "OpenAI, Anthropic and Microsoft urge switch to post-quantum encryption",
-   "th": "บริษัทเทคใหญ่ออกแถลงการณ์ร่วม เรียกร้องให้เปลี่ยนไปใช้การเข้ารหัสแบบทนควอนตัมโดยเร็ว หลังการค้นพบใหม่ด้าน AI",
-   "en": "\"No longer a drill\" for online security.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/theguardian/2026/dec/04"
+   "title": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+   "th": "เครื่องบิน F-16 ของสหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยเหลือปลอดภัย สาเหตุยังไม่ชัดเจน",
+   "en": "The pilot is safe.",
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   },
   {
-   "title": "Strike on Kyiv shopping centre kills at least five",
-   "th": "รัสเซียโจมตีห้างในเคียฟช่วงกลางวัน มีผู้เสียชีวิตอย่างน้อย 5 คน",
-   "en": "Daytime attacks on Ukraine continue.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
-  },
-  {
-   "title": "Deadly unrest in Indonesia's Papua region",
-   "th": "ความไม่สงบในภูมิภาคปาปัวของอินโดนีเซีย มีผู้เสียชีวิตอย่างน้อย 62 คน",
-   "en": "A tense time for our neighbour.",
+   "title": "Fire at Russia's Sarov nuclear research centre kills five",
+   "th": "เกิดไฟไหม้ที่ศูนย์วิจัยนิวเคลียร์ซารอฟของรัสเซีย มีผู้เสียชีวิต 5 คน",
+   "en": "An investigation is under way.",
    "source": "Xinhua",
-   "url": "https://english.news.cn/20261204/621645776c5a498aa57e1af3c9f86bad/c.html"
+   "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html"
+  },
+  {
+   "title": "John Bolton sentenced to six months",
+   "th": "อดีตที่ปรึกษาความมั่นคงสหรัฐฯ จอห์น โบลตัน ถูกตัดสินจำคุก 6 เดือนและปรับกว่า 2 ล้านดอลลาร์ ฐานเก็บข้อมูลลับ",
+   "en": "A rare case for a former top official.",
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
   }
  ],
  "social": [
   {
-   "title": "Wisesight: Chud Thai drew 52 million engagements in three months",
-   "th": "195,190 ข้อความ 52 ล้านเอ็นเกจเมนต์ Facebook มีโพสต์มากสุด แต่ TikTok แค่ 7% ของโพสต์กลับได้ 19 ล้านเอ็นเกจเมนต์ คลิปฮิตคือถ่ายบัตรประชาชนในชุดไทย และน้องคอร์กี้ใส่ชุดไทยเดินปากคลองตลาด",
-   "why": "ข้อมูลยืนยันว่าคลิปสั้นแนวน่ารัก/สัตว์ใส่ชุดไทยได้ผลดีบน TikTok ทำเป็ดใส่ชุดไทยแบบสุภาพได้",
-   "source": "THE STANDARD",
-   "url": "https://thestandard.co/wisesight-thai-dress-unesco-social-data/"
+   "title": "Instagram launches 'Series' for episodic Reels",
+   "th": "IG เปิดตัว Series รวมรีลที่เกี่ยวข้องเป็นตอนๆ ให้คนดูเรียงลำดับได้ เริ่มจากครีเอเตอร์บางกลุ่มก่อน",
+   "why": "คอนเทนต์เป็นตอน เช่น คอมมิกเป็ดหรือเบื้องหลังทำเกม จัดเป็นซีรีส์ให้คนดูต่อได้ง่ายขึ้น",
+   "source": "TV Guararapes",
+   "url": "https://www.tvguararapes.com.br/tecnologia/2026/12/01/instagram-organiza-reels-em-series-para-facilitar-videos-em-capitulos.html"
   },
   {
-   "title": "TikTok launches 'The Year on TikTok 2026'",
-   "th": "TikTok เปิดฟีเจอร์สรุปปีในแอป พร้อมประกาศคลิป/เพลงฮิตแห่งปี เพลงอันดับ 1 คือ 'hate that i made you love me' ของ Ariana Grande",
-   "why": "ฤดูสรุปปีมาแล้ว ทำคอนเทนต์ 'สรุปปีของเป็ด' ให้ทันกระแสได้",
+   "title": "TikTok adds an AI-content checker and Likeness Detection",
+   "th": "TikTok เปิดเครื่องมือให้ทุกคนเช็กได้ว่าคอนเทนต์ทำ/แก้ด้วย AI ของ TikTok หรือไม่ และเริ่มปล่อย Likeness Detection ให้ครีเอเตอร์แจ้งคลิป AI ที่ใช้หน้าตาตัวเองโดยไม่ยินยอม",
+   "why": "งานที่ใช้ AI ควรติดป้ายให้ชัด เพื่อความน่าเชื่อถือของแบรนด์",
    "source": "TikTok Newsroom",
-   "url": "https://newsroom.tiktok.com/?lang=en"
+   "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150"
   },
   {
-   "title": "YouTube Insights launches for advertisers",
-   "th": "YouTube อัปเกรด Insights Finder เป็น YouTube Insights ใช้ AI จับเทรนด์ที่กำลังขึ้น ดูครีเอเตอร์ที่กำลังพูดถึงสินค้า และวัดการมองเห็นแบรนด์ทั้งแบบโฆษณาและออร์แกนิก",
-   "why": "เครื่องมือใหม่ช่วยหาเทรนด์ก่อนพีกได้ ถ้าทำแคมเปญ YouTube ให้ลองใช้",
-   "source": "Google Blog",
-   "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+   "title": "Meta folds Messenger Kids into Messenger",
+   "th": "Meta ย้าย Messenger Kids ไปเป็นโปรไฟล์ใน Messenger ผู้ปกครองดูแชต ตั้งเวลาใช้งาน และควบคุมผ่าน Family Center ได้มากขึ้น",
+   "why": "แพลตฟอร์มเข้มเรื่องผู้ใช้เด็กมากขึ้น คอนเทนต์เกมสำหรับครอบครัวต้องสุภาพและปลอดภัย",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
   },
   {
-   "title": "Meta and Videowise turn live shopping streams into ads",
-   "th": "แบรนด์สามารถถ่ายทอดไลฟ์ขายของเป็นโฆษณา Facebook Live Video Ads ได้ ส่วน Instagram จะตามมาเร็วๆ นี้",
-   "why": "ไลฟ์ขายของบน FB ยิงแอดได้ตรงขึ้น น่าจับตาถ้าทำงานกับแบรนด์ขายของ",
-   "source": "Business Wire",
-   "url": "https://www.businesswire.com/news/home/20261204948321/en/Videowise-Partners-with-Meta-to-Help-Brands-Run-Live-Shopping-Streams-as-Ads"
+   "title": "Chud Thai stays Thailand's biggest social trend",
+   "th": "หลังยูเนสโกขึ้นทะเบียนชุดไทย กระแสโพสต์ชุดไทยทำบัตร ชุดไทยเที่ยว ลุคชุดไทยด้วย AI และสัตว์เลี้ยงใส่ชุดไทย รวมกว่า 52 ล้านเอ็นเกจเมนต์",
+   "why": "กระแสยังแรง ทำคอนเทนต์ชุดไทยแบบน่ารักและให้เกียรติได้อีกระยะ",
+   "source": "ฐานเศรษฐกิจ",
+   "url": "https://www.thansettakij.com/economy/675255"
   },
   {
-   "title": "Instagram adds Theme Song for chats and saving sounds to Apple Music",
-   "th": "IG ให้ตั้งเพลงประจำแชตส่วนตัว และเซฟเสียงที่ชอบไปไว้ใน Apple Music ได้",
-   "why": "เสียงที่ชอบในรีลเก็บไว้ใช้ต่อได้ง่ายขึ้น สะดวกตอนหาเพลงทำคอนเทนต์",
-   "source": "SocialBee",
-   "url": "https://socialbee.com/blog/instagram-updates-news-features/"
+   "title": "Skims roasts its own advent calendar flop",
+   "th": "Skims ทำโฆษณาล้อตัวเองเรื่องปฏิทินคริสต์มาสที่เคยเป็นดราม่า จนรุ่นใหม่ขายหมด",
+   "why": "การหยิบเรื่องพลาดของแบรนด์มาเล่นแบบขำๆ ทำให้คนรู้สึกใกล้ชิด ถ้าใช้จังหวะถูก",
+   "source": "The Tab",
+   "url": "https://thetab.com/2026/12/04/skims-roasts-itself-in-hilarious-advert-for-new-advent-calendar-after-viral-scandal"
+  },
+  {
+   "title": "Coca-Cola Japan's 'Screaming Chicken' turns a TikTok sound into a promo",
+   "th": "โค้กญี่ปุ่นนำเสียงไก่ยางร้องจาก TikTok มาทำแคมเปญแจกโค้กคู่ไก่ทอด ทำให้คนพูดถึงแบรนด์เพิ่มขึ้น 627%",
+   "why": "เสียงไวรัลเปลี่ยนเป็นกลไกแคมเปญได้ ลองคิดเสียงเป็ดน่ารักๆ สำหรับเกม",
+   "source": "The Drum",
+   "url": "https://www.thedrum.com/awards-case-study/a-rubber-chicken-s-scream-became-coca-cola-s-chicken-pairing-strategy-in-japan"
   }
  ],
  "lifestyle": {
-  "title": "A gentle Father's Day weekend",
-  "body": "วันหยุดยาว 3 วัน ชวนครอบครัวเดินเล่นเบาๆ ในสวนหรือในห้าง ทานอาหารที่มีธาตุเหล็กอย่างผักใบเขียวกับไข่ และออกรับแดดเช้าสักนิดเพื่อวิตามินดี อย่าออกกำลังตอนท้องว่างนะ",
-  "note": "Slow down, enjoy family time"
+  "title": "A slow Sunday in the long weekend",
+  "body": "วันอาทิตย์กลางวันหยุดยาว ลองเดินเล่นเบาๆ หรือยืดเส้นตอนเช้าหลังกินอาหารเช้า เลือกเมนูที่มีธาตุเหล็กอย่างไข่ ผักใบเขียว และรับแดดเช้าสักนิดเพื่อวิตามินดี ถ้าฝุ่นเยอะให้ใส่หน้ากากนะ",
+  "note": "Rest well, move gently"
  },
  "word": {
-  "word": "breach",
+  "word": "episode",
   "pos": "n.",
-  "ipa": "/briːtʃ/",
-  "th": "การเจาะระบบ การละเมิด",
-  "def": "an act of breaking into a system or breaking a rule.",
-  "ex": "After the data breach, everyone changed their passwords."
+  "ipa": "/ˈepɪsəʊd/",
+  "th": "ตอน (ของซีรีส์)",
+  "def": "one part of a story or series that is shown separately.",
+  "ex": "I posted the first episode of my duck comic today."
  },
  "english": {
-  "title": "Plans for Father's Day",
+  "title": "Planning a Singapore trip",
   "dialogue": [
    [
     "Friend",
-    "Any plans for the long weekend?"
+    "Are you ready for Singapore this month?"
    ],
    [
     "Nadda",
-    "I'm having lunch with my family for Father's Day."
+    "Almost! I'm making a list of places to visit."
    ],
    [
     "Friend",
-    "That's lovely. Where are you going?"
+    "Nice. Where do you want to go first?"
    ],
    [
     "Nadda",
-    "A quiet café near home. Dad loves their coffee."
+    "Gardens by the Bay, and some cute cafés."
    ],
    [
     "Friend",
-    "Sounds perfect. Enjoy your family time!"
+    "Don't forget to try the local food!"
    ],
    [
     "Nadda",
-    "Thanks, you too!"
+    "Of course, chicken rice is on my list."
    ]
   ],
   "vocab": [
    [
-    "long weekend",
-    "วันหยุดยาว"
+    "make a list",
+    "ทำรายการ"
    ],
    [
-    "quiet",
-    "เงียบสงบ"
+    "places to visit",
+    "ที่เที่ยว"
    ],
    [
-    "near home",
-    "ใกล้บ้าน"
+    "local food",
+    "อาหารท้องถิ่น"
    ],
    [
-    "family time",
-    "เวลาของครอบครัว"
+    "on my list",
+    "อยู่ในลิสต์ของฉัน"
    ]
   ]
  },
  "know": [
   {
-   "title": "Why is the holiday on Monday?",
-   "body": "เมื่อวันหยุดราชการตรงกับเสาร์หรืออาทิตย์ จะมีวันหยุดชดเชยวันทำการถัดไป ปีนี้ 5 ธ.ค. ตรงกับวันเสาร์ จึงหยุดชดเชยวันจันทร์ 7 ธ.ค."
+   "title": "What is a no-confidence debate?",
+   "body": "การอภิปรายที่ฝ่ายค้านตั้งคำถามการทำงานของรัฐมนตรี แล้วสภาลงมติว่าจะยังไว้วางใจให้ทำงานต่อหรือไม่"
   },
   {
-   "title": "What is post-quantum encryption?",
-   "body": "การเข้ารหัสแบบใหม่ที่ออกแบบให้คอมพิวเตอร์ควอนตัมในอนาคตถอดรหัสไม่ได้ เพื่อปกป้องข้อมูลอย่างรหัสผ่านและธุรกรรมธนาคาร"
+   "title": "What are Instagram Series?",
+   "body": "ฟีเจอร์รวมรีลหลายคลิปเป็นตอนๆ เหมือนซีรีส์ คนดูกดดูต่อตามลำดับได้โดยไม่ต้องไล่หาในโปรไฟล์"
   }
  ],
  "on_this_day": [
   {
-   "year": "1927",
-   "text": "King Bhumibol Adulyadej was born; Thailand marks his birthday as National Father's Day."
+   "year": "1877",
+   "text": "Thomas Edison demonstrated the phonograph for the first time (reported in early December 1877)."
   },
   {
-   "year": "1933",
-   "text": "Prohibition ended in the United States."
+   "year": "1884",
+   "text": "The Washington Monument was completed in the United States."
   }
  ],
  "three_things": [
-  "Plan a small treat for Dad this weekend",
-  "Change one important password",
-  "Use 'breach' in a sentence today"
+  "Take a gentle morning walk after breakfast",
+  "Write a short list of places for your Singapore trip",
+  "Use 'episode' in a sentence today"
  ],
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "weather": {
   "max": 35,
   "min": 26,
-  "rain": 49,
+  "rain": 69,
   "uv": 7,
   "cond": "Light drizzle",
-  "humidity": 86,
+  "humidity": 84,
   "source": "Open-Meteo",
-  "fetched": "06:20"
+  "fetched": "06:23"
  },
  "wordsearch": {
   "grid": [
-   "UFDFTFDVSR",
-   "CWUFRAEBVF",
-   "YECBCTVPBN",
-   "TEKFWHSFAB",
-   "RKEILEGBWR",
-   "AEUGERUDOE",
-   "FNFAMILYCA",
-   "ODSLOVETHC",
-   "VYGEIFVNUH",
-   "LTIKTOKODT"
+   "VBWIPVADBC",
+   "SEPISODEVS",
+   "TTJJPJHVIU",
+   "PRWVCDRDAN",
+   "MAYWAUEASD",
+   "IVYNFCEIEA",
+   "YEJDEKLVRY",
+   "FLAPBCSWIS",
+   "NNYRESTOEA",
+   "OBWKFCLYSJ"
   ],
   "words": [
    {
-    "word": "WEEKEND",
+    "word": "EPISODE",
     "cells": [
      [
       1,
       1
      ],
      [
-      2,
-      1
-     ],
-     [
-      3,
-      1
-     ],
-     [
-      4,
-      1
-     ],
-     [
-      5,
-      1
-     ],
-     [
-      6,
-      1
-     ],
-     [
-      7,
-      1
-     ]
-    ]
-   },
-   {
-    "word": "BREACH",
-    "cells": [
-     [
-      3,
-      9
-     ],
-     [
-      4,
-      9
-     ],
-     [
-      5,
-      9
-     ],
-     [
-      6,
-      9
-     ],
-     [
-      7,
-      9
-     ],
-     [
-      8,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "FATHER",
-    "cells": [
-     [
-      0,
-      5
-     ],
-     [
       1,
-      5
-     ],
-     [
-      2,
-      5
-     ],
-     [
-      3,
-      5
-     ],
-     [
-      4,
-      5
-     ],
-     [
-      5,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "FAMILY",
-    "cells": [
-     [
-      6,
       2
      ],
      [
-      6,
+      1,
       3
      ],
      [
-      6,
+      1,
       4
      ],
      [
-      6,
+      1,
       5
      ],
      [
-      6,
+      1,
       6
      ],
      [
-      6,
+      1,
       7
      ]
     ]
    },
    {
-    "word": "TIKTOK",
+    "word": "SERIES",
     "cells": [
      [
-      9,
-      1
+      4,
+      8
      ],
      [
-      9,
-      2
+      5,
+      8
      ],
-     [
-      9,
-      3
-     ],
-     [
-      9,
-      4
-     ],
-     [
-      9,
-      5
-     ],
-     [
-      9,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "CHUD",
-    "cells": [
      [
       6,
       8
@@ -369,6 +268,89 @@
      [
       9,
       8
+     ]
+    ]
+   },
+   {
+    "word": "TRAVEL",
+    "cells": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "SUNDAY",
+    "cells": [
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "REELS",
+    "cells": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      7,
+      6
      ]
     ]
    },
@@ -376,40 +358,61 @@
     "word": "DUCK",
     "cells": [
      [
-      0,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      2,
-      2
-     ],
-     [
       3,
-      2
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
      ]
     ]
    },
    {
-    "word": "LOVE",
+    "word": "CAFE",
     "cells": [
      [
-      7,
-      3
-     ],
-     [
-      7,
+      3,
       4
      ],
      [
-      7,
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "REST",
+    "cells": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
       5
      ],
      [
-      7,
+      8,
       6
      ]
     ]
@@ -420,100 +423,100 @@
   "puzzle": [
    [
     0,
-    0,
-    5,
-    0,
-    6,
-    2
-   ],
-   [
-    0,
-    0,
+    1,
     0,
     0,
     3,
-    5
+    0
    ],
    [
+    0,
+    0,
+    4,
     5,
     0,
-    6,
-    2,
+    2
+   ],
+   [
+    3,
+    4,
+    5,
     1,
+    2,
+    6
+   ],
+   [
+    0,
+    2,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    4,
+    5,
+    1,
+    2,
+    6,
     3
    ],
    [
     2,
     0,
     3,
-    0,
-    0,
-    0
-   ],
-   [
-    6,
-    0,
-    1,
-    0,
-    0,
-    4
-   ],
-   [
-    3,
-    0,
-    0,
-    6,
-    0,
+    4,
+    5,
     0
    ]
   ],
   "solution": [
    [
-    1,
-    3,
     5,
-    4,
+    1,
+    2,
     6,
+    3,
+    4
+   ],
+   [
+    6,
+    3,
+    4,
+    5,
+    1,
     2
    ],
    [
-    4,
-    6,
-    2,
-    1,
     3,
+    4,
+    5,
+    1,
+    2,
+    6
+   ],
+   [
+    1,
+    2,
+    6,
+    3,
+    4,
     5
    ],
    [
-    5,
     4,
-    6,
-    2,
+    5,
     1,
+    2,
+    6,
     3
    ],
    [
     2,
-    1,
-    3,
-    5,
-    4,
-    6
-   ],
-   [
     6,
-    2,
-    1,
     3,
-    5,
-    4
-   ],
-   [
-    3,
-    5,
     4,
-    6,
-    2,
+    5,
     1
    ]
   ]
