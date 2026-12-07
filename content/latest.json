@@ -1,360 +1,272 @@
 {
- "issue_no": 56,
- "tagline": "วันนี้เริ่มอภิปรายไม่ไว้วางใจ 18 รัฐมนตรี · กทม.ระวังน้ำทะเลหนุน 8–17 ธ.ค. · กระแสชุดไทยหลัง UNESCO",
+ "issue_no": 57,
+ "tagline": "อภิปรายไม่ไว้วางใจวันที่ 2 · แบงก์ชาติคงดอกเบี้ย 1% · Instagram เพิ่มฟีด Following สำหรับวัยรุ่น",
  "thailand": [
   {
    "lead": true,
-   "title": "No-confidence debate against 18 ministers opens today",
-   "th": "ฝ่ายค้านเปิดอภิปรายไม่ไว้วางใจนายกฯ อนุทิน และรัฐมนตรีรวม 18 คน วันที่ 7–10 ธ.ค. กรอบเวลา 72 ชั่วโมง และลงมติรายบุคคลวันที่ 11 ธ.ค.",
-   "en": "Four busy days in parliament.",
-   "source": "Thai PBS",
-   "url": "https://www.thaipbs.or.th/news/content/573819"
+   "title": "Censure debate continues: PM and 17 Bhumjaithai ministers under fire",
+   "th": "ฝ่ายค้านนำโดยณัฐพงษ์ เรืองปัญญาวุฒิ เปิดอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีภูมิใจไทย 17 คน กล่าวหาใช้อำนาจเพื่อพรรค คาดลงมติวันที่ 11 ธ.ค. และรัฐบาลเสียงข้างมากน่าจะผ่านไปได้",
+   "en": "Day two of a four-day debate.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/politics/3367956/censure-debate-underway-targets-only-pm-bhumjaithai-ministers"
   },
   {
-   "title": "Bangkok and six provinces warned of high tides on Dec 8–17",
-   "th": "ปภ.เตือน กทม. และ 6 จังหวัดภาคกลางเฝ้าระวังน้ำทะเลหนุนสูง 8–17 ธ.ค. ช่วงเสี่ยงคือราว 08.00–13.00 น. พื้นที่ริมเจ้าพระยานอกแนวคันกั้นน้ำควรระวัง",
-   "en": "Check alerts if you live near the river.",
+   "title": "Bank of Thailand holds rate at 1%, lifts 2026 growth forecast to 2.4%",
+   "th": "กนง. มีมติเอกฉันท์คงดอกเบี้ยนโยบาย 1% เป็นครั้งที่ 4 ติดต่อกัน และปรับคาดการณ์ GDP ปี 2569 ขึ้นเป็น 2.4% จากความต้องการชิ้นส่วนอิเล็กทรอนิกส์และฮาร์ดแวร์ AI",
+   "en": "Steady rates, slightly brighter outlook.",
+   "source": "Thai Times",
+   "url": "https://thaitimes.com/bank-of-thailand-keeps-benchmark-interest-rate-unchanged-at-one-percent-while-upgrading-economic-growth-forecasts"
+  },
+  {
+   "title": "High-tide watch for Bangkok starts today (Dec 8–17)",
+   "th": "ปภ.เตือน กทม. และ 6 จังหวัดภาคกลางเฝ้าระวังน้ำทะเลหนุนสูง 8–17 ธ.ค. ช่วงเสี่ยงราว 08.00–13.00 น. พื้นที่ริมเจ้าพระยานอกแนวคันกั้นน้ำควรระวัง",
+   "en": "Check alerts if you're near the river.",
    "source": "Nation Thailand",
    "url": "https://www.nationthailand.com/news/general/40074310"
-  },
-  {
-   "title": "Myanmar farm imports to be tested for heavy metals",
-   "th": "ไทยเตรียมตรวจโลหะหนักในสินค้าเกษตรนำเข้าจากเมียนมาและประเทศกลุ่มเสี่ยง",
-   "en": "Food safety comes first.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3367650/myanmar-farm-imports-to-be-tested-for-heavy-metals"
-  },
-  {
-   "title": "Prachin Buri industrial-waste clean-up kicks off",
-   "th": "เริ่มงานฟื้นฟูและกำจัดกากอุตสาหกรรมปนเปื้อนในปราจีนบุรี",
-   "en": "A step toward cleaner land and water.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3367585/prachin-buri-detox-effort-kicks-off"
   }
  ],
  "world": [
   {
-   "title": "New Zealand Labour wins second election recount",
-   "th": "คณะกรรมการการเลือกตั้งนิวซีแลนด์ประกาศว่าพรรคแรงงานชนะการนับคะแนนใหม่รอบสองของการเลือกตั้งเดือนที่แล้ว",
-   "en": "Every vote counted, twice.",
-   "source": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4017331-reuters-world-news-summary"
+   "title": "133 countries sign declaration to protect the rules of war",
+   "th": "กว่า 130 ประเทศร่วมลงนามปฏิญญาที่จอร์แดนเพื่อรักษากฎหมายมนุษยธรรมระหว่างประเทศ ริเริ่มโดยจีน ฝรั่งเศส บราซิล จอร์แดน คาซัคสถาน แอฟริกาใต้ และ ICRC",
+   "en": "A rare moment of agreement.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-8-2026"
   },
   {
-   "title": "North Korea hails Kim's state visit to China",
-   "th": "สื่อเกาหลีเหนือระบุการเยือนจีนของคิม จองอึน และการพบสี จิ้นผิง เป็นการปิดปีที่สำคัญที่สุดของความสัมพันธ์สองประเทศ",
-   "en": "The first such state visit in over 40 years.",
-   "source": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4017331-reuters-world-news-summary"
+   "title": "Tankers catch fire in the Strait of Hormuz",
+   "th": "กองทัพอิหร่านระบุเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ เส้นทางขนส่งพลังงานสำคัญของโลก",
+   "en": "Worth watching for oil prices.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-8-2026"
   },
   {
-   "title": "Attack on Pakistan's Reko Diq mine kills eight",
-   "th": "กลุ่มติดอาวุธโจมตีเหมืองทองแดง-ทองคำ Reko Diq ในปากีสถาน มีผู้เสียชีวิต 8 คน รวมชาวต่างชาติ 3 คน",
-   "en": "A setback for investment in the region.",
-   "source": "Reuters via Devdiscourse",
-   "url": "https://www.devdiscourse.com/article/international/4017331-reuters-world-news-summary"
+   "title": "US State Department payment system breached",
+   "th": "NBC News รายงานว่าระบบโอนเงิน SHIFTS ของกระทรวงการต่างประเทศสหรัฐฯ ถูกเจาะเมื่อราวสองสัปดาห์ก่อน และยังปิดระบบเพื่อแก้ช่องโหว่",
+   "en": "Cybersecurity matters everywhere.",
+   "source": "Times of India (citing NBC News)",
+   "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-8/liveblog/136540150.cms"
   }
  ],
  "social": [
   {
-   "title": "Chud Thai goes viral after UNESCO listing",
-   "th": "หลัง UNESCO ขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ (2 ธ.ค.) คนไทยร่วมแต่งชุดไทยโพสต์จนเกิดเอ็นเกจเมนต์กว่า 52 ล้าน",
-   "why": "กระแสบวกที่ต่อยอดได้ เช่น ให้ตัวละครเป็ดใส่ชุดไทยแบบน่ารัก",
-   "source": "Prachachat",
-   "url": "https://www.prachachat.net/biz-movement/news-2106488"
+   "title": "Instagram adds a Following-only feed for US teens",
+   "th": "Instagram เปิดให้ Teen Accounts ในสหรัฐฯ เลือกฟีด Home/Reels ที่เห็นเฉพาะบัญชีที่ติดตาม เรียงใหม่สุดก่อน และผู้ปกครองตั้งเป็นค่าเริ่มต้นได้ พร้อมเตือนเวลาใช้งานทุก 15 นาที",
+   "why": "สัญญาณว่าการมีคนติดตามจริงสำคัญขึ้น ไม่ใช่พึ่งแต่ฟีดแนะนำ",
+   "source": "Instagram Help Center",
+   "url": "https://help.instagram.com/875069015633935"
   },
   {
-   "title": "Threads adds community nominations and member-only replies",
-   "th": "Threads เพิ่มฟีเจอร์ Communities ให้เสนอชื่อ-โหวต ค้นหาคอมมูนิตี้ และตั้งให้ตอบได้เฉพาะสมาชิก",
-   "why": "เหมาะสร้างคอมมูนิตี้แฟนเกมหรือคนรักงานดีไซน์บน Threads",
-   "source": "9to5Google",
-   "url": "https://9to5google.com/2026/12/01/threads-communities-new-features/"
+   "title": "Instagram tightens AI-content labels",
+   "th": "Instagram ให้ติดป้าย AI กับภาพ วิดีโอ และเสียงที่สร้างด้วย AI แบบสมจริง คอนเทนต์ที่ไม่ติดป้ายอาจไม่ถูกแนะนำ",
+   "why": "งานที่ใช้ AI ต้องติดป้ายให้ถูก ไม่งั้นเสียการมองเห็น",
+   "source": "Instagram for Creators",
+   "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
   },
   {
-   "title": "LINE offers free 'Premium Block' via LINE Labs",
-   "th": "LINE เปิดให้ลอง Premium Block ฟรีผ่าน LINE Labs บล็อกแล้วชื่อเราหายจากรายชื่อเพื่อนของอีกฝ่าย",
-   "why": "รู้ไว้ว่าผู้ใช้คุมความเป็นส่วนตัวได้มากขึ้น ข้อความแบรนด์ต้องไม่รบกวน",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/en/elem/000/004/456/4456775/"
+   "title": "TikTok adds 'Close friends' audience and Year on TikTok 2026",
+   "th": "TikTok เพิ่มการตั้งค่าผู้ชม 'Close friends' บน iOS, AI Highlight Previews ของไลฟ์ใน For You และเปิดฮับ Year on TikTok 2026",
+   "why": "ช่วงสรุปปีเหมาะทำคอนเทนต์ Year in Review ของแบรนด์",
+   "source": "SocialBee",
+   "url": "https://socialbee.com/blog/tiktok-updates-news-features/"
   },
   {
-   "title": "YouTube Recap 2026 is live",
-   "th": "YouTube เปิด Recap 2026 สรุปการดูทั้งปี มีการ์ดสูงสุด 13 ใบ ทริเวีย และสถานะท็อปแฟน",
-   "why": "ช่วงสิ้นปีคนชอบแชร์สรุปปี ลองทำโพสต์ 'Year in Review' ของแบรนด์",
-   "source": "YouTube Blog",
-   "url": "https://blog.youtube/news-and-events/youtube-recap-2026/"
+   "title": "Chud Thai trend tops 52 million engagements",
+   "th": "หลัง UNESCO ขึ้นทะเบียนชุดไทย กระแสโพสต์รูปชุดไทยบนโซเชียลทะลุ 52 ล้านเอ็นเกจเมนต์ โดยคลิป TikTok ดันเอ็นเกจมากที่สุด",
+   "why": "กระแสบวกที่ยังไปต่อได้ ลองให้มาสคอตเป็ดใส่ชุดไทยแบบน่ารัก",
+   "source": "Thansettakij",
+   "url": "https://www.thansettakij.com/economy/675255"
   },
   {
-   "title": "TikTok rolls out AI-content checker and Likeness Detection",
-   "th": "TikTok ให้ทุกคนเช็กได้ว่าคอนเทนต์ทำด้วย AI ของ TikTok หรือไม่ และเริ่มปล่อย Likeness Detection ทั่วโลก",
-   "why": "งานที่ใช้ AI ควรติดป้ายให้ชัดเพื่อความน่าเชื่อถือ",
-   "source": "TikTok Newsroom",
-   "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150"
-  },
-  {
-   "title": "Intermarché brings back its billion-view wolf for Christmas",
-   "th": "Intermarché ปล่อยภาคต่อหนังโฆษณาคริสต์มาสหมาป่า หลังภาคแรกมียอดวิวเกินพันล้าน",
-   "why": "ตัวละครที่คนรักกลับมาเล่าต่อได้ เหมือนมาสคอตเป็ดของเรา",
-   "source": "Famous Campaigns",
-   "url": "https://www.famouscampaigns.com/2026/12/intermarche-brings-back-its-billion-view-wolf-for-a-christmas-sequel/"
+   "title": "Burger King's Christmas ad with Didier Deschamps goes viral",
+   "th": "Burger King ฝรั่งเศสปล่อยโฆษณาคริสต์มาสให้อดีตโค้ชทีมชาติ Didier Deschamps เล่นมุกโดนลืมแล้วได้งานใหม่ในครัว ได้วิวเกือบล้านภายในไม่กี่ชั่วโมง",
+   "why": "มุกขำตัวเองแบบอบอุ่นช่วยให้แบรนด์ดูเข้าถึงง่าย",
+   "source": "News Minimalist (sudinfo.be)",
+   "url": "https://www.newsminimalist.com/articles/burger-kings-christmas-ad-with-didier-deschamps-goes-viral-in-france-5d5562a9"
   }
  ],
  "lifestyle": {
-  "title": "Gentle Monday start",
-  "body": "เริ่มสัปดาห์แบบเบาๆ กินอาหารเช้าก่อนออกกำลัง เลือกเมนูมีธาตุเหล็ก เช่น ไข่ ผักใบเขียว และรับแดดเช้าสักครู่เพื่อวิตามินดี ถ้าเดินทางผ่านริมเจ้าพระยาช่วงสายๆ เช็กประกาศน้ำหนุนด้วยนะ",
-  "note": "Breakfast first, move gently"
+  "title": "Tuesday iron boost",
+  "body": "วันนี้ลองเพิ่มธาตุเหล็กในมื้อกลางวัน เช่น ไข่ ตับ หรือผักใบเขียว คู่กับผลไม้ที่มีวิตามินซีช่วยดูดซึม และเลี่ยงชา-กาแฟพร้อมมื้ออาหาร ออกกำลังเบาๆ หลังกินแล้วนะ",
+  "note": "Iron + vitamin C = better together"
  },
  "word": {
-  "word": "heritage",
-  "pos": "n.",
-  "ipa": "/ˈherɪtɪdʒ/",
-  "th": "มรดก (ทางวัฒนธรรม)",
-  "def": "traditions, art and culture passed down from earlier generations.",
-  "ex": "Chud Thai is now part of the world's cultural heritage."
+  "word": "steady",
+  "pos": "adj.",
+  "ipa": "/ˈstedi/",
+  "th": "คงที่ มั่นคง",
+  "def": "not changing suddenly; firm and regular.",
+  "ex": "The central bank kept interest rates steady at one percent."
  },
  "english": {
-  "title": "Asking for directions in Singapore",
+  "title": "Ordering at a Singapore hawker centre",
   "dialogue": [
    [
     "Nadda",
-    "Excuse me, how do I get to Gardens by the Bay?"
+    "Hi, one chicken rice, please."
    ],
    [
-    "Staff",
-    "Take the MRT to Bayfront station."
-   ],
-   [
-    "Nadda",
-    "Which exit should I use?"
-   ],
-   [
-    "Staff",
-    "Exit B, then follow the signs."
+    "Uncle",
+    "Roasted or steamed?"
    ],
    [
     "Nadda",
-    "Is it far to walk?"
+    "Steamed, please. Less rice."
    ],
    [
-    "Staff",
-    "About ten minutes. You can't miss it!"
+    "Uncle",
+    "Eat here or take away?"
+   ],
+   [
+    "Nadda",
+    "Eat here. Can I pay by card?"
+   ],
+   [
+    "Uncle",
+    "Cash or PayNow only, sorry."
    ]
   ],
   "vocab": [
    [
-    "How do I get to…?",
-    "ไปที่…ยังไงคะ"
+    "Eat here or take away?",
+    "ทานที่นี่หรือกลับบ้าน"
    ],
    [
-    "exit",
-    "ทางออก"
+    "less rice",
+    "ข้าวน้อย"
    ],
    [
-    "follow the signs",
-    "เดินตามป้าย"
+    "steamed",
+    "นึ่ง"
    ],
    [
-    "You can't miss it",
-    "หาไม่ยากเลย"
+    "Can I pay by card?",
+    "จ่ายด้วยบัตรได้ไหม"
    ]
   ]
  },
  "know": [
   {
-   "title": "What is intangible cultural heritage?",
-   "body": "มรดกที่จับต้องไม่ได้ เช่น ประเพณี การแต่งกาย ศิลปะการแสดง ที่ UNESCO รับรองเพื่อช่วยอนุรักษ์และส่งต่อ"
+   "title": "What is a policy interest rate?",
+   "body": "ดอกเบี้ยนโยบายคืออัตราที่แบงก์ชาติใช้กำหนดทิศทางดอกเบี้ยทั้งระบบ ถ้าคงไว้ ดอกเบี้ยเงินกู้และเงินฝากมักไม่เปลี่ยนมาก"
   },
   {
-   "title": "Why do high tides flood Bangkok?",
-   "body": "ช่วงน้ำทะเลหนุนสูง น้ำทะเลดันเข้าปากแม่น้ำ ทำให้ระดับเจ้าพระยาสูงขึ้นจนอาจล้นตลิ่งในพื้นที่ต่ำ"
+   "title": "Why is the Strait of Hormuz important?",
+   "body": "เป็นช่องแคบแคบๆ ระหว่างอิหร่านกับโอมาน น้ำมันจำนวนมากของโลกต้องขนผ่านที่นี่ เหตุการณ์ในช่องแคบจึงกระทบราคาพลังงาน"
   }
  ],
  "on_this_day": [
   {
-   "year": "1941",
-   "text": "The attack on Pearl Harbor brought the United States into World War II."
+   "year": "1980",
+   "text": "John Lennon was shot and killed outside his New York home."
   },
   {
-   "year": "1972",
-   "text": "Apollo 17 launched; its crew took the famous 'Blue Marble' photo of Earth."
+   "year": "1987",
+   "text": "The US and USSR signed the INF Treaty to remove intermediate-range nuclear missiles."
   }
  ],
  "three_things": [
-  "Eat breakfast before any exercise",
-  "Learn one MRT phrase for your Singapore trip",
-  "Use 'heritage' in a sentence today"
+  "Add iron + vitamin C to lunch",
+  "Practise ordering 'less rice' for Singapore",
+  "Use 'steady' in a sentence today"
  ],
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "weather": {
   "max": 34,
-  "min": 26,
-  "rain": 73,
+  "min": 27,
+  "rain": 45,
   "uv": 7,
-  "cond": "Drizzle",
+  "cond": "Light drizzle",
   "humidity": 89,
   "source": "Open-Meteo",
-  "fetched": "06:21"
+  "fetched": "06:27"
  },
  "wordsearch": {
   "grid": [
-   "RHTGTFDVNC",
-   "EIETODUCKD",
-   "CJORHJILLJ",
-   "ACLVIRMTFS",
-   "PKJJMTEBRI",
-   "SAPJOBAACG",
-   "FVSTNMJGDN",
-   "MLPIDMOVES",
-   "DRDDASRNDE",
-   "MLMEYEXITT"
+   "PSRFTIDEGG",
+   "ERDUECPUEW",
+   "MDIAMEPTPJ",
+   "ACNCKLDSYD",
+   "ASALENRDYP",
+   "UTCRACDAAG",
+   "PEODDBVSTE",
+   "IASTUKEKDE",
+   "PDBDVCMLTT",
+   "CYCBYAKJDW"
   ],
   "words": [
    {
-    "word": "HERITAGE",
+    "word": "STEADY",
     "cells": [
      [
-      0,
+      4,
       1
      ],
      [
-      1,
-      2
-     ],
-     [
-      2,
-      3
-     ],
-     [
-      3,
-      4
-     ],
-     [
-      4,
-      5
-     ],
-     [
       5,
-      6
+      1
      ],
      [
       6,
-      7
+      1
      ],
      [
       7,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "THREADS",
-    "cells": [
-     [
-      1,
-      3
-     ],
-     [
-      2,
-      4
-     ],
-     [
-      3,
-      5
-     ],
-     [
-      4,
-      6
-     ],
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      8
-     ],
-     [
-      7,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "MONDAY",
-    "cells": [
-     [
-      4,
-      4
-     ],
-     [
-      5,
-      4
-     ],
-     [
-      6,
-      4
-     ],
-     [
-      7,
-      4
+      1
      ],
      [
       8,
-      4
+      1
      ],
      [
       9,
-      4
+      1
      ]
     ]
    },
    {
-    "word": "RECAP",
+    "word": "LABEL",
     "cells": [
      [
-      0,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      3,
-      0
-     ],
-     [
       4,
-      0
-     ]
-    ]
-   },
-   {
-    "word": "SIGNS",
-    "cells": [
-     [
-      3,
-      9
-     ],
-     [
-      4,
-      9
+      3
      ],
      [
       5,
-      9
+      4
      ],
      [
       6,
-      9
+      5
      ],
      [
       7,
-      9
+      6
+     ],
+     [
+      8,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "RICE",
+    "cells": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
      ]
     ]
    },
@@ -362,20 +274,20 @@
     "word": "TIDE",
     "cells": [
      [
-      6,
-      3
+      0,
+      4
      ],
      [
-      7,
-      3
+      0,
+      5
      ],
      [
-      8,
-      3
+      0,
+      6
      ],
      [
-      9,
-      3
+      0,
+      7
      ]
     ]
    },
@@ -383,41 +295,83 @@
     "word": "DUCK",
     "cells": [
      [
-      1,
+      6,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
       5
      ],
      [
-      1,
+      9,
       6
-     ],
-     [
-      1,
-      7
-     ],
-     [
-      1,
-      8
      ]
     ]
    },
    {
-    "word": "EXIT",
+    "word": "FEED",
     "cells": [
      [
-      9,
+      0,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
       5
      ],
      [
-      9,
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "RATE",
+    "cells": [
+     [
+      4,
       6
      ],
      [
-      9,
+      5,
       7
      ],
      [
-      9,
+      6,
       8
+     ],
+     [
+      7,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "CARD",
+    "cells": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      4
      ]
     ]
    }
@@ -426,102 +380,102 @@
  "sudoku": {
   "puzzle": [
    [
-    3,
     0,
+    2,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    5,
+    1,
     0,
     0,
     2,
+    0
+   ],
+   [
+    0,
+    4,
+    5,
+    0,
+    6,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    4,
     5
    ],
    [
-    1,
-    0,
-    0,
-    3,
-    0,
-    4
-   ],
-   [
-    4,
-    0,
-    0,
-    0,
-    3,
-    6
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    1,
-    2
-   ],
-   [
-    0,
-    5,
-    0,
-    0,
-    0,
-    1
-   ],
-   [
     6,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
     4,
+    0,
     1,
-    0,
-    0,
+    6,
+    3,
     0
    ]
   ],
   "solution": [
    [
     3,
-    6,
+    2,
     4,
-    1,
-    2,
-    5
-   ],
-   [
-    1,
-    2,
     5,
-    3,
-    6,
-    4
-   ],
-   [
-    4,
     1,
-    2,
-    5,
-    3,
     6
    ],
    [
     5,
-    3,
-    6,
-    4,
     1,
-    2
+    6,
+    3,
+    2,
+    4
    ],
    [
     2,
-    5,
-    3,
-    6,
     4,
+    5,
+    1,
+    6,
+    3
+   ],
+   [
+    1,
+    6,
+    3,
+    2,
+    4,
+    5
+   ],
+   [
+    6,
+    3,
+    2,
+    4,
+    5,
     1
    ],
    [
-    6,
     4,
-    1,
-    2,
     5,
-    3
+    1,
+    6,
+    3,
+    2
    ]
   ]
  }

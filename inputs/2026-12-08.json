@@ -1,0 +1,183 @@
+{
+ "issue_no": 57,
+ "tagline": "อภิปรายไม่ไว้วางใจวันที่ 2 · แบงก์ชาติคงดอกเบี้ย 1% · Instagram เพิ่มฟีด Following สำหรับวัยรุ่น",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Censure debate continues: PM and 17 Bhumjaithai ministers under fire",
+   "th": "ฝ่ายค้านนำโดยณัฐพงษ์ เรืองปัญญาวุฒิ เปิดอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีภูมิใจไทย 17 คน กล่าวหาใช้อำนาจเพื่อพรรค คาดลงมติวันที่ 11 ธ.ค. และรัฐบาลเสียงข้างมากน่าจะผ่านไปได้",
+   "en": "Day two of a four-day debate.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/politics/3367956/censure-debate-underway-targets-only-pm-bhumjaithai-ministers"
+  },
+  {
+   "title": "Bank of Thailand holds rate at 1%, lifts 2026 growth forecast to 2.4%",
+   "th": "กนง. มีมติเอกฉันท์คงดอกเบี้ยนโยบาย 1% เป็นครั้งที่ 4 ติดต่อกัน และปรับคาดการณ์ GDP ปี 2569 ขึ้นเป็น 2.4% จากความต้องการชิ้นส่วนอิเล็กทรอนิกส์และฮาร์ดแวร์ AI",
+   "en": "Steady rates, slightly brighter outlook.",
+   "source": "Thai Times",
+   "url": "https://thaitimes.com/bank-of-thailand-keeps-benchmark-interest-rate-unchanged-at-one-percent-while-upgrading-economic-growth-forecasts"
+  },
+  {
+   "title": "High-tide watch for Bangkok starts today (Dec 8–17)",
+   "th": "ปภ.เตือน กทม. และ 6 จังหวัดภาคกลางเฝ้าระวังน้ำทะเลหนุนสูง 8–17 ธ.ค. ช่วงเสี่ยงราว 08.00–13.00 น. พื้นที่ริมเจ้าพระยานอกแนวคันกั้นน้ำควรระวัง",
+   "en": "Check alerts if you're near the river.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40074310"
+  }
+ ],
+ "world": [
+  {
+   "title": "133 countries sign declaration to protect the rules of war",
+   "th": "กว่า 130 ประเทศร่วมลงนามปฏิญญาที่จอร์แดนเพื่อรักษากฎหมายมนุษยธรรมระหว่างประเทศ ริเริ่มโดยจีน ฝรั่งเศส บราซิล จอร์แดน คาซัคสถาน แอฟริกาใต้ และ ICRC",
+   "en": "A rare moment of agreement.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-8-2026"
+  },
+  {
+   "title": "Tankers catch fire in the Strait of Hormuz",
+   "th": "กองทัพอิหร่านระบุเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ เส้นทางขนส่งพลังงานสำคัญของโลก",
+   "en": "Worth watching for oil prices.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-8-2026"
+  },
+  {
+   "title": "US State Department payment system breached",
+   "th": "NBC News รายงานว่าระบบโอนเงิน SHIFTS ของกระทรวงการต่างประเทศสหรัฐฯ ถูกเจาะเมื่อราวสองสัปดาห์ก่อน และยังปิดระบบเพื่อแก้ช่องโหว่",
+   "en": "Cybersecurity matters everywhere.",
+   "source": "Times of India (citing NBC News)",
+   "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-8/liveblog/136540150.cms"
+  }
+ ],
+ "social": [
+  {
+   "title": "Instagram adds a Following-only feed for US teens",
+   "th": "Instagram เปิดให้ Teen Accounts ในสหรัฐฯ เลือกฟีด Home/Reels ที่เห็นเฉพาะบัญชีที่ติดตาม เรียงใหม่สุดก่อน และผู้ปกครองตั้งเป็นค่าเริ่มต้นได้ พร้อมเตือนเวลาใช้งานทุก 15 นาที",
+   "why": "สัญญาณว่าการมีคนติดตามจริงสำคัญขึ้น ไม่ใช่พึ่งแต่ฟีดแนะนำ",
+   "source": "Instagram Help Center",
+   "url": "https://help.instagram.com/875069015633935"
+  },
+  {
+   "title": "Instagram tightens AI-content labels",
+   "th": "Instagram ให้ติดป้าย AI กับภาพ วิดีโอ และเสียงที่สร้างด้วย AI แบบสมจริง คอนเทนต์ที่ไม่ติดป้ายอาจไม่ถูกแนะนำ",
+   "why": "งานที่ใช้ AI ต้องติดป้ายให้ถูก ไม่งั้นเสียการมองเห็น",
+   "source": "Instagram for Creators",
+   "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+  },
+  {
+   "title": "TikTok adds 'Close friends' audience and Year on TikTok 2026",
+   "th": "TikTok เพิ่มการตั้งค่าผู้ชม 'Close friends' บน iOS, AI Highlight Previews ของไลฟ์ใน For You และเปิดฮับ Year on TikTok 2026",
+   "why": "ช่วงสรุปปีเหมาะทำคอนเทนต์ Year in Review ของแบรนด์",
+   "source": "SocialBee",
+   "url": "https://socialbee.com/blog/tiktok-updates-news-features/"
+  },
+  {
+   "title": "Chud Thai trend tops 52 million engagements",
+   "th": "หลัง UNESCO ขึ้นทะเบียนชุดไทย กระแสโพสต์รูปชุดไทยบนโซเชียลทะลุ 52 ล้านเอ็นเกจเมนต์ โดยคลิป TikTok ดันเอ็นเกจมากที่สุด",
+   "why": "กระแสบวกที่ยังไปต่อได้ ลองให้มาสคอตเป็ดใส่ชุดไทยแบบน่ารัก",
+   "source": "Thansettakij",
+   "url": "https://www.thansettakij.com/economy/675255"
+  },
+  {
+   "title": "Burger King's Christmas ad with Didier Deschamps goes viral",
+   "th": "Burger King ฝรั่งเศสปล่อยโฆษณาคริสต์มาสให้อดีตโค้ชทีมชาติ Didier Deschamps เล่นมุกโดนลืมแล้วได้งานใหม่ในครัว ได้วิวเกือบล้านภายในไม่กี่ชั่วโมง",
+   "why": "มุกขำตัวเองแบบอบอุ่นช่วยให้แบรนด์ดูเข้าถึงง่าย",
+   "source": "News Minimalist (sudinfo.be)",
+   "url": "https://www.newsminimalist.com/articles/burger-kings-christmas-ad-with-didier-deschamps-goes-viral-in-france-5d5562a9"
+  }
+ ],
+ "lifestyle": {
+  "title": "Tuesday iron boost",
+  "body": "วันนี้ลองเพิ่มธาตุเหล็กในมื้อกลางวัน เช่น ไข่ ตับ หรือผักใบเขียว คู่กับผลไม้ที่มีวิตามินซีช่วยดูดซึม และเลี่ยงชา-กาแฟพร้อมมื้ออาหาร ออกกำลังเบาๆ หลังกินแล้วนะ",
+  "note": "Iron + vitamin C = better together"
+ },
+ "word": {
+  "word": "steady",
+  "pos": "adj.",
+  "ipa": "/ˈstedi/",
+  "th": "คงที่ มั่นคง",
+  "def": "not changing suddenly; firm and regular.",
+  "ex": "The central bank kept interest rates steady at one percent."
+ },
+ "english": {
+  "title": "Ordering at a Singapore hawker centre",
+  "dialogue": [
+   [
+    "Nadda",
+    "Hi, one chicken rice, please."
+   ],
+   [
+    "Uncle",
+    "Roasted or steamed?"
+   ],
+   [
+    "Nadda",
+    "Steamed, please. Less rice."
+   ],
+   [
+    "Uncle",
+    "Eat here or take away?"
+   ],
+   [
+    "Nadda",
+    "Eat here. Can I pay by card?"
+   ],
+   [
+    "Uncle",
+    "Cash or PayNow only, sorry."
+   ]
+  ],
+  "vocab": [
+   [
+    "Eat here or take away?",
+    "ทานที่นี่หรือกลับบ้าน"
+   ],
+   [
+    "less rice",
+    "ข้าวน้อย"
+   ],
+   [
+    "steamed",
+    "นึ่ง"
+   ],
+   [
+    "Can I pay by card?",
+    "จ่ายด้วยบัตรได้ไหม"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "What is a policy interest rate?",
+   "body": "ดอกเบี้ยนโยบายคืออัตราที่แบงก์ชาติใช้กำหนดทิศทางดอกเบี้ยทั้งระบบ ถ้าคงไว้ ดอกเบี้ยเงินกู้และเงินฝากมักไม่เปลี่ยนมาก"
+  },
+  {
+   "title": "Why is the Strait of Hormuz important?",
+   "body": "เป็นช่องแคบแคบๆ ระหว่างอิหร่านกับโอมาน น้ำมันจำนวนมากของโลกต้องขนผ่านที่นี่ เหตุการณ์ในช่องแคบจึงกระทบราคาพลังงาน"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1980",
+   "text": "John Lennon was shot and killed outside his New York home."
+  },
+  {
+   "year": "1987",
+   "text": "The US and USSR signed the INF Treaty to remove intermediate-range nuclear missiles."
+  }
+ ],
+ "three_things": [
+  "Add iron + vitamin C to lunch",
+  "Practise ordering 'less rice' for Singapore",
+  "Use 'steady' in a sentence today"
+ ],
+ "wordsearch_words": [
+  "STEADY",
+  "RICE",
+  "TIDE",
+  "DUCK",
+  "FEED",
+  "LABEL",
+  "RATE",
+  "CARD"
+ ]
+}
