@@ -1,0 +1,493 @@
+{
+ "issue_no": 58,
+ "tagline": "อภิปรายไม่ไว้วางใจวันที่ 3 · ฝุ่น PM2.5 สะสม 9–11 ธ.ค. · TikTok เปิดเครื่องมือเช็กคอนเทนต์ AI",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Censure debate enters day three; PM Anutin dismisses claims",
+   "th": "การอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีรวม 18 คนเข้าสู่วันที่ 3 นายกฯ ให้คะแนนการอภิปรายวันแรกของฝ่ายค้านเป็นศูนย์ ระบุข้อกล่าวหาส่วนใหญ่ไม่จริงและเป็นเรื่องเก่า ขณะที่ฝ่ายค้านเดินหน้าประเด็นสัญญาดิวตี้ฟรี คาดลงมติ 11 ธ.ค.",
+   "en": "The vote is expected on Dec 11.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/politics/3368744/anutin-slams-debate-as-shambolic-lieriddled"
+  },
+  {
+   "title": "Bangkok warns of PM2.5 build-up Dec 9–11",
+   "th": "กทม. เตือนอากาศปิด ฝุ่น PM2.5 อาจสะสม 9–11 ธ.ค. โดยเฉพาะคืนวันที่ 11 เฝ้าระวังโซนเหนือและตะวันออก เช่น จตุจักร หลักสี่ หนองจอก ประเวศ เช็กค่าฝุ่นในแอป AirBKK ก่อนออกกำลังกลางแจ้ง",
+   "en": "Keep a mask handy this week.",
+   "source": "Thansettakij",
+   "url": "https://www.thansettakij.com/general-news/675460"
+  },
+  {
+   "title": "Tomorrowland Thailand debuts Dec 11–13 with safety checks",
+   "th": "เทศกาลดนตรี Tomorrowland Thailand ครั้งแรกจัด 11–13 ธ.ค. ที่ชลบุรี มีการตรวจความปลอดภัยล่วงหน้า ผู้จัดคาดเงินสะพัดราว 6.13 พันล้านบาท",
+   "en": "A big moment for Thai event tourism.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40073805"
+  }
+ ],
+ "world": [
+  {
+   "title": "US charges Chinese national over Nvidia chip smuggling",
+   "th": "กระทรวงยุติธรรมสหรัฐฯ ตั้งข้อหาชาวจีนที่ถูกกล่าวหาว่าประสานการลักลอบส่งชิป Nvidia ไปจีนผ่านบริษัทบังหน้า รวมถึงใช้เซิร์ฟเวอร์ 'หุ่น' เพื่อผ่านการตรวจ",
+   "en": "AI chips remain a hot geopolitical issue.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-9-2026"
+  },
+  {
+   "title": "Comic legend Frank Miller dies at 69",
+   "th": "แฟรงก์ มิลเลอร์ นักเขียนและนักวาดคอมิกผู้สร้าง Sin City, 300 และ Batman: The Dark Knight Returns เสียชีวิตแล้วด้วยวัย 69 ปีที่นิวยอร์ก",
+   "en": "A giant of visual storytelling.",
+   "source": "AP News",
+   "url": "https://apnews.com/article/frank-miller-dies-comics-300-sin-city-95ec60928078cc269048ab5b41ad311e"
+  },
+  {
+   "title": "US Fed decision due early Dec 10 (Thai time)",
+   "th": "ตลาดทั่วโลกจับตาผลประชุมธนาคารกลางสหรัฐฯ (เฟด) ที่จะประกาศช่วงเช้ามืดวันที่ 10 ธ.ค. ตามเวลาไทย ขณะที่ธนาคารกลางแคนาดาก็ประชุมนโยบายการเงินวันนี้",
+   "en": "Could move the baht and stocks.",
+   "source": "Siam Rath",
+   "url": "https://siamrath.co.th/politics/340566"
+  }
+ ],
+ "social": [
+  {
+   "title": "TikTok launches an AI-content checker and Likeness Detection",
+   "th": "TikTok เปิดเครื่องมือให้ทุกคนเช็กได้ว่าคอนเทนต์สร้าง/แก้ด้วยฟีเจอร์ AI ของ TikTok หรือไม่ และเริ่มทยอยเปิด Likeness Detection ให้ครีเอเตอร์ค้นหาและแจ้งคลิป AI ที่ใช้หน้าตาตัวเองโดยไม่ยินยอม",
+   "why": "งานที่ใช้ AI ต้องโปร่งใส ติดป้ายให้ชัด ช่วยรักษาความเชื่อใจของผู้ติดตาม",
+   "source": "TikTok Newsroom",
+   "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150"
+  },
+  {
+   "title": "TikTok tests comment search in search results",
+   "th": "TikTok ทดสอบส่วนแสดงคอมเมนต์เด่นในผลการค้นหา ให้เห็นความเห็นยอดนิยมเกี่ยวกับหัวข้อที่ค้น",
+   "why": "คอมเมนต์ดีๆ ใต้โพสต์อาจถูกค้นเจอได้ ควรตอบคอมเมนต์ให้มีคุณภาพและใส่คีย์เวิร์ด",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+  },
+  {
+   "title": "Threads lets users propose and vote on communities",
+   "th": "Threads ให้ผู้ใช้เสนอหัวข้อเป็นคอมมูนิตี้และชวนคนโหวต พร้อมแนะนำคอมมูนิตี้ใน For You และ Search และเพิ่มการตอบกลับเฉพาะสมาชิก",
+   "why": "โอกาสสร้างคอมมูนิตี้แฟนเกม/แบรนด์บน Threads ตั้งแต่เนิ่นๆ",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
+  },
+  {
+   "title": "Threads tests auto-translation of CJK posts",
+   "th": "Threads ทดสอบแปลโพสต์ภาษาจีน ญี่ปุ่น และเกาหลีเป็นอังกฤษอัตโนมัติสำหรับผู้ใช้ในสหรัฐฯ",
+   "why": "ถ้าขยายมาไทย โพสต์ภาษาไทยอาจไปถึงคนต่างชาติได้ง่ายขึ้น",
+   "source": "Threads (@threads)",
+   "url": "https://www.threads.com/@threads/post/Dgfg5mnJdcI/were-testing-auto-translation-to-make-it-easier-to-see-what-people-around-the"
+  },
+  {
+   "title": "Chud Thai ID-photo trend keeps going",
+   "th": "หลัง UNESCO ขึ้นทะเบียนชุดไทย คนไทยแห่ใส่ชุดไทยถ่ายรูปบัตรประชาชน เช่าชุด และโพสต์ภาพลงโซเชียล ทำให้มรดกไทยดูสดใหม่",
+   "why": "กระแสบวกที่เล่นต่อได้ เช่นให้มาสคอตเป็ดแต่งชุดไทยถ่ายรูปติดบัตรแบบน่ารัก",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261208/bc9556717aa24ff98947660179bcbf01/c.html"
+  },
+  {
+   "title": "Intermarché brings back its billion-view wolf for a Christmas sequel",
+   "th": "Intermarché ปล่อยภาคต่อโฆษณาคริสต์มาส 'Le Mal-Aimé' หมาป่าขี้เหงาที่เคยมียอดวิวรวมกว่าพันล้าน",
+   "why": "ตัวละครที่คนรักต่อเรื่องได้ทุกปี ตัวอย่างดีสำหรับมาสคอตเป็ดของเรา",
+   "source": "Famous Campaigns",
+   "url": "https://www.famouscampaigns.com/2026/12/intermarche-brings-back-its-billion-view-wolf-for-a-christmas-sequel/"
+  }
+ ],
+ "lifestyle": {
+  "title": "Wednesday morning sun",
+  "body": "วิตามินดียังต่ำอยู่ ลองเดินเบาๆ รับแดดอ่อนช่วงเช้าสัก 10–15 นาที แต่ช่วงนี้ฝุ่นอาจสะสม ถ้าค่าฝุ่นสูงให้ยืดเหยียดในบ้านแทน และอย่าออกกำลังตอนท้องว่างนะ",
+  "note": "Check AirBKK before you walk"
+ },
+ "word": {
+  "word": "recycled",
+  "pos": "adj.",
+  "ipa": "/ˌriːˈsaɪkəld/",
+  "th": "นำกลับมาใช้ใหม่ (เรื่องเก่าเอามาพูดซ้ำ)",
+  "def": "used again; (of ideas or claims) repeated from before.",
+  "ex": "The PM called the opposition's claims recycled."
+ },
+ "english": {
+  "title": "Taking the MRT in Singapore",
+  "dialogue": [
+   [
+    "Nadda",
+    "Excuse me, which line goes to Marina Bay?"
+   ],
+   [
+    "Staff",
+    "Take the red line, the North-South Line."
+   ],
+   [
+    "Nadda",
+    "Can I tap in with my credit card?"
+   ],
+   [
+    "Staff",
+    "Yes, just tap your contactless card at the gate."
+   ],
+   [
+    "Nadda",
+    "Great. Which exit for Marina Bay Sands?"
+   ],
+   [
+    "Staff",
+    "Take the Circle Line to Bayfront, then Exit C or D."
+   ]
+  ],
+  "vocab": [
+   [
+    "Which line goes to…?",
+    "สายไหนไป…?"
+   ],
+   [
+    "tap in",
+    "แตะบัตรเข้า"
+   ],
+   [
+    "contactless card",
+    "บัตรแบบแตะจ่าย"
+   ],
+   [
+    "exit",
+    "ทางออก"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "What is PM2.5?",
+   "body": "ฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน เล็กจนเข้าปอดและกระแสเลือดได้ ช่วงลมนิ่งอากาศปิด ฝุ่นจึงสะสมได้ง่าย"
+  },
+  {
+   "title": "What does the Fed do?",
+   "body": "เฟดคือธนาคารกลางสหรัฐฯ การปรับหรือคงดอกเบี้ยของเฟดมีผลต่อค่าเงิน ตลาดหุ้น และดอกเบี้ยทั่วโลก รวมถึงไทย"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1979",
+   "text": "Scientists certified that smallpox had been eradicated worldwide."
+  },
+  {
+   "year": "2003",
+   "text": "The UN Convention against Corruption opened for signing, which is why Dec 9 is International Anti-Corruption Day."
+  }
+ ],
+ "three_things": [
+  "Check AirBKK before a morning walk",
+  "Practise 'Which line goes to…?' for Singapore",
+  "Use 'recycled' in a sentence today"
+ ],
+ "date": "2026-12-09",
+ "weather": {
+  "max": 36,
+  "min": 27,
+  "rain": 69,
+  "uv": 7,
+  "cond": "Drizzle",
+  "humidity": 88,
+  "source": "Open-Meteo",
+  "fetched": "06:22"
+ },
+ "wordsearch": {
+  "grid": [
+   "YDTGBPPYAN",
+   "JNPADUSTWL",
+   "CROUPLVPEF",
+   "GHELLIMMRM",
+   "IIICINMWUT",
+   "KCGPYEEATG",
+   "TCOMICFNSE",
+   "EVFKWOLFMK",
+   "NFRROEDENK",
+   "YTKNDMGFDJ"
+  ],
+  "words": [
+   {
+    "word": "RECYCLED",
+    "cells": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "COMIC",
+    "cells": [
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "DUST",
+    "cells": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "MASK",
+    "cells": [
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "CHIP",
+    "cells": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "WOLF",
+    "cells": [
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "LINE",
+    "cells": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "TAP",
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    4,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    6,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    2,
+    0,
+    6,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    6,
+    4,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    4,
+    3,
+    1,
+    2,
+    5,
+    6
+   ],
+   [
+    2,
+    5,
+    6,
+    4,
+    3,
+    1
+   ],
+   [
+    5,
+    6,
+    4,
+    3,
+    1,
+    2
+   ],
+   [
+    3,
+    1,
+    2,
+    5,
+    6,
+    4
+   ],
+   [
+    6,
+    4,
+    3,
+    1,
+    2,
+    5
+   ],
+   [
+    1,
+    2,
+    5,
+    6,
+    4,
+    3
+   ]
+  ]
+ }
+}
