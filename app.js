@@ -34,7 +34,7 @@ load().then(d => {
     <section class="english"><h2>English, Gently <small>ภาษาอังกฤษ</small></h2><h3>${esc(e.title)}</h3>
      <div class="dialog">${e.dialogue.map(([s,t])=>`<p><b>${esc(s)}:</b> ${esc(t)}</p>`).join('')}</div>
      <ul class="vocab">${e.vocab.map(([en,th])=>`<li>${esc(en)}<span class="th">${esc(th)}</span></li>`).join('')}</ul>
-     <div class="tip"><b>Say it better.</b> <s>${esc(e.tip.instead)}</s> → <i>${esc(e.tip.better)}</i><br><span class="th">${esc(e.tip.why)}</span></div></section>
+     ${e.tip?`<div class="tip"><b>Say it better.</b> <s>${esc(e.tip.instead)}</s> → <i>${esc(e.tip.better)}</i><br><span class="th">${esc(e.tip.why)}</span></div>`:''}</section>
     <section><h2>Know This</h2>${d.know.map(k=>`<p><b>${esc(k.title)}.</b> ${esc(k.body)}</p>`).join('')}</section>
    </div>
    <div class="col">
