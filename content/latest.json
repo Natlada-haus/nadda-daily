@@ -1,372 +1,272 @@
 {
- "issue_no": 59,
- "tagline": "เฟดขึ้นดอกเบี้ย 0.25% · วันรัฐธรรมนูญ · Instagram บนทีวีขยาย 7 ประเทศ",
+ "issue_no": 60,
+ "tagline": "วันนี้โหวตไม่ไว้วางใจ · ฝนฟ้าคะนองกทม. 60% · TikTok ทดลองโชว์คอมเมนต์ในหน้าค้นหา",
  "thailand": [
   {
    "lead": true,
-   "title": "Constitution Day: Gen Z groups plan mock censure debate at Parliament",
-   "th": "วันนี้ (10 ธ.ค.) วันรัฐธรรมนูญ กลุ่มนักเรียนนักศึกษา Gen Z เตรียมจัด 'อภิปรายไม่ไว้วางใจจำลอง' หน้ารัฐสภา ตำรวจขอให้ชุมนุมอย่างสงบตามกฎหมาย และจัดกำลังดูแลความปลอดภัย ใครเดินทางแถวเกียกกายเผื่อเวลาด้วย",
-   "en": "A public holiday with rallies near Parliament.",
+   "title": "House votes today on PM Anutin and 17 ministers",
+   "th": "วันนี้ (11 ธ.ค.) สภาฯ ลงมติไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีอีก 17 คน หลังอภิปราย 4 วัน ในการปิดอภิปรายนายกฯ ปฏิเสธข้อกล่าวหา 'ระบอบสีน้ำเงิน' ยอมรับว่ารัฐบาลอาจผิดพลาดได้และพร้อมแก้ไข",
+   "en": "Results are expected later today.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/politics/40074455"
+   "url": "https://www.nationthailand.com/news/politics/40074497"
   },
   {
-   "title": "Censure debate wraps up; vote set for Dec 11",
-   "th": "การอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีรวม 18 คน ที่เริ่มตั้งแต่ 7 ธ.ค. เข้าสู่ช่วงท้าย โดยกำหนดลงมติในวันที่ 11 ธ.ค.",
-   "en": "Tomorrow is the vote.",
-   "source": "Prachatai English",
-   "url": "https://prachataienglish.com/node/12090"
+   "title": "Thunderstorm warning: Greater Bangkok at 60%",
+   "th": "กรมอุตุฯ เตือนฉบับที่ 6 ฝนฟ้าคะนองและลมกระโชกแรงในภาคบนถึงวันนี้ ครอบคลุม 48 จังหวัด กทม.และปริมณฑลมีฝน 60% ของพื้นที่ อุณหภูมิกลางวัน 31–34°C หลบต้นไม้ใหญ่และป้ายโฆษณาเวลาลมแรง",
+   "en": "Bring an umbrella today.",
+   "source": "THAI.NEWS",
+   "url": "https://thai.news/news/thailand/tmd-warns-48-provinces-rain-dec-11"
   },
   {
-   "title": "BMA offers free bulky-waste pickup Dec 12–13",
-   "th": "กทม. ชวน 'นัดทิ้งนัดเก็บขยะชิ้นใหญ่' เสาร์–อาทิตย์ที่ 12–13 ธ.ค. ทุกสำนักงานเขตให้บริการฟรี เหมาะกับการเคลียร์ของเก่าก่อนปีใหม่",
-   "en": "A good weekend to declutter.",
-   "source": "BMA (@bangkokbma)",
-   "url": "https://x.com/bangkokbma/status/2130493919482032482"
+   "title": "Harry Potter's Platform 9¾ comes to Hua Lamphong, Dec 24–30",
+   "th": "HBO Max เนรมิตสถานีหัวลำโพงเป็นชานชาลา 9¾ ช่วง 24–30 ธ.ค. เวลา 10:00–21:00 มีอุโมงค์กำแพงอิฐ หัวรถจักรไอน้ำธีม Hogwarts Express เข้าฟรีแต่ต้องลงทะเบียน",
+   "en": "A free, photo-friendly year-end outing.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/life/entertainment/40074477"
   }
  ],
  "world": [
   {
-   "title": "US Fed raises rates by a quarter point to 4–4.25%",
-   "th": "ธนาคารกลางสหรัฐฯ ขึ้นดอกเบี้ย 0.25% เป็นช่วง 4–4.25% แบบเอกฉันท์ แม้ทรัมป์เรียกร้องให้ลด ประธานเฟด เควิน วอร์ช บอกว่าเงินเฟ้อยังสูงเกินไป และคาดว่าปี 2027 อาจขึ้นอีก",
-   "en": "Watch the baht and stock markets today.",
+   "title": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister",
+   "th": "กาดี ไอเซนคอต อดีตนายพล ขึ้นเป็นนายกฯ อิสราเอลแทนเนทันยาฮู หลังรัฐสภารับรองรัฐบาลผสมซ้าย-ขวา ที่มีพรรคชาวอาหรับร่วมสนับสนุน เขาประกาศจะเยียวยาความแตกแยกในประเทศ",
+   "en": "A new chapter for Israeli politics.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-10-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-11-2026"
   },
   {
-   "title": "NZ investigators flag Airbus engine-switch design issue",
-   "th": "ผู้สอบสวนความปลอดภัยการบินนิวซีแลนด์พบว่าเครื่องบิน Airbus กว่า 13,000 ลำทั่วโลกติดตั้งสวิตช์ที่หากชำรุดอาจทำให้เครื่องยนต์ดับโดยไม่เตือน จากเหตุเครื่องยนต์ดับหนึ่งข้างบนเที่ยวบิน A320neo ปี 2024",
-   "en": "Regulators are urged to act faster.",
+   "title": "Nvidia's Jensen Huang pledges to overhaul AI chip supply",
+   "th": "เจนเซน หวง ซีอีโอ Nvidia ให้คำมั่นปรับวิธีส่งระบบ AI ให้ผู้ให้บริการคลาวด์ โดย Nvidia จะถือกรรมสิทธิ์อุปกรณ์ไว้เอง เพื่อกันไม่ให้ชิปที่ถูกจำกัดการส่งออกหลุดไปจีน",
+   "en": "Chip rules are tightening.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-10-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-11-2026"
   },
   {
-   "title": "Diana's 'revenge dress' sells for record US$7.2 million",
-   "th": "ชุดราตรีเปิดไหล่ 'revenge dress' ของเจ้าหญิงไดอานาขายได้ 7.2 ล้านดอลลาร์ที่ Sotheby's นิวยอร์ก สูงกว่าราคาคาดการณ์มาก และเป็นสถิติโลกของเสื้อผ้าแฟชั่นในการประมูล",
-   "en": "Fashion history with a story sells.",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-10-2026"
+   "title": "Gold heads for its worst year since 2013",
+   "th": "ราคาทองคำลดลง 16.4% ใน 11 เดือนแรกของปี 2026 และต่ำกว่าจุดสูงสุดเดือนมกราคม (เกิน 5,500 ดอลลาร์/ออนซ์) เกือบ 35% เพราะดอลลาร์แข็งและดอกเบี้ยขาขึ้น นักวิเคราะห์มองว่าแรงขายอาจใกล้สุดทางแล้ว",
+   "en": "Gold buyers: watch, don't rush.",
+   "source": "The Nation (@Thenationth)",
+   "url": "https://x.com/Thenationth/status/2130970469776187508"
   }
  ],
  "social": [
   {
-   "title": "Instagram for TV expands to 7 more countries",
-   "th": "Meta ขยายแอป Instagram บนทีวี (Apple TV, Google TV, Fire TV) ไปอีก 7 ประเทศ รวมอินโดนีเซีย ญี่ปุ่น เกาหลีใต้ อินเดีย บราซิล ดู Reels เป็นช่องตามความสนใจ และแคสต์จากมือถือได้",
-   "why": "Reels ถูกดูบนจอใหญ่มากขึ้น ภาพต้องคมและอ่านตัวหนังสือได้ทั้งบนมือถือและทีวี",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/news/instagram-is-bringing-short-videos-to-more-living-rooms"
+   "title": "TikTok tests top comments inside search results",
+   "th": "TikTok ทดลองกล่อง 'คอมเมนต์เด่น' ในผลค้นหา โชว์คอมเมนต์ยอดนิยมพร้อมจำนวนไลก์ และปุ่มดูเพิ่ม",
+   "why": "คอมเมนต์ดีๆ ใต้คลิปดังในสายของเรา อาจพาคนใหม่มาที่โปรไฟล์ได้ ลองให้มาสคอตคอมเมนต์ขำๆ น่ารักๆ",
+   "source": "Stack Influence",
+   "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators"
   },
   {
-   "title": "YouTube 2026 Recap adds a six-year scrapbook and trivia",
-   "th": "YouTube ปล่อย Recap ปี 2026 ทั่วโลก มีการ์ดสรุปสูงสุด 13 ใบ สมุดภาพย้อนดูความสนใจ 6 ปี ควิซ และแบดจ์แฟนครีเอเตอร์",
-   "why": "ช่วงสิ้นปีคนชอบแชร์สรุปปี ลองทำโพสต์ 'สรุปปีของเป็ด' ให้แฟนๆ ร่วมสนุก",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/news/youtube-rolls-out-2026-recap-heres-whats-new-in-video-and-music-summaries"
+   "title": "Instagram adds a 'Captured with a camera' label",
+   "th": "Instagram เพิ่มป้าย 'Captured with a camera' แยกภาพถ่ายจริงจากภาพ AI และจะเตือนก่อนโพสต์ถ้าไฟล์มีร่องรอย AI ส่วนภาพ AI สมจริงที่ไม่ติดป้ายถูกกันออกจากการแนะนำตั้งแต่ 2 ธ.ค.",
+   "why": "ภาพ/คลิปสมจริงที่ทำด้วย AI ควรติดป้าย AI ก่อนโพสต์ ส่วนการ์ตูนหรือดิจิทัลอาร์ตไม่ต้อง",
+   "source": "Stack Influence",
+   "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators"
   },
   {
-   "title": "Chud Thai fever hits 52 million social engagements",
-   "th": "หลัง UNESCO ขึ้นทะเบียน 'ชุดไทย' เป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ กระแส 'แต่งไทยให้โลกเห็น' สร้างเอ็นเกจเมนต์บนโซเชียลราว 52 ล้าน",
-   "why": "กระแสบวกที่ยังเล่นต่อได้ เช่นให้มาสคอตแต่งชุดไทยแบบน่ารัก",
-   "source": "The Opener",
-   "url": "https://theopener.co.th/2026/12/03/%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%9F%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C"
+   "title": "Google Year in Search 2026: Thailand's top trending people",
+   "th": "Google ประเทศไทยเผย Year in Search 2026 รายชื่อบุคคลที่ถูกค้นหาพุ่งสูงสุด มีทั้งดารา นักร้อง และ Nene Royal นักร้องสาวจากภูเก็ตที่ชนะ America's Got Talent เป็นคนไทยคนแรก",
+   "why": "ช่วงสรุปปีเหมาะทำคอนเทนต์ 'สรุปปี' หยิบเรื่องราวบวกอย่างความสำเร็จของ Nene มาเป็นแรงบันดาลใจได้",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40074487"
   },
   {
-   "title": "Coca-Cola's AI-made ad tops System1's Christmas ranking on a tiebreak",
-   "th": "โฆษณา Holidays Are Coming ที่ทำด้วย AI ของ Coca-Cola ขึ้นอันดับ 1 ในการจัดอันดับโฆษณาคริสต์มาสของ System1 แบบชนะกันด้วยคะแนนตัดสิน แต่ใน 10 อันดับแรกมีแค่ชิ้นนี้ที่ใช้ Gen AI",
-   "why": "AI ช่วยได้ แต่สิ่งที่ทำให้คนรู้สึกยังเป็นไอเดียและตัวละครที่คนคุ้นเคย",
-   "source": "PPC Land",
-   "url": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/"
+   "title": "HBO Max turns Hua Lamphong into a Platform 9¾ experience",
+   "th": "แคมเปญเปิดตัวซีรีส์ Harry Potter ของ HBO Max Thailand เปลี่ยนสถานีหัวลำโพงเป็นชานชาลา 9¾ ให้คนมาถ่ายรูปฟรี 24–30 ธ.ค.",
+   "why": "ตัวอย่างแบรนด์ใช้สถานที่จริงสร้างจุดถ่ายรูปให้คนแชร์ต่อเอง ไอเดียป๊อปอัปแบบนี้ใช้กับแบรนด์เราได้",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/life/entertainment/40074477"
   },
   {
-   "title": "#รักแห่งสยามTheMusicalGALA trends on Thai X",
-   "th": "แฮชแท็ก #รักแห่งสยามTheMusicalGALA ติดเทรนด์ X ไทยอันดับ 1 ราว 110,000 โพสต์ (ข้อมูล 9 ธ.ค.)",
-   "why": "แฟนด้อมละคร/ซีรีส์ไทยยังแรง ลองหยิบมู้ดคิดถึงความหลังมาทำคอนเทนต์ได้",
-   "source": "Endless Social Radar",
-   "url": "https://endless.app/radar/trends/thailand"
+   "title": "#FoolInLoveEP19 leads Thai X trends this morning",
+   "th": "แฮชแท็ก #FoolInLoveEP19 ขึ้นอันดับ 1 เทรนด์ X ไทยเช้านี้ (6:00 น.) ตามด้วย #TeeTeeGraduationCelebration",
+   "why": "ซีรีส์และด้อมศิลปินยังขับเคลื่อนเทรนด์ไทย ช่วงรับปริญญาก็เป็นมู้ดอบอุ่นที่หยิบมาทำโพสต์ได้",
+   "source": "Twittrend",
+   "url": "https://twittrend.jp/time/23424960/"
   }
  ],
  "lifestyle": {
-  "title": "Holiday Thursday, easy pace",
-  "body": "วันนี้วันหยุดวันรัฐธรรมนูญ ลองเดินเบาๆ รับแดดเช้าสัก 10–15 นาทีช่วยเรื่องวิตามินดี ถ้าฝุ่นสูงให้ยืดเหยียดหรือโยคะเบาๆ ในบ้านแทน และกินอะไรรองท้องก่อนออกกำลังนะ",
-  "note": "Check AirBKK before you walk"
+  "title": "Rainy Friday, gentle moves",
+  "body": "วันนี้กทม.มีโอกาสฝนฟ้าคะนองและฝุ่นยังสูงหลายพื้นที่ ถ้าออกไปเดินไม่ได้ ลองยืดเหยียดหรือโยคะเบาๆ ในบ้าน 15 นาที กินอะไรรองท้องก่อน และพกร่มติดกระเป๋าไว้นะ",
+  "note": "Check the rain radar and AirBKK"
  },
  "word": {
-  "word": "hike",
-  "pos": "n./v.",
-  "ipa": "/haɪk/",
-  "th": "การขึ้น (ราคา/ดอกเบี้ย) อย่างชัดเจน; เดินป่า",
-  "def": "a sharp increase, especially in prices or interest rates.",
-  "ex": "The Fed announced a rate hike on Wednesday."
+  "word": "oust",
+  "pos": "v.",
+  "ipa": "/aʊst/",
+  "th": "ขับออก, ปลดออกจากตำแหน่ง",
+  "def": "to force someone out of a position or job.",
+  "ex": "Eisenkot ousted Netanyahu as prime minister."
  },
  "english": {
-  "title": "Checking in at a Singapore hotel",
+  "title": "Ordering at a Singapore hawker centre",
   "dialogue": [
    [
     "Nadda",
-    "Hi, I have a reservation under Nadda."
+    "Hi, one chicken rice, please."
    ],
    [
-    "Staff",
-    "Welcome! May I see your passport, please?"
-   ],
-   [
-    "Nadda",
-    "Sure. Is early check-in possible?"
-   ],
-   [
-    "Staff",
-    "Your room is ready. It's on the 12th floor."
+    "Uncle",
+    "Roasted or steamed?"
    ],
    [
     "Nadda",
-    "Great. What time is breakfast?"
+    "Steamed, please. Less rice."
    ],
    [
-    "Staff",
-    "From 6:30 to 10:30 on level 2."
+    "Uncle",
+    "Eat here or takeaway?"
+   ],
+   [
+    "Nadda",
+    "Eat here. Can I pay by card?"
+   ],
+   [
+    "Uncle",
+    "QR or cash only, sorry."
    ]
   ],
   "vocab": [
    [
-    "reservation under…",
-    "จองไว้ในชื่อ…"
+    "takeaway / ta-pau",
+    "สั่งกลับบ้าน"
    ],
    [
-    "early check-in",
-    "เช็กอินก่อนเวลา"
+    "eat here",
+    "ทานที่นี่"
    ],
    [
-    "floor / level",
-    "ชั้น"
+    "less rice",
+    "ข้าวน้อย"
    ],
    [
-    "Is … possible?",
-    "…ได้ไหม"
+    "cash only",
+    "รับแต่เงินสด"
    ]
   ],
   "tip": {
-   "instead": "I want to check in.",
-   "better": "I'd like to check in, please.",
-   "why": "ใช้ I'd like แทน I want จะฟังสุภาพและเป็นธรรมชาติกว่า"
+   "instead": "I want chicken rice.",
+   "better": "One chicken rice, please.",
+   "why": "ที่ฮอว์กเกอร์สั่งสั้นๆ แบบ 'จำนวน + เมนู + please' ฟังเป็นธรรมชาติและสุภาพ"
   }
  },
  "know": [
   {
-   "title": "Why is Dec 10 Constitution Day?",
-   "body": "วันที่ 10 ธ.ค. 2475 ไทยได้รัฐธรรมนูญฉบับถาวรฉบับแรก จึงเป็นวันหยุดราชการเพื่อระลึกถึงการปกครองตามรัฐธรรมนูญ"
+   "title": "What is a no-confidence vote?",
+   "body": "สภาฯ ลงมติว่ายังไว้วางใจให้นายกฯ หรือรัฐมนตรีทำงานต่อหรือไม่ ถ้าเสียงไม่ไว้วางใจเกินครึ่งของสมาชิกที่มีอยู่ ผู้นั้นต้องพ้นจากตำแหน่ง"
   },
   {
-   "title": "Why do rate hikes matter?",
-   "body": "เมื่อเฟดขึ้นดอกเบี้ย เงินมักไหลกลับสหรัฐฯ ค่าเงินบาทอาจอ่อน และการกู้ยืมทั่วโลกแพงขึ้น"
+   "title": "Why does gold fall when rates rise?",
+   "body": "ทองไม่ให้ดอกเบี้ย เมื่อดอกเบี้ยสูงขึ้น นักลงทุนจึงหันไปถือสินทรัพย์ที่ให้ผลตอบแทน และดอลลาร์ที่แข็งขึ้นก็ทำให้ทองแพงขึ้นสำหรับคนถือเงินสกุลอื่น"
   }
  ],
  "on_this_day": [
   {
-   "year": "1901",
-   "text": "The first Nobel Prizes were awarded in Stockholm, on the anniversary of Alfred Nobel's death."
+   "year": "1946",
+   "text": "UNICEF was founded by the United Nations to help children after World War II."
   },
   {
-   "year": "1948",
-   "text": "The UN adopted the Universal Declaration of Human Rights, so Dec 10 is Human Rights Day."
+   "year": "1997",
+   "text": "The Kyoto Protocol on cutting greenhouse gases was adopted in Japan."
   }
  ],
  "three_things": [
-  "Enjoy a slow holiday walk if the air is clear",
-  "Practise 'I'd like to check in, please' for Singapore",
-  "Use 'hike' in a sentence today"
+  "Pack an umbrella before you leave",
+  "Practise 'One chicken rice, please' for Singapore",
+  "Use 'oust' in a sentence today"
  ],
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "weather": {
-  "max": 34,
-  "min": 26,
-  "rain": 90,
+  "max": 32,
+  "min": 27,
+  "rain": 78,
   "uv": 7,
   "cond": "Showers",
-  "humidity": 95,
+  "humidity": 92,
   "source": "Open-Meteo",
-  "fetched": "06:23"
+  "fetched": "06:21"
  },
  "wordsearch": {
   "grid": [
-   "VEWRHOTELV",
-   "VOTEMSTDDM",
-   "AWJVWSFPSW",
-   "IGHVAJOAKN",
-   "OOCWLKIFSR",
-   "VSPSIVUJFA",
-   "PGVUIWROLT",
-   "MKIRGJPROE",
-   "TGTDRESSOL",
-   "KGHIKEVKRG"
+   "OUCOGTOUST",
+   "ANRENTLHVE",
+   "KVTCNCRGUP",
+   "VOSILAGAFT",
+   "VVAYAIVCIL",
+   "ORLCBTDHIN",
+   "VHCEEKEITP",
+   "OHANLMTPUS",
+   "DKRICELYHO",
+   "SGGOLDRJAF"
   ],
   "words": [
    {
-    "word": "TRIVIA",
+    "word": "TRAIN",
     "cells": [
      [
-      8,
-      2
-     ],
-     [
-      7,
-      3
-     ],
-     [
-      6,
-      4
-     ],
-     [
-      5,
+      1,
       5
-     ],
-     [
-      4,
-      6
-     ],
-     [
-      3,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "DRESS",
-    "cells": [
-     [
-      8,
-      3
-     ],
-     [
-      8,
-      4
-     ],
-     [
-      8,
-      5
-     ],
-     [
-      8,
-      6
-     ],
-     [
-      8,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "HOTEL",
-    "cells": [
-     [
-      0,
-      4
-     ],
-     [
-      0,
-      5
-     ],
-     [
-      0,
-      6
-     ],
-     [
-      0,
-      7
-     ],
-     [
-      0,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "WASTE",
-    "cells": [
-     [
-      4,
-      3
-     ],
-     [
-      3,
-      4
      ],
      [
       2,
-      5
+      6
      ],
      [
-      1,
+      3,
+      7
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "LABEL",
+    "cells": [
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "OUST",
+    "cells": [
+     [
+      0,
       6
      ],
      [
       0,
       7
-     ]
-    ]
-   },
-   {
-    "word": "FLOOR",
-    "cells": [
+     ],
      [
-      5,
+      0,
       8
      ],
      [
-      6,
-      8
-     ],
-     [
-      7,
-      8
-     ],
-     [
-      8,
-      8
-     ],
-     [
-      9,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "HIKE",
-    "cells": [
-     [
-      9,
-      2
-     ],
-     [
-      9,
-      3
-     ],
-     [
-      9,
-      4
-     ],
-     [
-      9,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "RATE",
-    "cells": [
-     [
-      4,
-      9
-     ],
-     [
-      5,
-      9
-     ],
-     [
-      6,
-      9
-     ],
-     [
-      7,
+      0,
       9
      ]
     ]
@@ -375,20 +275,104 @@
     "word": "VOTE",
     "cells": [
      [
-      1,
+      4,
       0
      ],
      [
-      1,
+      3,
       1
      ],
      [
-      1,
+      2,
       2
      ],
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "word": "GOLD",
+    "cells": [
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "RAIN",
+    "cells": [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "CHIP",
+    "cells": [
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "RICE",
+    "cells": [
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
      ]
     ]
    }
@@ -398,101 +382,101 @@
   "puzzle": [
    [
     0,
-    2,
-    0,
-    6,
-    0,
-    1
-   ],
-   [
-    6,
     5,
-    1,
-    0,
     2,
-    4
+    6,
+    0,
+    0
    ],
    [
+    6,
     0,
     0,
-    0,
-    1,
+    3,
     0,
     2
    ],
    [
-    1,
     0,
-    0,
-    4,
-    6,
-    5
-   ],
-   [
     2,
     0,
-    6,
     0,
-    0,
+    1,
     3
    ],
    [
-    5,
-    0,
-    0,
-    0,
     4,
+    1,
+    3,
+    0,
+    2,
     6
+   ],
+   [
+    2,
+    6,
+    4,
+    1,
+    0,
+    5
+   ],
+   [
+    1,
+    3,
+    5,
+    2,
+    0,
+    4
    ]
   ],
   "solution": [
    [
     3,
-    2,
-    4,
-    6,
     5,
+    2,
+    6,
+    4,
     1
    ],
    [
     6,
-    5,
-    1,
-    3,
-    2,
-    4
-   ],
-   [
     4,
-    6,
-    5,
     1,
     3,
+    5,
     2
    ],
    [
-    1,
-    3,
-    2,
-    4,
-    6,
-    5
-   ],
-   [
-    2,
-    4,
-    6,
     5,
+    2,
+    6,
+    4,
     1,
     3
    ],
    [
-    5,
+    4,
     1,
     3,
+    5,
     2,
-    4,
     6
+   ],
+   [
+    2,
+    6,
+    4,
+    1,
+    3,
+    5
+   ],
+   [
+    1,
+    3,
+    5,
+    2,
+    6,
+    4
    ]
   ]
  }
