@@ -1,222 +1,230 @@
 {
- "issue_no": 60,
- "tagline": "วันนี้โหวตไม่ไว้วางใจ · ฝนฟ้าคะนองกทม. 60% · TikTok ทดลองโชว์คอมเมนต์ในหน้าค้นหา",
+ "issue_no": 61,
+ "tagline": "อนุทินผ่านอภิปราย 346 เสียง · เลี่ยงสนามหลวงวันนี้ 03:00–20:30 · Instagram แจกคลาวด์ฟรี 10GB ให้ Edits",
  "thailand": [
   {
    "lead": true,
-   "title": "House votes today on PM Anutin and 17 ministers",
-   "th": "วันนี้ (11 ธ.ค.) สภาฯ ลงมติไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีอีก 17 คน หลังอภิปราย 4 วัน ในการปิดอภิปรายนายกฯ ปฏิเสธข้อกล่าวหา 'ระบอบสีน้ำเงิน' ยอมรับว่ารัฐบาลอาจผิดพลาดได้และพร้อมแก้ไข",
-   "en": "Results are expected later today.",
+   "title": "PM Anutin survives no-confidence vote, 346–148",
+   "th": "เมื่อวาน (11 ธ.ค.) นายกฯ อนุทินผ่านการลงมติไม่ไว้วางใจด้วยเสียงไว้วางใจ 346 ต่อ 148 งดออกเสียง 5 ได้เสียงเกินฐานรัฐบาลผสม (291 ที่นั่ง) ถึง 55 เสียง รัฐมนตรีอีก 17 คนก็ผ่านทั้งหมด",
+   "en": "The government is stable for now.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/politics/40074497"
+   "url": "https://www.nationthailand.com/news/politics/40074513"
   },
   {
-   "title": "Thunderstorm warning: Greater Bangkok at 60%",
-   "th": "กรมอุตุฯ เตือนฉบับที่ 6 ฝนฟ้าคะนองและลมกระโชกแรงในภาคบนถึงวันนี้ ครอบคลุม 48 จังหวัด กทม.และปริมณฑลมีฝน 60% ของพื้นที่ อุณหภูมิกลางวัน 31–34°C หลบต้นไม้ใหญ่และป้ายโฆษณาเวลาลมแรง",
-   "en": "Bring an umbrella today.",
+   "title": "Saturday road closures around Sanam Luang, 03:00–20:30",
+   "th": "วันนี้ (12 ธ.ค.) บช.น. ปิด/จำกัดการจราจรรอบพระบรมมหาราชวังและสนามหลวง 03:00–20:30 น. เพื่อซ้อมใหญ่ริ้วขบวนพระราชพิธีฯ ครั้งที่ 2 แบ่ง 3 ช่วงเวลา สอบถามเส้นทางโทร 1197",
+   "en": "Plan extra travel time near Rattanakosin.",
    "source": "THAI.NEWS",
-   "url": "https://thai.news/news/thailand/tmd-warns-48-provinces-rain-dec-11"
+   "url": "https://thai.news/news/bangkok/bangkok-saturday-detours-sanam-luang-dec-12"
   },
   {
-   "title": "Harry Potter's Platform 9¾ comes to Hua Lamphong, Dec 24–30",
-   "th": "HBO Max เนรมิตสถานีหัวลำโพงเป็นชานชาลา 9¾ ช่วง 24–30 ธ.ค. เวลา 10:00–21:00 มีอุโมงค์กำแพงอิฐ หัวรถจักรไอน้ำธีม Hogwarts Express เข้าฟรีแต่ต้องลงทะเบียน",
-   "en": "A free, photo-friendly year-end outing.",
-   "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/life/entertainment/40074477"
+   "title": "Royal Crematorium opens to the public Dec 20–22",
+   "th": "กรมศิลปากรเริ่มซ้อมมหรสพสมโภชในพื้นที่จริงแล้วตั้งแต่ 11 ธ.ค. และจะเปิดให้ประชาชนเข้าชมพระเมรุมาศ 20–22 ธ.ค. หลังเสร็จพระราชพิธี",
+   "en": "Mark the dates if you want to visit.",
+   "source": "THAI.NEWS",
+   "url": "https://thai.news/news/bangkok/bangkok-saturday-detours-sanam-luang-dec-12"
   }
  ],
  "world": [
   {
-   "title": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister",
-   "th": "กาดี ไอเซนคอต อดีตนายพล ขึ้นเป็นนายกฯ อิสราเอลแทนเนทันยาฮู หลังรัฐสภารับรองรัฐบาลผสมซ้าย-ขวา ที่มีพรรคชาวอาหรับร่วมสนับสนุน เขาประกาศจะเยียวยาความแตกแยกในประเทศ",
-   "en": "A new chapter for Israeli politics.",
+   "title": "Netflix wins US rights to the next two FIFA World Cups",
+   "th": "Netflix คว้าสิทธิ์ถ่ายทอดฟุตบอลโลก 2 ครั้งถัดไป (2030 และ 2034) ในสหรัฐฯ มูลค่ารายงานสูงสุดราว 4 พันล้านดอลลาร์ แหล่งข่าวบอกว่าจะดูได้ทุกแพ็กเกจสมาชิก",
+   "en": "Streaming keeps eating live sports.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-11-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-12-2026"
   },
   {
-   "title": "Nvidia's Jensen Huang pledges to overhaul AI chip supply",
-   "th": "เจนเซน หวง ซีอีโอ Nvidia ให้คำมั่นปรับวิธีส่งระบบ AI ให้ผู้ให้บริการคลาวด์ โดย Nvidia จะถือกรรมสิทธิ์อุปกรณ์ไว้เอง เพื่อกันไม่ให้ชิปที่ถูกจำกัดการส่งออกหลุดไปจีน",
-   "en": "Chip rules are tightening.",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-11-2026"
+   "title": "Ukraine talks: 'considerable' work remains, says US envoy",
+   "th": "Jared Kushner ผู้แทนสหรัฐฯ เผยหลังประชุม 2 วันกับยูเครน NATO และ 5 ชาติยุโรปว่าทางสู่การยุติสงคราม 'ไม่ง่าย' ยังไม่มีข้อผูกมัดเรื่องหลักประกันความมั่นคง ขณะที่ SBS รายงานว่าเซเลนสกียอมรับการหยุดยิงช่วงคริสต์มาสและปีใหม่",
+   "en": "A small step toward peace talks.",
+   "source": "The Straits Times / SBS",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-12-2026"
   },
   {
-   "title": "Gold heads for its worst year since 2013",
-   "th": "ราคาทองคำลดลง 16.4% ใน 11 เดือนแรกของปี 2026 และต่ำกว่าจุดสูงสุดเดือนมกราคม (เกิน 5,500 ดอลลาร์/ออนซ์) เกือบ 35% เพราะดอลลาร์แข็งและดอกเบี้ยขาขึ้น นักวิเคราะห์มองว่าแรงขายอาจใกล้สุดทางแล้ว",
-   "en": "Gold buyers: watch, don't rush.",
-   "source": "The Nation (@Thenationth)",
-   "url": "https://x.com/Thenationth/status/2130970469776187508"
+   "title": "US adds export controls on quantum and chip tech",
+   "th": "กระทรวงพาณิชย์สหรัฐฯ ประกาศ (11 ธ.ค.) ให้ต้องขอใบอนุญาตส่งออกสินค้าและเทคโนโลยีบางรายการด้านควอนตัมคอมพิวติงและเซมิคอนดักเตอร์ขั้นสูง",
+   "en": "Tech trade rules keep tightening.",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/newsSection.do?sectionType=07&pageDate=20261212"
   }
  ],
  "social": [
   {
-   "title": "TikTok tests top comments inside search results",
-   "th": "TikTok ทดลองกล่อง 'คอมเมนต์เด่น' ในผลค้นหา โชว์คอมเมนต์ยอดนิยมพร้อมจำนวนไลก์ และปุ่มดูเพิ่ม",
-   "why": "คอมเมนต์ดีๆ ใต้คลิปดังในสายของเรา อาจพาคนใหม่มาที่โปรไฟล์ได้ ลองให้มาสคอตคอมเมนต์ขำๆ น่ารักๆ",
-   "source": "Stack Influence",
-   "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators"
+   "title": "Instagram rolls out Edits Cloud: 10GB free",
+   "th": "Instagram เปิด Edits Cloud ให้ผู้ใช้แอปตัดต่อ Edits เก็บโปรเจกต์วิดีโอบนคลาวด์ฟรี 10GB เปิดทำต่อบนอีกเครื่องได้ (ต้อง iOS↔iOS หรือ Android↔Android) และมีแพ็กเกจจ่ายเงิน Edits Plus 200GB",
+   "why": "ตัดต่อ Reels ค้างไว้บนมือถือเครื่องหนึ่งแล้วไปทำต่ออีกเครื่องได้ ไม่ต้องกลัวเมมเต็ม",
+   "source": "Storyboard18",
+   "url": "https://www.storyboard18.com/digital/instagram-launches-edits-cloud-with-free-storage-for-creators-ws-l-116577.htm"
   },
   {
-   "title": "Instagram adds a 'Captured with a camera' label",
-   "th": "Instagram เพิ่มป้าย 'Captured with a camera' แยกภาพถ่ายจริงจากภาพ AI และจะเตือนก่อนโพสต์ถ้าไฟล์มีร่องรอย AI ส่วนภาพ AI สมจริงที่ไม่ติดป้ายถูกกันออกจากการแนะนำตั้งแต่ 2 ธ.ค.",
-   "why": "ภาพ/คลิปสมจริงที่ทำด้วย AI ควรติดป้าย AI ก่อนโพสต์ ส่วนการ์ตูนหรือดิจิทัลอาร์ตไม่ต้อง",
-   "source": "Stack Influence",
-   "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators"
+   "title": "Texas judge bars TikTok from a 13+ app-store rating",
+   "th": "ศาลเท็กซัสสั่ง TikTok เลิกแสดงตัวว่าเหมาะกับผู้ใช้อายุ 13 ปีในแอปสโตร์ มีผลใน 30 วันถ้าไม่อุทธรณ์ (Bloomberg รายงานว่า TikTok ยื่นอุทธรณ์แล้ว) และต้องแจ้งผู้ใช้ในเท็กซัสผ่านป๊อปอัป",
+   "why": "กฎคุมอายุผู้ใช้เข้มขึ้นทั่วโลก แคมเปญที่เล็งวัยรุ่นต้องคิดเรื่องกลุ่มเป้าหมายและความปลอดภัยให้ดี",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/united-states/tiktok-halted-in-texas-from-promoting-app-for-13-year-olds"
   },
   {
-   "title": "Google Year in Search 2026: Thailand's top trending people",
-   "th": "Google ประเทศไทยเผย Year in Search 2026 รายชื่อบุคคลที่ถูกค้นหาพุ่งสูงสุด มีทั้งดารา นักร้อง และ Nene Royal นักร้องสาวจากภูเก็ตที่ชนะ America's Got Talent เป็นคนไทยคนแรก",
-   "why": "ช่วงสรุปปีเหมาะทำคอนเทนต์ 'สรุปปี' หยิบเรื่องราวบวกอย่างความสำเร็จของ Nene มาเป็นแรงบันดาลใจได้",
-   "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/general/40074487"
+   "title": "TikTok fined under Australia's under-16 ban",
+   "th": "Social Media Today รายงานว่า TikTok ถูกปรับฐานละเมิดกฎห้ามเด็กต่ำกว่า 16 ปีใช้โซเชียลของออสเตรเลีย เป็นแพลตฟอร์มแรกที่โดนปรับตามกฎหมายนี้",
+   "why": "สัญญาณว่ากฎด้านอายุบังคับใช้จริงแล้ว ลูกค้าแบรนด์ที่ทำตลาดต่างประเทศควรเช็กข้อกำหนดแต่ละประเทศ",
+   "source": "MP Social (via Social Media Today)",
+   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
   },
   {
-   "title": "HBO Max turns Hua Lamphong into a Platform 9¾ experience",
-   "th": "แคมเปญเปิดตัวซีรีส์ Harry Potter ของ HBO Max Thailand เปลี่ยนสถานีหัวลำโพงเป็นชานชาลา 9¾ ให้คนมาถ่ายรูปฟรี 24–30 ธ.ค.",
-   "why": "ตัวอย่างแบรนด์ใช้สถานที่จริงสร้างจุดถ่ายรูปให้คนแชร์ต่อเอง ไอเดียป๊อปอัปแบบนี้ใช้กับแบรนด์เราได้",
-   "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/life/entertainment/40074477"
+   "title": "Meta adds sextortion alerts for parents and anti-scam guides",
+   "th": "Meta เพิ่มการแจ้งเตือนเรื่อง sextortion ให้ผู้ปกครองที่ดูแลบัญชีลูก และเผยแพร่คู่มือช่วยผู้สูงวัยหลีกเลี่ยงมิจฉาชีพ",
+   "why": "เทรนด์ 'ความปลอดภัยออนไลน์' เป็นมุมคอนเทนต์เชิงช่วยเหลือที่แบรนด์ทำได้อย่างอบอุ่นและเป็นบวก",
+   "source": "MP Social (via Social Media Today)",
+   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
   },
   {
-   "title": "#FoolInLoveEP19 leads Thai X trends this morning",
-   "th": "แฮชแท็ก #FoolInLoveEP19 ขึ้นอันดับ 1 เทรนด์ X ไทยเช้านี้ (6:00 น.) ตามด้วย #TeeTeeGraduationCelebration",
-   "why": "ซีรีส์และด้อมศิลปินยังขับเคลื่อนเทรนด์ไทย ช่วงรับปริญญาก็เป็นมู้ดอบอุ่นที่หยิบมาทำโพสต์ได้",
-   "source": "Twittrend",
-   "url": "https://twittrend.jp/time/23424960/"
+   "title": "Google rater guidelines now cover old pages and fake dates",
+   "th": "Google อัปเดตคู่มือผู้ประเมินผลการค้นหา เพิ่มหัวข้อเนื้อหาเก่า การปลอมวันที่ และกรณีที่หน้าเก่ายังได้คะแนนดีได้",
+   "why": "อย่าแก้แค่วันที่ให้ดูใหม่ ถ้าจะรีเฟรชบล็อก/หน้าแคมเปญ ให้อัปเดตเนื้อหาจริง",
+   "source": "MP Social (via Search Engine Journal)",
+   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
   }
  ],
  "lifestyle": {
-  "title": "Rainy Friday, gentle moves",
-  "body": "วันนี้กทม.มีโอกาสฝนฟ้าคะนองและฝุ่นยังสูงหลายพื้นที่ ถ้าออกไปเดินไม่ได้ ลองยืดเหยียดหรือโยคะเบาๆ ในบ้าน 15 นาที กินอะไรรองท้องก่อน และพกร่มติดกระเป๋าไว้นะ",
-  "note": "Check the rain radar and AirBKK"
+  "title": "Rainy Saturday, gentle moves",
+  "body": "เสาร์นี้กทม.มีโอกาสฝนสูง (ราว 85%) ถ้าจะออกไปข้างนอก พกร่มและเลี่ยงโซนสนามหลวงที่ปิดถนนทั้งวัน ถ้าฝนตก ลองโยคะหรือยืดเหยียดเบาๆ ในบ้าน 15–20 นาที และกินมื้อเช้าก่อนขยับตัวนะ",
+  "note": "Traffic questions: call 1197"
  },
  "word": {
-  "word": "oust",
-  "pos": "v.",
-  "ipa": "/aʊst/",
-  "th": "ขับออก, ปลดออกจากตำแหน่ง",
-  "def": "to force someone out of a position or job.",
-  "ex": "Eisenkot ousted Netanyahu as prime minister."
+  "word": "censure",
+  "pos": "n./v.",
+  "ipa": "/ˈsɛnʃər/",
+  "th": "การตำหนิอย่างเป็นทางการ, ญัตติไม่ไว้วางใจ",
+  "def": "formal, strong criticism, often by an official body.",
+  "ex": "Anutin survived the censure vote with 346 votes."
  },
  "english": {
-  "title": "Ordering at a Singapore hawker centre",
+  "title": "Asking for directions on the Singapore MRT",
   "dialogue": [
    [
     "Nadda",
-    "Hi, one chicken rice, please."
+    "Excuse me, which line goes to Marina Bay?"
    ],
    [
-    "Uncle",
-    "Roasted or steamed?"
-   ],
-   [
-    "Nadda",
-    "Steamed, please. Less rice."
-   ],
-   [
-    "Uncle",
-    "Eat here or takeaway?"
+    "Staff",
+    "Take the red line, then change at City Hall."
    ],
    [
     "Nadda",
-    "Eat here. Can I pay by card?"
+    "Do I tap my card here?"
    ],
    [
-    "Uncle",
-    "QR or cash only, sorry."
+    "Staff",
+    "Yes, tap in here and tap out when you exit."
+   ],
+   [
+    "Nadda",
+    "Which exit is closest to the hotel?"
+   ],
+   [
+    "Staff",
+    "Exit B. Just follow the signs."
    ]
   ],
   "vocab": [
    [
-    "takeaway / ta-pau",
-    "สั่งกลับบ้าน"
+    "change at…",
+    "ต่อรถที่สถานี…"
    ],
    [
-    "eat here",
-    "ทานที่นี่"
+    "tap in / tap out",
+    "แตะบัตรเข้า / ออก"
    ],
    [
-    "less rice",
-    "ข้าวน้อย"
+    "exit B",
+    "ทางออก B"
    ],
    [
-    "cash only",
-    "รับแต่เงินสด"
+    "follow the signs",
+    "เดินตามป้าย"
    ]
   ],
   "tip": {
-   "instead": "I want chicken rice.",
-   "better": "One chicken rice, please.",
-   "why": "ที่ฮอว์กเกอร์สั่งสั้นๆ แบบ 'จำนวน + เมนู + please' ฟังเป็นธรรมชาติและสุภาพ"
+   "instead": "Where is Marina Bay go?",
+   "better": "Which line goes to Marina Bay?",
+   "why": "ถามสายรถไฟใช้ 'Which line goes to …?' สั้น ชัด ฟังเป็นธรรมชาติ"
   }
  },
  "know": [
   {
-   "title": "What is a no-confidence vote?",
-   "body": "สภาฯ ลงมติว่ายังไว้วางใจให้นายกฯ หรือรัฐมนตรีทำงานต่อหรือไม่ ถ้าเสียงไม่ไว้วางใจเกินครึ่งของสมาชิกที่มีอยู่ ผู้นั้นต้องพ้นจากตำแหน่ง"
+   "title": "Why do no-confidence votes rarely topple a government?",
+   "body": "เมื่อรัฐบาลมีเสียงข้างมากในสภาฯ มากพอ การลงมติไม่ไว้วางใจมักไม่สำเร็จ แต่การอภิปรายเป็นเวทีให้ฝ่ายค้านตรวจสอบและสื่อสารกับประชาชน"
   },
   {
-   "title": "Why does gold fall when rates rise?",
-   "body": "ทองไม่ให้ดอกเบี้ย เมื่อดอกเบี้ยสูงขึ้น นักลงทุนจึงหันไปถือสินทรัพย์ที่ให้ผลตอบแทน และดอลลาร์ที่แข็งขึ้นก็ทำให้ทองแพงขึ้นสำหรับคนถือเงินสกุลอื่น"
+   "title": "What is an export control?",
+   "body": "คือกฎที่ให้ต้องขออนุญาตก่อนส่งสินค้าหรือเทคโนโลยีบางอย่างออกนอกประเทศ มักใช้กับของที่เกี่ยวกับความมั่นคง เช่น ชิปขั้นสูง"
   }
  ],
  "on_this_day": [
   {
-   "year": "1946",
-   "text": "UNICEF was founded by the United Nations to help children after World War II."
+   "year": "1901",
+   "text": "Guglielmo Marconi received the first transatlantic radio signal, in Newfoundland."
   },
   {
-   "year": "1997",
-   "text": "The Kyoto Protocol on cutting greenhouse gases was adopted in Japan."
+   "year": "1963",
+   "text": "Kenya became independent from the United Kingdom."
   }
  ],
  "three_things": [
-  "Pack an umbrella before you leave",
-  "Practise 'One chicken rice, please' for Singapore",
-  "Use 'oust' in a sentence today"
+  "Avoid the Sanam Luang area until 20:30",
+  "Practise 'Which line goes to…?' for Singapore",
+  "Use 'censure' in a sentence today"
  ],
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "weather": {
-  "max": 32,
+  "max": 34,
   "min": 27,
-  "rain": 78,
+  "rain": 85,
   "uv": 7,
-  "cond": "Showers",
-  "humidity": 92,
+  "cond": "Drizzle",
+  "humidity": 93,
   "source": "Open-Meteo",
-  "fetched": "06:21"
+  "fetched": "06:28"
  },
  "wordsearch": {
   "grid": [
-   "OUCOGTOUST",
-   "ANRENTLHVE",
-   "KVTCNCRGUP",
-   "VOSILAGAFT",
-   "VVAYAIVCIL",
-   "ORLCBTDHIN",
-   "VHCEEKEITP",
-   "OHANLMTPUS",
-   "DKRICELYHO",
-   "SGGOLDRJAF"
+   "FSVUDORSLV",
+   "MGVOBJOMOA",
+   "BROYOJUAFR",
+   "CETMWETPTD",
+   "TLELHUEELO",
+   "REOCENSURE",
+   "UPOUDUADTA",
+   "CFVRDEDITS",
+   "EFBNAOXKMC",
+   "TKNBCEDTSO"
   ],
   "words": [
    {
-    "word": "TRAIN",
+    "word": "CENSURE",
     "cells": [
      [
-      1,
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
       5
      ],
      [
-      2,
+      5,
       6
      ],
      [
-      3,
+      5,
       7
      ],
      [
-      4,
+      5,
       8
      ],
      [
@@ -226,23 +234,23 @@
     ]
    },
    {
-    "word": "LABEL",
+    "word": "CLOUD",
     "cells": [
      [
       3,
-      4
+      0
      ],
      [
       4,
-      4
+      1
      ],
      [
       5,
-      4
+      2
      ],
      [
       6,
-      4
+      3
      ],
      [
       7,
@@ -251,22 +259,76 @@
     ]
    },
    {
-    "word": "OUST",
+    "word": "TRUCE",
+    "cells": [
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      8,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "ROUTE",
     "cells": [
      [
       0,
       6
      ],
      [
-      0,
+      1,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "EDITS",
+    "cells": [
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
       7
      ],
      [
-      0,
+      7,
       8
      ],
      [
-      0,
+      7,
       9
      ]
     ]
@@ -275,104 +337,58 @@
     "word": "VOTE",
     "cells": [
      [
-      4,
-      0
-     ],
-     [
-      3,
-      1
+      1,
+      2
      ],
      [
       2,
       2
      ],
      [
-      1,
-      3
+      3,
+      2
+     ],
+     [
+      4,
+      2
      ]
     ]
    },
    {
-    "word": "GOLD",
+    "word": "EXIT",
     "cells": [
-     [
-      9,
-      2
-     ],
-     [
-      9,
-      3
-     ],
-     [
-      9,
-      4
-     ],
      [
       9,
       5
-     ]
-    ]
-   },
-   {
-    "word": "RAIN",
-    "cells": [
-     [
-      5,
-      1
      ],
      [
-      4,
-      2
-     ],
-     [
-      3,
-      3
-     ],
-     [
-      2,
-      4
-     ]
-    ]
-   },
-   {
-    "word": "CHIP",
-    "cells": [
-     [
-      4,
-      7
-     ],
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      7
+      8,
+      6
      ],
      [
       7,
       7
+     ],
+     [
+      6,
+      8
      ]
     ]
    },
    {
-    "word": "RICE",
+    "word": "MAP",
     "cells": [
      [
-      8,
-      2
+      1,
+      7
      ],
      [
-      8,
-      3
+      2,
+      7
      ],
      [
-      8,
-      4
-     ],
-     [
-      8,
-      5
+      3,
+      7
      ]
     ]
    }
@@ -382,101 +398,101 @@
   "puzzle": [
    [
     0,
-    5,
-    2,
-    6,
+    0,
+    4,
+    0,
     0,
     0
    ],
    [
     6,
+    2,
     0,
     0,
-    3,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
     0,
     2
    ],
    [
     0,
-    2,
-    0,
-    0,
-    1,
-    3
-   ],
-   [
-    4,
-    1,
-    3,
-    0,
-    2,
-    6
-   ],
-   [
-    2,
     6,
-    4,
-    1,
     0,
-    5
+    0,
+    0,
+    0
    ],
    [
-    1,
-    3,
+    0,
     5,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    6,
     2,
     0,
-    4
+    0
    ]
   ],
   "solution": [
    [
+    1,
     3,
-    5,
-    2,
-    6,
     4,
-    1
+    6,
+    2,
+    5
    ],
    [
     6,
-    4,
+    2,
+    5,
     1,
     3,
+    4
+   ],
+   [
     5,
+    1,
+    3,
+    4,
+    6,
     2
    ],
    [
-    5,
-    2,
-    6,
     4,
+    6,
+    2,
+    5,
     1,
     3
    ],
    [
-    4,
+    2,
+    5,
     1,
     3,
-    5,
-    2,
+    4,
     6
    ],
    [
-    2,
-    6,
+    3,
     4,
-    1,
-    3,
-    5
-   ],
-   [
-    1,
-    3,
-    5,
-    2,
     6,
-    4
+    2,
+    5,
+    1
    ]
   ]
  }
