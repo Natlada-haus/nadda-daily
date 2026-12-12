@@ -1,218 +1,243 @@
 {
- "issue_no": 61,
- "tagline": "อนุทินผ่านอภิปราย 346 เสียง · เลี่ยงสนามหลวงวันนี้ 03:00–20:30 · Instagram แจกคลาวด์ฟรี 10GB ให้ Edits",
+ "issue_no": 62,
+ "tagline": "ฝุ่น PM2.5 กทม.ยังสีส้ม · อนุทินยันยังไม่เปิดด่านกัมพูชา · Meta ต่อ Muse เข้า HubSpot/Hootsuite",
  "thailand": [
   {
    "lead": true,
-   "title": "PM Anutin survives no-confidence vote, 346–148",
-   "th": "เมื่อวาน (11 ธ.ค.) นายกฯ อนุทินผ่านการลงมติไม่ไว้วางใจด้วยเสียงไว้วางใจ 346 ต่อ 148 งดออกเสียง 5 ได้เสียงเกินฐานรัฐบาลผสม (291 ที่นั่ง) ถึง 55 เสียง รัฐมนตรีอีก 17 คนก็ผ่านทั้งหมด",
-   "en": "The government is stable for now.",
+   "title": "Bangkok PM2.5 stays in the orange zone",
+   "th": "เมื่อวาน (12 ธ.ค.) 07:00 น. ค่าเฉลี่ย PM2.5 ทั้งกทม. อยู่ที่ 41.4 มคก./ลบ.ม. เกินมาตรฐาน 37.5 ปทุมวันสูงสุด 56.4 ตามด้วยยานนาวา 54.6 และภาษีเจริญ 54.5 ฝุ่นสูงทั้งย่านช้อปปิ้งและย่านที่อยู่อาศัย",
+   "en": "Wear a mask outdoors today.",
+   "source": "The Star / The Nation",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/air-pollution-in-bangkoks-major-shopping-districts-breach-safety-limits"
+  },
+  {
+   "title": "Anutin: Cambodia border checkpoints stay closed for now",
+   "th": "ในรายการ 'คุยกับนายกฯ อนุทิน' (12 ธ.ค.) นายกฯ ยืนยันด่านชายแดนไทย–กัมพูชาจะปิดต่อจนกว่าการเจรจาเรื่องเขตแดนทางบกและผลประโยชน์ทางทะเลจะคืบหน้า และจะเดินหน้าเจรจาทวิภาคีแบบไม่มีเงื่อนไขบังคับ",
+   "en": "Border talks continue, slowly.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/politics/40074513"
+   "url": "https://www.nationthailand.com/news/politics/40074551"
   },
   {
-   "title": "Saturday road closures around Sanam Luang, 03:00–20:30",
-   "th": "วันนี้ (12 ธ.ค.) บช.น. ปิด/จำกัดการจราจรรอบพระบรมมหาราชวังและสนามหลวง 03:00–20:30 น. เพื่อซ้อมใหญ่ริ้วขบวนพระราชพิธีฯ ครั้งที่ 2 แบ่ง 3 ช่วงเวลา สอบถามเส้นทางโทร 1197",
-   "en": "Plan extra travel time near Rattanakosin.",
-   "source": "THAI.NEWS",
-   "url": "https://thai.news/news/bangkok/bangkok-saturday-detours-sanam-luang-dec-12"
-  },
-  {
-   "title": "Royal Crematorium opens to the public Dec 20–22",
-   "th": "กรมศิลปากรเริ่มซ้อมมหรสพสมโภชในพื้นที่จริงแล้วตั้งแต่ 11 ธ.ค. และจะเปิดให้ประชาชนเข้าชมพระเมรุมาศ 20–22 ธ.ค. หลังเสร็จพระราชพิธี",
-   "en": "Mark the dates if you want to visit.",
-   "source": "THAI.NEWS",
-   "url": "https://thai.news/news/bangkok/bangkok-saturday-detours-sanam-luang-dec-12"
+   "title": "Government fast-tracks a Clean Air Management Office",
+   "th": "สำนักเลขาธิการคณะรัฐมนตรีส่งหนังสือถึง 5 กระทรวง ให้เร่งเตรียมตั้งสำนักงานบริหารจัดการอากาศสะอาด และร่างกฎลูกของ พ.ร.บ.อากาศสะอาดฉบับแรกของไทย ที่ผ่านสภาแล้ว รอประกาศใช้",
+   "en": "Thailand's first clean-air law is close.",
+   "source": "The Nation via JIJI Press",
+   "url": "https://jen.jiji.com/partners/nation/20261212NATION-40074561/"
   }
  ],
  "world": [
   {
-   "title": "Netflix wins US rights to the next two FIFA World Cups",
-   "th": "Netflix คว้าสิทธิ์ถ่ายทอดฟุตบอลโลก 2 ครั้งถัดไป (2030 และ 2034) ในสหรัฐฯ มูลค่ารายงานสูงสุดราว 4 พันล้านดอลลาร์ แหล่งข่าวบอกว่าจะดูได้ทุกแพ็กเกจสมาชิก",
-   "en": "Streaming keeps eating live sports.",
+   "title": "Vance to CEOs: 'the era of globalism is over'",
+   "th": "รองประธานาธิบดีสหรัฐฯ เจ.ดี. แวนซ์ เตรียมกล่าวในงาน G-20 Business Roundtable ที่ไมอามี (12 ธ.ค.) ว่า 'ยุคโลกาภิวัตน์จบแล้ว' ก่อนการประชุมสุดยอดผู้นำ G-20 สัปดาห์หน้า",
+   "en": "Expect trade talk at next week's G-20.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-12-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
   },
   {
-   "title": "Ukraine talks: 'considerable' work remains, says US envoy",
-   "th": "Jared Kushner ผู้แทนสหรัฐฯ เผยหลังประชุม 2 วันกับยูเครน NATO และ 5 ชาติยุโรปว่าทางสู่การยุติสงคราม 'ไม่ง่าย' ยังไม่มีข้อผูกมัดเรื่องหลักประกันความมั่นคง ขณะที่ SBS รายงานว่าเซเลนสกียอมรับการหยุดยิงช่วงคริสต์มาสและปีใหม่",
-   "en": "A small step toward peace talks.",
-   "source": "The Straits Times / SBS",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-12-2026"
+   "title": "UK PM Burnham stocks up under 'Be Ready' campaign",
+   "th": "นายกฯ อังกฤษ แอนดี เบิร์นแฮม เผยว่าตุนน้ำดื่มและอาหารสุนัขไว้ ตามแคมเปญ Be Ready ที่รัฐบาลแนะให้ทุกบ้านสำรองอาหารและน้ำให้พอ 3 วัน เผื่อสภาพอากาศรุนแรงหรือไซเบอร์แอตแทก",
+   "en": "A 3-day home kit is a good idea anywhere.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
   },
   {
-   "title": "US adds export controls on quantum and chip tech",
-   "th": "กระทรวงพาณิชย์สหรัฐฯ ประกาศ (11 ธ.ค.) ให้ต้องขอใบอนุญาตส่งออกสินค้าและเทคโนโลยีบางรายการด้านควอนตัมคอมพิวติงและเซมิคอนดักเตอร์ขั้นสูง",
-   "en": "Tech trade rules keep tightening.",
-   "source": "SBS News",
-   "url": "https://news.sbs.co.kr/english/newsSection.do?sectionType=07&pageDate=20261212"
+   "title": "Liverpool held 0-0 by Leeds at Anfield",
+   "th": "ลิเวอร์พูลของอันโดนี อิราโอลา เสมอลีดส์ 0-0 เป็นเกมเหย้าพรีเมียร์ลีกนัดที่ 4 ของฤดูกาลที่ยิงไม่ได้ ขณะที่สองฤดูกาลก่อนรวมกันเกิดแค่ 3 ครั้ง",
+   "en": "A rough run continues for the Reds.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
   }
  ],
  "social": [
   {
-   "title": "Instagram rolls out Edits Cloud: 10GB free",
-   "th": "Instagram เปิด Edits Cloud ให้ผู้ใช้แอปตัดต่อ Edits เก็บโปรเจกต์วิดีโอบนคลาวด์ฟรี 10GB เปิดทำต่อบนอีกเครื่องได้ (ต้อง iOS↔iOS หรือ Android↔Android) และมีแพ็กเกจจ่ายเงิน Edits Plus 200GB",
-   "why": "ตัดต่อ Reels ค้างไว้บนมือถือเครื่องหนึ่งแล้วไปทำต่ออีกเครื่องได้ ไม่ต้องกลัวเมมเต็ม",
-   "source": "Storyboard18",
-   "url": "https://www.storyboard18.com/digital/instagram-launches-edits-cloud-with-free-storage-for-creators-ws-l-116577.htm"
-  },
-  {
-   "title": "Texas judge bars TikTok from a 13+ app-store rating",
-   "th": "ศาลเท็กซัสสั่ง TikTok เลิกแสดงตัวว่าเหมาะกับผู้ใช้อายุ 13 ปีในแอปสโตร์ มีผลใน 30 วันถ้าไม่อุทธรณ์ (Bloomberg รายงานว่า TikTok ยื่นอุทธรณ์แล้ว) และต้องแจ้งผู้ใช้ในเท็กซัสผ่านป๊อปอัป",
-   "why": "กฎคุมอายุผู้ใช้เข้มขึ้นทั่วโลก แคมเปญที่เล็งวัยรุ่นต้องคิดเรื่องกลุ่มเป้าหมายและความปลอดภัยให้ดี",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/united-states/tiktok-halted-in-texas-from-promoting-app-for-13-year-olds"
-  },
-  {
-   "title": "TikTok fined under Australia's under-16 ban",
-   "th": "Social Media Today รายงานว่า TikTok ถูกปรับฐานละเมิดกฎห้ามเด็กต่ำกว่า 16 ปีใช้โซเชียลของออสเตรเลีย เป็นแพลตฟอร์มแรกที่โดนปรับตามกฎหมายนี้",
-   "why": "สัญญาณว่ากฎด้านอายุบังคับใช้จริงแล้ว ลูกค้าแบรนด์ที่ทำตลาดต่างประเทศควรเช็กข้อกำหนดแต่ละประเทศ",
+   "title": "Meta adds 7 partner connectors to Muse for Small Business",
+   "th": "Social Media Today รายงานว่า Meta เพิ่มพาร์ตเนอร์ 7 รายที่ธุรกิจเล็กใช้เปิด Muse agent ของตัวเองได้ เช่น Adobe, Hootsuite, HubSpot และ Zendesk",
+   "why": "AI ของ Meta เริ่มต่อกับเครื่องมือที่ทีมโซเชียลใช้ประจำ งานตอบแชต/ตั้งโพสต์ของลูกค้าอาจย้ายมาอยู่ใน Muse",
    "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
+   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
   },
   {
-   "title": "Meta adds sextortion alerts for parents and anti-scam guides",
-   "th": "Meta เพิ่มการแจ้งเตือนเรื่อง sextortion ให้ผู้ปกครองที่ดูแลบัญชีลูก และเผยแพร่คู่มือช่วยผู้สูงวัยหลีกเลี่ยงมิจฉาชีพ",
-   "why": "เทรนด์ 'ความปลอดภัยออนไลน์' เป็นมุมคอนเทนต์เชิงช่วยเหลือที่แบรนด์ทำได้อย่างอบอุ่นและเป็นบวก",
-   "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
-  },
-  {
-   "title": "Google rater guidelines now cover old pages and fake dates",
-   "th": "Google อัปเดตคู่มือผู้ประเมินผลการค้นหา เพิ่มหัวข้อเนื้อหาเก่า การปลอมวันที่ และกรณีที่หน้าเก่ายังได้คะแนนดีได้",
-   "why": "อย่าแก้แค่วันที่ให้ดูใหม่ ถ้าจะรีเฟรชบล็อก/หน้าแคมเปญ ให้อัปเดตเนื้อหาจริง",
+   "title": "Google brings UCP checkout to YouTube Ads",
+   "th": "Search Engine Journal รายงานว่า Google ขยายระบบชำระเงิน Universal Commerce Protocol (UCP) ไปที่ YouTube Ads และแพลตฟอร์มอื่น โดยต้องดูเรื่องสิทธิ์แคมเปญ การเชื่อมร้านค้า และการวัด conversion",
+   "why": "โฆษณาวิดีโออาจปิดการขายได้ในตัว แบรนด์ที่ขายออนไลน์ควรเตรียมแคตตาล็อกและ tracking",
    "source": "MP Social (via Search Engine Journal)",
-   "url": "https://mpsocial.com/t/social-media-news-december-11-2026/164055"
+   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+  },
+  {
+   "title": "LinkedIn lets organisers swap event footage after a live",
+   "th": "LinkedIn เพิ่มเครื่องมือจัดการอีเวนต์ ให้ผู้จัดอัปโหลดวิดีโอเวอร์ชันอื่นแทนหลังไลฟ์จบได้ โดยไม่ลบข้อมูล engagement ของอีเวนต์เดิม",
+   "why": "ไลฟ์มีจุดสะดุดก็อัปคลิปตัดต่อสวยๆ ทับได้ เหมาะกับเว็บบินาร์/แถลงข่าวของแบรนด์",
+   "source": "MP Social (via Social Media Today)",
+   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+  },
+  {
+   "title": "Instagram's separate Direct app is in test in Thailand",
+   "th": "Meta เริ่มทดสอบแอป Direct ที่แยกมาไว้สำหรับแชต Instagram โดยเฉพาะ ในตุรกีและไทย (เริ่ม 17 พ.ย.) พร้อมกับฟีเจอร์ content protection ที่ตรวจจับคนรีโพสต์หรือดัดแปลงวิดีโอด้วย AI",
+   "why": "คนไทยได้ลองก่อน ถ้าลูกค้าขายผ่าน DM ควรติดตามว่าพฤติกรรมแชตกับแบรนด์จะเปลี่ยนไหม",
+   "source": "postd.ai",
+   "url": "https://postd.ai/blog/news/instagram-new-features-december-2026"
+  },
+  {
+   "title": "Hootsuite: use social to show up in AI answers (AEO)",
+   "th": "Hootsuite เสนอ workflow ทำ AEO (ให้แบรนด์โผล่ในคำตอบของ AI) โดยใช้ social listening หาคำถามของลูกค้า ตอบเป็นคอนเทนต์ทุกสัปดาห์ แล้ววัด mention/citation/share of voice เป็นรายเดือน",
+   "why": "ไอเดียคอนเทนต์ 'ตอบคำถามจริงของลูกค้า' ใช้ได้ทั้งโซเชียลและช่วยให้ AI อ้างถึงแบรนด์",
+   "source": "MP Social (via Hootsuite)",
+   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
   }
  ],
  "lifestyle": {
-  "title": "Rainy Saturday, gentle moves",
-  "body": "เสาร์นี้กทม.มีโอกาสฝนสูง (ราว 85%) ถ้าจะออกไปข้างนอก พกร่มและเลี่ยงโซนสนามหลวงที่ปิดถนนทั้งวัน ถ้าฝนตก ลองโยคะหรือยืดเหยียดเบาๆ ในบ้าน 15–20 นาที และกินมื้อเช้าก่อนขยับตัวนะ",
-  "note": "Traffic questions: call 1197"
+  "title": "Hazy Sunday, indoor stretch",
+  "body": "ฝุ่น PM2.5 ยังเกินมาตรฐานหลายเขต ถ้าออกไปข้างนอกใส่หน้ากาก N95 และงดออกกำลังกลางแจ้งไว้ก่อน ลองยืดเหยียดหรือโยคะเบาๆ ในบ้าน 15–20 นาที กินมื้อเช้าก่อนขยับตัว และดื่มน้ำให้พอนะ",
+  "note": "Check air: Bangkok Air Quality Information Centre"
  },
  "word": {
-  "word": "censure",
-  "pos": "n./v.",
-  "ipa": "/ˈsɛnʃər/",
-  "th": "การตำหนิอย่างเป็นทางการ, ญัตติไม่ไว้วางใจ",
-  "def": "formal, strong criticism, often by an official body.",
-  "ex": "Anutin survived the censure vote with 346 votes."
+  "word": "haze",
+  "pos": "n.",
+  "ipa": "/heɪz/",
+  "th": "หมอกควัน, ฝุ่นที่ทำให้อากาศขมุกขมัว",
+  "def": "dust, smoke or pollution in the air that makes it hard to see far.",
+  "ex": "The city was covered in haze again this morning."
  },
  "english": {
-  "title": "Asking for directions on the Singapore MRT",
+  "title": "Ordering at a Singapore hawker centre",
   "dialogue": [
    [
     "Nadda",
-    "Excuse me, which line goes to Marina Bay?"
+    "Hi, one chicken rice, please."
    ],
    [
-    "Staff",
-    "Take the red line, then change at City Hall."
-   ],
-   [
-    "Nadda",
-    "Do I tap my card here?"
-   ],
-   [
-    "Staff",
-    "Yes, tap in here and tap out when you exit."
+    "Uncle",
+    "Roasted or steamed?"
    ],
    [
     "Nadda",
-    "Which exit is closest to the hotel?"
+    "Steamed, please. Less rice."
    ],
    [
-    "Staff",
-    "Exit B. Just follow the signs."
+    "Uncle",
+    "Eat here or take away?"
+   ],
+   [
+    "Nadda",
+    "Eat here. Can I pay by card?"
+   ],
+   [
+    "Uncle",
+    "Cash or PayNow only, sorry."
    ]
   ],
   "vocab": [
    [
-    "change at…",
-    "ต่อรถที่สถานี…"
+    "take away",
+    "ซื้อกลับบ้าน"
    ],
    [
-    "tap in / tap out",
-    "แตะบัตรเข้า / ออก"
+    "eat here",
+    "ทานที่นี่"
    ],
    [
-    "exit B",
-    "ทางออก B"
+    "less rice",
+    "ข้าวน้อย"
    ],
    [
-    "follow the signs",
-    "เดินตามป้าย"
+    "roasted / steamed",
+    "ย่าง / นึ่ง"
    ]
   ],
   "tip": {
-   "instead": "Where is Marina Bay go?",
-   "better": "Which line goes to Marina Bay?",
-   "why": "ถามสายรถไฟใช้ 'Which line goes to …?' สั้น ชัด ฟังเป็นธรรมชาติ"
+   "instead": "I want chicken rice one.",
+   "better": "One chicken rice, please.",
+   "why": "สั่งอาหารใช้ 'จำนวน + ชื่ออาหาร + please' สั้นและสุภาพ ที่สิงคโปร์ใช้ 'take away' มากกว่า 'to go'"
   }
  },
  "know": [
   {
-   "title": "Why do no-confidence votes rarely topple a government?",
-   "body": "เมื่อรัฐบาลมีเสียงข้างมากในสภาฯ มากพอ การลงมติไม่ไว้วางใจมักไม่สำเร็จ แต่การอภิปรายเป็นเวทีให้ฝ่ายค้านตรวจสอบและสื่อสารกับประชาชน"
+   "title": "Why is PM2.5 worse in the cool season?",
+   "body": "ช่วงหน้าหนาวอากาศนิ่งและมีชั้นอากาศผกผัน (inversion) ทำให้ฝุ่นจากรถ การเผา และโรงงานลอยขึ้นไปกระจายตัวไม่ได้ จึงสะสมใกล้พื้นดิน"
   },
   {
-   "title": "What is an export control?",
-   "body": "คือกฎที่ให้ต้องขออนุญาตก่อนส่งสินค้าหรือเทคโนโลยีบางอย่างออกนอกประเทศ มักใช้กับของที่เกี่ยวกับความมั่นคง เช่น ชิปขั้นสูง"
+   "title": "What is AEO?",
+   "body": "Answer Engine Optimization คือการทำคอนเทนต์ให้ AI อย่างแชตบอตหยิบไปตอบผู้ใช้ คล้าย SEO แต่เน้นตอบคำถามให้ชัดและน่าเชื่อถือ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1901",
-   "text": "Guglielmo Marconi received the first transatlantic radio signal, in Newfoundland."
+   "year": "1577",
+   "text": "Francis Drake set sail from Plymouth on his voyage around the world."
   },
   {
-   "year": "1963",
-   "text": "Kenya became independent from the United Kingdom."
+   "year": "1642",
+   "text": "Abel Tasman became the first European known to sight New Zealand."
   }
  ],
  "three_things": [
-  "Avoid the Sanam Luang area until 20:30",
-  "Practise 'Which line goes to…?' for Singapore",
-  "Use 'censure' in a sentence today"
+  "Wear a mask if you go out today",
+  "Practise 'One chicken rice, please' for Singapore",
+  "Use 'haze' in a sentence today"
  ],
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "weather": {
   "max": 34,
   "min": 27,
-  "rain": 85,
+  "rain": 36,
   "uv": 7,
-  "cond": "Drizzle",
-  "humidity": 93,
+  "cond": "Light drizzle",
+  "humidity": 92,
   "source": "Open-Meteo",
-  "fetched": "06:28"
+  "fetched": "06:22"
  },
  "wordsearch": {
   "grid": [
-   "FSVUDORSLV",
-   "MGVOBJOMOA",
-   "BROYOJUAFR",
-   "CETMWETPTD",
-   "TLELHUEELO",
-   "REOCENSURE",
-   "UPOUDUADTA",
-   "CFVRDEDITS",
-   "EFBNAOXKMC",
-   "TKNBCEDTSO"
+   "DRKTOFHNPG",
+   "NIAVFITAPH",
+   "OCGBKMPYZJ",
+   "OEAOVIAPNE",
+   "KYGRHPUAPI",
+   "IPNDTEEOJY",
+   "YUHEALHESM",
+   "WNYRCLIVEU",
+   "STEAMMASKS",
+   "OYNWJHWHLE"
   ],
   "words": [
    {
-    "word": "CENSURE",
+    "word": "BORDER",
     "cells": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
      [
       5,
       3
      ],
      [
-      5,
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "CLEAN",
+    "cells": [
+     [
+      7,
       4
      ],
      [
-      5,
+      6,
       5
      ],
      [
@@ -220,71 +245,42 @@
       6
      ],
      [
-      5,
+      4,
       7
      ],
      [
-      5,
+      3,
       8
-     ],
-     [
-      5,
-      9
      ]
     ]
    },
    {
-    "word": "CLOUD",
+    "word": "STEAM",
     "cells": [
      [
-      3,
+      8,
       0
      ],
      [
-      4,
+      8,
       1
      ],
      [
-      5,
+      8,
       2
      ],
      [
-      6,
+      8,
       3
      ],
      [
-      7,
+      8,
       4
      ]
     ]
    },
    {
-    "word": "TRUCE",
-    "cells": [
-     [
-      4,
-      0
-     ],
-     [
-      5,
-      0
-     ],
-     [
-      6,
-      0
-     ],
-     [
-      7,
-      0
-     ],
-     [
-      8,
-      0
-     ]
-    ]
-   },
-   {
-    "word": "ROUTE",
+    "word": "HAZE",
     "cells": [
      [
       0,
@@ -292,73 +288,23 @@
      ],
      [
       1,
-      6
-     ],
-     [
-      2,
-      6
-     ],
-     [
-      3,
-      6
-     ],
-     [
-      4,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "EDITS",
-    "cells": [
-     [
-      7,
-      5
-     ],
-     [
-      7,
-      6
-     ],
-     [
-      7,
       7
      ],
      [
-      7,
+      2,
       8
      ],
      [
-      7,
+      3,
       9
      ]
     ]
    },
    {
-    "word": "VOTE",
+    "word": "MASK",
     "cells": [
      [
-      1,
-      2
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      4,
-      2
-     ]
-    ]
-   },
-   {
-    "word": "EXIT",
-    "cells": [
-     [
-      9,
+      8,
       5
      ],
      [
@@ -366,29 +312,75 @@
       6
      ],
      [
-      7,
+      8,
       7
      ],
      [
-      6,
+      8,
       8
      ]
     ]
    },
    {
-    "word": "MAP",
+    "word": "RICE",
     "cells": [
      [
+      0,
+      1
+     ],
+     [
       1,
-      7
+      1
      ],
      [
       2,
-      7
+      1
      ],
      [
       3,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "MUSE",
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "LIVE",
+    "cells": [
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
       7
+     ],
+     [
+      7,
+      8
      ]
     ]
    }
@@ -399,48 +391,48 @@
    [
     0,
     0,
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
     4,
     0,
     0,
-    0
+    5,
+    3
    ],
    [
+    4,
     6,
-    2,
-    0,
-    0,
-    0,
-    4
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2
-   ],
-   [
-    0,
-    6,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     0,
     5,
     0,
-    3,
-    0,
     0
    ],
    [
     0,
     0,
-    6,
     2,
+    4,
+    0,
+    1
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   [
+    6,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -448,51 +440,51 @@
   "solution": [
    [
     1,
-    3,
-    4,
-    6,
-    2,
-    5
-   ],
-   [
-    6,
-    2,
     5,
-    1,
     3,
-    4
-   ],
-   [
-    5,
-    1,
-    3,
-    4,
-    6,
-    2
-   ],
-   [
-    4,
-    6,
     2,
-    5,
-    1,
-    3
-   ],
-   [
-    2,
-    5,
-    1,
-    3,
     4,
     6
    ],
    [
-    3,
+    2,
     4,
     6,
-    2,
+    1,
     5,
+    3
+   ],
+   [
+    4,
+    6,
+    1,
+    5,
+    3,
+    2
+   ],
+   [
+    5,
+    3,
+    2,
+    4,
+    6,
     1
+   ],
+   [
+    3,
+    2,
+    4,
+    6,
+    1,
+    5
+   ],
+   [
+    6,
+    1,
+    5,
+    3,
+    2,
+    4
    ]
   ]
  }
