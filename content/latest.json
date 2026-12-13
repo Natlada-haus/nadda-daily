@@ -1,281 +1,260 @@
 {
- "issue_no": 62,
- "tagline": "ฝุ่น PM2.5 กทม.ยังสีส้ม · อนุทินยันยังไม่เปิดด่านกัมพูชา · Meta ต่อ Muse เข้า HubSpot/Hootsuite",
+ "issue_no": 63,
+ "tagline": "กทม.ขอให้ WFH 14–15 ธ.ค. เลี่ยงฝุ่น · คืนนี้ฝนดาวตกเจมินิดส์พีค · Threads ขยาย Close Friends",
  "thailand": [
   {
    "lead": true,
-   "title": "Bangkok PM2.5 stays in the orange zone",
-   "th": "เมื่อวาน (12 ธ.ค.) 07:00 น. ค่าเฉลี่ย PM2.5 ทั้งกทม. อยู่ที่ 41.4 มคก./ลบ.ม. เกินมาตรฐาน 37.5 ปทุมวันสูงสุด 56.4 ตามด้วยยานนาวา 54.6 และภาษีเจริญ 54.5 ฝุ่นสูงทั้งย่านช้อปปิ้งและย่านที่อยู่อาศัย",
-   "en": "Wear a mask outdoors today.",
-   "source": "The Star / The Nation",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/air-pollution-in-bangkoks-major-shopping-districts-breach-safety-limits"
-  },
-  {
-   "title": "Anutin: Cambodia border checkpoints stay closed for now",
-   "th": "ในรายการ 'คุยกับนายกฯ อนุทิน' (12 ธ.ค.) นายกฯ ยืนยันด่านชายแดนไทย–กัมพูชาจะปิดต่อจนกว่าการเจรจาเรื่องเขตแดนทางบกและผลประโยชน์ทางทะเลจะคืบหน้า และจะเดินหน้าเจรจาทวิภาคีแบบไม่มีเงื่อนไขบังคับ",
-   "en": "Border talks continue, slowly.",
+   "title": "Bangkok asks for work-from-home on Dec 14–15 over PM2.5",
+   "th": "กทม.ขอความร่วมมือหน่วยงานรัฐ เอกชน และสถานศึกษา ให้ทำงานจากบ้านวันจันทร์–อังคาร (14–15 ธ.ค.) ถ้าทำได้ เพราะคาดว่าการระบายอากาศจะแย่ลงช่วง 14–16 ธ.ค. เสี่ยงฝุ่นสะสม พร้อมขอให้ลดใช้รถส่วนตัว หันมาใช้ขนส่งสาธารณะ",
+   "en": "Work from home if you can, and mask up outside.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/politics/40074551"
+   "url": "https://www.nationthailand.com/news/general/40074569"
   },
   {
-   "title": "Government fast-tracks a Clean Air Management Office",
-   "th": "สำนักเลขาธิการคณะรัฐมนตรีส่งหนังสือถึง 5 กระทรวง ให้เร่งเตรียมตั้งสำนักงานบริหารจัดการอากาศสะอาด และร่างกฎลูกของ พ.ร.บ.อากาศสะอาดฉบับแรกของไทย ที่ผ่านสภาแล้ว รอประกาศใช้",
-   "en": "Thailand's first clean-air law is close.",
-   "source": "The Nation via JIJI Press",
-   "url": "https://jen.jiji.com/partners/nation/20261212NATION-40074561/"
+   "title": "Geminid meteor shower peaks tonight",
+   "th": "สดร. (NARIT) เผยฝนดาวตกเจมินิดส์ดูได้ด้วยตาเปล่าทั่วไทย คืนนี้ (14 ธ.ค.) ถึงรุ่งเช้า 15 ธ.ค. คาดเฉลี่ย 120–150 ดวงต่อชั่วโมง ดูได้ดีตั้งแต่ราว 4 ทุ่มถึงรุ่งเช้า ในที่มืด ห่างแสงเมือง",
+   "en": "Look up after 10pm — no telescope needed.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40074570"
+  },
+  {
+   "title": "Anutin to withdraw defamation suit against iLaw chief",
+   "th": "นายกฯ อนุทินสั่งทีมกฎหมายถอนฟ้องหมิ่นประมาทยิ่งชีพ อัชฌานนท์ ผู้อำนวยการ iLaw กรณีข้อกล่าวหาฮั้วเลือก สว. เพื่อลดความตึงเครียดหลังอภิปรายไม่ไว้วางใจ จะยื่นคำร้องต่อศาลวันนี้ (14 ธ.ค.) ด้านยิ่งชีพมองว่าเป็นการรักษาหน้า",
+   "en": "Politics cools after the no-confidence vote.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/politics/40074593"
   }
  ],
  "world": [
   {
-   "title": "Vance to CEOs: 'the era of globalism is over'",
-   "th": "รองประธานาธิบดีสหรัฐฯ เจ.ดี. แวนซ์ เตรียมกล่าวในงาน G-20 Business Roundtable ที่ไมอามี (12 ธ.ค.) ว่า 'ยุคโลกาภิวัตน์จบแล้ว' ก่อนการประชุมสุดยอดผู้นำ G-20 สัปดาห์หน้า",
-   "en": "Expect trade talk at next week's G-20.",
+   "title": "Trump to host new Israeli PM Eisenkot in Florida",
+   "th": "ทรัมป์จะต้อนรับกาดี ไอเซนคอต นายกฯ คนใหม่ของอิสราเอล ที่มาร์อาลาโก รัฐฟลอริดา เพื่อหารือเรื่องอิหร่านและกาซา หลังไอเซนคอตขึ้นแทนเนทันยาฮูเมื่อสัปดาห์ก่อน",
+   "en": "A new chapter in US–Israel talks.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
   },
   {
-   "title": "UK PM Burnham stocks up under 'Be Ready' campaign",
-   "th": "นายกฯ อังกฤษ แอนดี เบิร์นแฮม เผยว่าตุนน้ำดื่มและอาหารสุนัขไว้ ตามแคมเปญ Be Ready ที่รัฐบาลแนะให้ทุกบ้านสำรองอาหารและน้ำให้พอ 3 วัน เผื่อสภาพอากาศรุนแรงหรือไซเบอร์แอตแทก",
-   "en": "A 3-day home kit is a good idea anywhere.",
+   "title": "Serbia tightens security after deadly factory blasts",
+   "th": "เหตุระเบิดต่อเนื่องที่โรงงานวัตถุระเบิดชานกรุงเบลเกรด เสียชีวิต 14 ราย บาดเจ็บกว่า 1,700 คน ทางการเสริมความปลอดภัยสถานที่ด้านกลาโหม และยังไม่ตัดประเด็นการก่อวินาศกรรม",
+   "en": "Cause still under investigation.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
   },
   {
-   "title": "Liverpool held 0-0 by Leeds at Anfield",
-   "th": "ลิเวอร์พูลของอันโดนี อิราโอลา เสมอลีดส์ 0-0 เป็นเกมเหย้าพรีเมียร์ลีกนัดที่ 4 ของฤดูกาลที่ยิงไม่ได้ ขณะที่สองฤดูกาลก่อนรวมกันเกิดแค่ 3 ครั้ง",
-   "en": "A rough run continues for the Reds.",
+   "title": "Australia marks one year since Bondi shootings",
+   "th": "ออสเตรเลียลดธงครึ่งเสา รำลึกครบ 1 ปีเหตุกราดยิงที่งานฮานุกกาห์ หาดบอนได ซึ่งมีผู้เสียชีวิต 15 ราย",
+   "en": "A day of remembrance in Sydney.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
   }
  ],
  "social": [
   {
-   "title": "Meta adds 7 partner connectors to Muse for Small Business",
-   "th": "Social Media Today รายงานว่า Meta เพิ่มพาร์ตเนอร์ 7 รายที่ธุรกิจเล็กใช้เปิด Muse agent ของตัวเองได้ เช่น Adobe, Hootsuite, HubSpot และ Zendesk",
-   "why": "AI ของ Meta เริ่มต่อกับเครื่องมือที่ทีมโซเชียลใช้ประจำ งานตอบแชต/ตั้งโพสต์ของลูกค้าอาจย้ายมาอยู่ใน Muse",
+   "title": "Threads expands Close Friends to US users",
+   "th": "Social Media Today รายงานว่า Threads ขยายฟีเจอร์ Close Friends ให้ผู้ใช้ในสหรัฐฯ แชร์โพสต์เฉพาะกลุ่มคนสนิทได้ ลดการเจอบอตและคอมเมนต์เชิงลบ",
+   "why": "สัญญาณว่า Meta ดันการแชร์แบบส่วนตัวมากขึ้น แบรนด์อาจต้องคิดคอนเทนต์ที่ 'ชวนแชร์ต่อในกลุ่มเล็ก'",
    "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
   },
   {
-   "title": "Google brings UCP checkout to YouTube Ads",
-   "th": "Search Engine Journal รายงานว่า Google ขยายระบบชำระเงิน Universal Commerce Protocol (UCP) ไปที่ YouTube Ads และแพลตฟอร์มอื่น โดยต้องดูเรื่องสิทธิ์แคมเปญ การเชื่อมร้านค้า และการวัด conversion",
-   "why": "โฆษณาวิดีโออาจปิดการขายได้ในตัว แบรนด์ที่ขายออนไลน์ควรเตรียมแคตตาล็อกและ tracking",
+   "title": "YouTube tests conversational AI editing tools",
+   "th": "YouTube ทดสอบเครื่องมือ AI แบบพิมพ์คุยสั่ง ช่วยจัดระเบียบและตัดต่อฟุตเทจที่มีอยู่ (ไม่สร้างภาพสังเคราะห์ขึ้นใหม่)",
+   "why": "ถ้าเปิดใช้จริง ทีมเล็กตัดคลิปสั้น/Shorts จากฟุตเทจรีวิวรถหรืออีเวนต์ได้เร็วขึ้นมาก",
+   "source": "MP Social (via Social Media Today)",
+   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+  },
+  {
+   "title": "YouTube: 'culture starts online' before it hits search",
+   "th": "Search Engine Journal เล่าถึงรายงาน Culture & Trends ของ YouTube ที่ชี้ว่าความสนใจของคนก่อตัวบน YouTube ก่อนจะกลายเป็นคำค้นหา",
+   "why": "ใช้เทรนด์บน YouTube/โซเชียลเป็นเรดาร์ล่วงหน้า วางคอนเทนต์ก่อนคู่แข่งที่รอดูแค่ข้อมูลคีย์เวิร์ด",
    "source": "MP Social (via Search Engine Journal)",
-   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
   },
   {
-   "title": "LinkedIn lets organisers swap event footage after a live",
-   "th": "LinkedIn เพิ่มเครื่องมือจัดการอีเวนต์ ให้ผู้จัดอัปโหลดวิดีโอเวอร์ชันอื่นแทนหลังไลฟ์จบได้ โดยไม่ลบข้อมูล engagement ของอีเวนต์เดิม",
-   "why": "ไลฟ์มีจุดสะดุดก็อัปคลิปตัดต่อสวยๆ ทับได้ เหมาะกับเว็บบินาร์/แถลงข่าวของแบรนด์",
-   "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+   "title": "Google: Year in Search, fast spam update, AI-slop signals",
+   "th": "SEO Pulse สรุปว่า Google ปล่อยอัปเดตสแปมที่จบเร็ว ข้อมูล Year in Search ชี้คนค้นหาด้วยคำที่ยาวขึ้น และมีสไลด์ใหม่พูดถึงสัญญาณคอนเทนต์ AI คุณภาพต่ำใน Discover",
+   "why": "คอนเทนต์ AI ที่ทำลวกๆ เสี่ยงโดนลดการมองเห็น ควรเน้นงานที่มีมุมมองจริงและตอบคำถามยาวๆ ของลูกค้า",
+   "source": "MP Social (via Search Engine Journal)",
+   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
   },
   {
-   "title": "Instagram's separate Direct app is in test in Thailand",
-   "th": "Meta เริ่มทดสอบแอป Direct ที่แยกมาไว้สำหรับแชต Instagram โดยเฉพาะ ในตุรกีและไทย (เริ่ม 17 พ.ย.) พร้อมกับฟีเจอร์ content protection ที่ตรวจจับคนรีโพสต์หรือดัดแปลงวิดีโอด้วย AI",
-   "why": "คนไทยได้ลองก่อน ถ้าลูกค้าขายผ่าน DM ควรติดตามว่าพฤติกรรมแชตกับแบรนด์จะเปลี่ยนไหม",
-   "source": "postd.ai",
-   "url": "https://postd.ai/blog/news/instagram-new-features-december-2026"
-  },
-  {
-   "title": "Hootsuite: use social to show up in AI answers (AEO)",
-   "th": "Hootsuite เสนอ workflow ทำ AEO (ให้แบรนด์โผล่ในคำตอบของ AI) โดยใช้ social listening หาคำถามของลูกค้า ตอบเป็นคอนเทนต์ทุกสัปดาห์ แล้ววัด mention/citation/share of voice เป็นรายเดือน",
-   "why": "ไอเดียคอนเทนต์ 'ตอบคำถามจริงของลูกค้า' ใช้ได้ทั้งโซเชียลและช่วยให้ AI อ้างถึงแบรนด์",
+   "title": "Hootsuite: how to pick an AI social media assistant",
+   "th": "Hootsuite แนะนำให้เริ่มใช้ AI ผู้ช่วยโซเชียลกับงานความเสี่ยงต่ำก่อน และให้คนดูแลงานอ่อนไหวอย่างการตอบคำร้องเรียนหรือจัดการวิกฤตเอง",
+   "why": "หลักคิดดีสำหรับวางกระบวนการทีม: ให้ AI ร่าง/จัดคิว แต่คนเคาะงานที่กระทบภาพลักษณ์แบรนด์",
    "source": "MP Social (via Hootsuite)",
-   "url": "https://mpsocial.com/t/social-media-news-december-12-2026/164063"
+   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
   }
  ],
  "lifestyle": {
-  "title": "Hazy Sunday, indoor stretch",
-  "body": "ฝุ่น PM2.5 ยังเกินมาตรฐานหลายเขต ถ้าออกไปข้างนอกใส่หน้ากาก N95 และงดออกกำลังกลางแจ้งไว้ก่อน ลองยืดเหยียดหรือโยคะเบาๆ ในบ้าน 15–20 นาที กินมื้อเช้าก่อนขยับตัว และดื่มน้ำให้พอนะ",
+  "title": "WFH Monday, gentle at home",
+  "body": "วันนี้กทม.ขอให้ทำงานจากบ้านถ้าทำได้ เพราะฝุ่นอาจสะสม ถ้าต้องออกไปใส่หน้ากาก N95 พักสายตาทุกชั่วโมง ยืดเหยียดหรือเดินในบ้านเบาๆ 15 นาที กินมื้อเช้าก่อนขยับตัว แล้วคืนนี้หลัง 4 ทุ่มลองมองหาดาวตกนะ",
   "note": "Check air: Bangkok Air Quality Information Centre"
  },
  "word": {
-  "word": "haze",
-  "pos": "n.",
-  "ipa": "/heɪz/",
-  "th": "หมอกควัน, ฝุ่นที่ทำให้อากาศขมุกขมัว",
-  "def": "dust, smoke or pollution in the air that makes it hard to see far.",
-  "ex": "The city was covered in haze again this morning."
+  "word": "remote",
+  "pos": "adj.",
+  "ipa": "/rɪˈməʊt/",
+  "th": "ทางไกล, จากระยะไกล",
+  "def": "done from a distance, not in the same place, e.g. working from home.",
+  "ex": "My team is working remote today because of the haze."
  },
  "english": {
-  "title": "Ordering at a Singapore hawker centre",
+  "title": "Asking to work from home",
   "dialogue": [
    [
     "Nadda",
-    "Hi, one chicken rice, please."
+    "Hi, is it okay if I work from home today?"
    ],
    [
-    "Uncle",
-    "Roasted or steamed?"
-   ],
-   [
-    "Nadda",
-    "Steamed, please. Less rice."
-   ],
-   [
-    "Uncle",
-    "Eat here or take away?"
+    "Manager",
+    "Sure. Because of the PM2.5?"
    ],
    [
     "Nadda",
-    "Eat here. Can I pay by card?"
+    "Yes, the city asked people to stay in if they can."
    ],
    [
-    "Uncle",
-    "Cash or PayNow only, sorry."
+    "Manager",
+    "Good idea. Join the 10 a.m. call online."
+   ],
+   [
+    "Nadda",
+    "Will do. I'll be on Teams all day."
+   ],
+   [
+    "Manager",
+    "Great, stay safe."
    ]
   ],
   "vocab": [
    [
-    "take away",
-    "ซื้อกลับบ้าน"
+    "work from home",
+    "ทำงานจากบ้าน"
    ],
    [
-    "eat here",
-    "ทานที่นี่"
+    "join the call",
+    "เข้าประชุมออนไลน์"
    ],
    [
-    "less rice",
-    "ข้าวน้อย"
+    "stay in",
+    "อยู่แต่ในบ้าน"
    ],
    [
-    "roasted / steamed",
-    "ย่าง / นึ่ง"
+    "Will do.",
+    "ได้เลย (รับคำสั้นๆ)"
    ]
   ],
   "tip": {
-   "instead": "I want chicken rice one.",
-   "better": "One chicken rice, please.",
-   "why": "สั่งอาหารใช้ 'จำนวน + ชื่ออาหาร + please' สั้นและสุภาพ ที่สิงคโปร์ใช้ 'take away' มากกว่า 'to go'"
+   "instead": "Can I work at home today?",
+   "better": "Is it okay if I work from home today?",
+   "why": "'work from home' เป็นสำนวนมาตรฐาน และ 'Is it okay if…' สุภาพกว่า 'Can I…' เวลาขออนุญาตหัวหน้า"
   }
  },
  "know": [
   {
-   "title": "Why is PM2.5 worse in the cool season?",
-   "body": "ช่วงหน้าหนาวอากาศนิ่งและมีชั้นอากาศผกผัน (inversion) ทำให้ฝุ่นจากรถ การเผา และโรงงานลอยขึ้นไปกระจายตัวไม่ได้ จึงสะสมใกล้พื้นดิน"
+   "title": "Where do the Geminids come from?",
+   "body": "ฝนดาวตกเจมินิดส์เกิดจากโลกโคจรผ่านเศษหินและฝุ่นของดาวเคราะห์น้อย 3200 Phaethon เศษเหล่านี้เสียดสีกับชั้นบรรยากาศจนลุกไหม้เป็นแสงวาบ"
   },
   {
-   "title": "What is AEO?",
-   "body": "Answer Engine Optimization คือการทำคอนเทนต์ให้ AI อย่างแชตบอตหยิบไปตอบผู้ใช้ คล้าย SEO แต่เน้นตอบคำถามให้ชัดและน่าเชื่อถือ"
+   "title": "What is 'ventilation rate'?",
+   "body": "อัตราการระบายอากาศบอกว่าอากาศถ่ายเทได้ดีแค่ไหน ถ้าตัวเลขต่ำ ฝุ่นจะลอยค้างใกล้พื้น กทม.จึงคาดว่าฝุ่นจะสะสมช่วง 14–16 ธ.ค."
   }
  ],
  "on_this_day": [
   {
-   "year": "1577",
-   "text": "Francis Drake set sail from Plymouth on his voyage around the world."
+   "year": "1911",
+   "text": "Roald Amundsen's team became the first to reach the South Pole."
   },
   {
-   "year": "1642",
-   "text": "Abel Tasman became the first European known to sight New Zealand."
+   "year": "1819",
+   "text": "Alabama became the 22nd US state."
   }
  ],
  "three_things": [
-  "Wear a mask if you go out today",
-  "Practise 'One chicken rice, please' for Singapore",
-  "Use 'haze' in a sentence today"
+  "Work from home if you can and mask up outside",
+  "Look for Geminid meteors after 10pm",
+  "Practise 'Is it okay if I work from home today?'"
  ],
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "weather": {
-  "max": 34,
-  "min": 27,
-  "rain": 36,
+  "max": 35,
+  "min": 28,
+  "rain": 53,
   "uv": 7,
   "cond": "Light drizzle",
-  "humidity": 92,
+  "humidity": 86,
   "source": "Open-Meteo",
-  "fetched": "06:22"
+  "fetched": "06:23"
  },
  "wordsearch": {
   "grid": [
-   "DRKTOFHNPG",
-   "NIAVFITAPH",
-   "OCGBKMPYZJ",
-   "OEAOVIAPNE",
-   "KYGRHPUAPI",
-   "IPNDTEEOJY",
-   "YUHEALHESM",
-   "WNYRCLIVEU",
-   "STEAMMASKS",
-   "OYNWJHWHLE"
+   "JOSTARBRDI",
+   "SSKYLURSCT",
+   "MIVLJJDFLY",
+   "FEAVMTMGFV",
+   "JCTRCMANRK",
+   "UERELFSLBC",
+   "ERDMOAKHAH",
+   "OGCOTRSAKO",
+   "WCFTVCAZBM",
+   "YHHEVIREIE"
   ],
   "words": [
    {
-    "word": "BORDER",
+    "word": "REMOTE",
+    "cells": [
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "METEOR",
     "cells": [
      [
       2,
-      3
-     ],
-     [
-      3,
-      3
-     ],
-     [
-      4,
-      3
-     ],
-     [
-      5,
-      3
-     ],
-     [
-      6,
-      3
-     ],
-     [
-      7,
-      3
-     ]
-    ]
-   },
-   {
-    "word": "CLEAN",
-    "cells": [
-     [
-      7,
-      4
-     ],
-     [
-      6,
-      5
-     ],
-     [
-      5,
-      6
-     ],
-     [
-      4,
-      7
-     ],
-     [
-      3,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "STEAM",
-    "cells": [
-     [
-      8,
       0
      ],
      [
-      8,
+      3,
       1
      ],
      [
-      8,
+      4,
       2
      ],
      [
-      8,
+      5,
       3
      ],
      [
-      8,
+      6,
       4
+     ],
+     [
+      7,
+      5
      ]
     ]
    },
@@ -283,20 +262,41 @@
     "word": "HAZE",
     "cells": [
      [
-      0,
-      6
-     ],
-     [
-      1,
+      6,
       7
      ],
      [
-      2,
-      8
+      7,
+      7
      ],
      [
-      3,
-      9
+      8,
+      7
+     ],
+     [
+      9,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "STAR",
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
      ]
     ]
    },
@@ -304,46 +304,25 @@
     "word": "MASK",
     "cells": [
      [
-      8,
-      5
-     ],
-     [
-      8,
+      3,
       6
      ],
      [
-      8,
-      7
+      4,
+      6
      ],
      [
-      8,
-      8
+      5,
+      6
+     ],
+     [
+      6,
+      6
      ]
     ]
    },
    {
-    "word": "RICE",
-    "cells": [
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      1
-     ]
-    ]
-   },
-   {
-    "word": "MUSE",
+    "word": "HOME",
     "cells": [
      [
       6,
@@ -364,23 +343,40 @@
     ]
    },
    {
-    "word": "LIVE",
+    "word": "CALL",
     "cells": [
      [
-      7,
-      5
+      4,
+      1
      ],
      [
-      7,
-      6
+      3,
+      2
      ],
      [
-      7,
-      7
+      2,
+      3
      ],
      [
-      7,
-      8
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "SKY",
+    "cells": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
      ]
     ]
    }
@@ -390,101 +386,101 @@
   "puzzle": [
    [
     0,
+    2,
     0,
+    0,
+    4,
+    0
+   ],
+   [
+    6,
+    0,
+    1,
     3,
-    0,
     0,
     0
    ],
    [
-    0,
-    4,
-    0,
-    0,
-    5,
-    3
-   ],
-   [
-    4,
-    6,
-    0,
     5,
     0,
-    0
-   ],
-   [
     0,
-    0,
-    2,
-    4,
-    0,
-    1
-   ],
-   [
-    3,
-    0,
-    0,
-    0,
-    0,
-    5
-   ],
-   [
-    6,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  ],
-  "solution": [
-   [
     1,
-    5,
-    3,
-    2,
-    4,
-    6
-   ],
-   [
-    2,
-    4,
-    6,
-    1,
-    5,
-    3
-   ],
-   [
-    4,
-    6,
-    1,
-    5,
     3,
     2
    ],
    [
-    5,
+    1,
+    3,
+    0,
+    0,
+    0,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    4,
+    0,
     3,
     2,
-    4,
+    5,
+    6
+   ]
+  ],
+  "solution": [
+   [
+    3,
+    2,
+    5,
     6,
+    4,
     1
    ],
    [
+    6,
+    4,
+    1,
     3,
     2,
-    4,
-    6,
-    1,
     5
    ],
    [
-    6,
-    1,
     5,
+    6,
+    4,
+    1,
+    3,
+    2
+   ],
+   [
+    1,
     3,
     2,
+    5,
+    6,
     4
+   ],
+   [
+    2,
+    5,
+    6,
+    4,
+    1,
+    3
+   ],
+   [
+    4,
+    1,
+    3,
+    2,
+    5,
+    6
    ]
   ]
  }
