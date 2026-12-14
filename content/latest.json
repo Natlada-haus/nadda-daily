@@ -1,301 +1,351 @@
 {
- "issue_no": 63,
- "tagline": "กทม.ขอให้ WFH 14–15 ธ.ค. เลี่ยงฝุ่น · คืนนี้ฝนดาวตกเจมินิดส์พีค · Threads ขยาย Close Friends",
+ "issue_no": 64,
+ "tagline": "ปิดถนนรอบสนามหลวง 15–16 ธ.ค. · Tomorrowland ไทยดึงคนกว่า 150,000 · TikTok ปล่อยเทรนด์ปี 2027",
  "thailand": [
   {
    "lead": true,
-   "title": "Bangkok asks for work-from-home on Dec 14–15 over PM2.5",
-   "th": "กทม.ขอความร่วมมือหน่วยงานรัฐ เอกชน และสถานศึกษา ให้ทำงานจากบ้านวันจันทร์–อังคาร (14–15 ธ.ค.) ถ้าทำได้ เพราะคาดว่าการระบายอากาศจะแย่ลงช่วง 14–16 ธ.ค. เสี่ยงฝุ่นสะสม พร้อมขอให้ลดใช้รถส่วนตัว หันมาใช้ขนส่งสาธารณะ",
-   "en": "Work from home if you can, and mask up outside.",
+   "title": "Bangkok closes 16 roads around Sanam Luang on Dec 15–16",
+   "th": "ตำรวจปิดถนน 16 สายรอบสนามหลวงและพระบรมมหาราชวัง ตั้งแต่ 15.00 น. วันนี้ (15 ธ.ค.) ถึงเที่ยงคืน 16 ธ.ค. สำหรับพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง พร้อมห้ามจอดรถ 23 สาย ใช้ระบบเดินรถทางเดียวบางจุด และขอให้งดปั่นจักรยาน/ออกกำลังกายในเกาะรัตนโกสินทร์ 15 ธ.ค. 18.00 น. – 17 ธ.ค. 13.00 น.",
+   "en": "Plan your route and use the train if you can.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/general/40074569"
+   "url": "https://www.nationthailand.com/news/general/40074611"
   },
   {
-   "title": "Geminid meteor shower peaks tonight",
-   "th": "สดร. (NARIT) เผยฝนดาวตกเจมินิดส์ดูได้ด้วยตาเปล่าทั่วไทย คืนนี้ (14 ธ.ค.) ถึงรุ่งเช้า 15 ธ.ค. คาดเฉลี่ย 120–150 ดวงต่อชั่วโมง ดูได้ดีตั้งแต่ราว 4 ทุ่มถึงรุ่งเช้า ในที่มืด ห่างแสงเมือง",
-   "en": "Look up after 10pm — no telescope needed.",
+   "title": "Tomorrowland Thailand draws 150,000+ fans in its debut",
+   "th": "เทศกาล Tomorrowland Thailand ครั้งแรกที่วิสดอมวัลเลย์ ชลบุรี (11–13 ธ.ค.) มีผู้เข้าร่วมกว่า 150,000 คนจาก 196 ประเทศ คาดสร้างเงินสะพัดราว 6.13 พันล้านบาท ปี 2027 จัด 10–12 ธ.ค. และกำลังพิจารณาขยายเป็น 2 สุดสัปดาห์",
+   "en": "Thailand is becoming a big event destination.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/general/40074570"
+   "url": "https://www.nationthailand.com/news/general/40074597"
   },
   {
-   "title": "Anutin to withdraw defamation suit against iLaw chief",
-   "th": "นายกฯ อนุทินสั่งทีมกฎหมายถอนฟ้องหมิ่นประมาทยิ่งชีพ อัชฌานนท์ ผู้อำนวยการ iLaw กรณีข้อกล่าวหาฮั้วเลือก สว. เพื่อลดความตึงเครียดหลังอภิปรายไม่ไว้วางใจ จะยื่นคำร้องต่อศาลวันนี้ (14 ธ.ค.) ด้านยิ่งชีพมองว่าเป็นการรักษาหน้า",
-   "en": "Politics cools after the no-confidence vote.",
+   "title": "Chemical factory fire in Chachoengsao",
+   "th": "เกิดเพลิงไหม้โรงงานผลิตทินเนอร์ใน อ.บ้านโพธิ์ ฉะเชิงเทรา เมื่อวาน (14 ธ.ค.) ใช้รถดับเพลิงกว่า 30 คัน ถนนแคบทำให้เข้าพื้นที่ยาก ทางการกั้นพื้นที่กันควันสารเคมี มีผู้บาดเจ็บอย่างน้อย 1 ราย",
+   "en": "Stay clear of the area and its smoke.",
    "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/politics/40074593"
+   "url": "https://www.nationthailand.com/news/general/40074619"
   }
  ],
  "world": [
   {
-   "title": "Trump to host new Israeli PM Eisenkot in Florida",
-   "th": "ทรัมป์จะต้อนรับกาดี ไอเซนคอต นายกฯ คนใหม่ของอิสราเอล ที่มาร์อาลาโก รัฐฟลอริดา เพื่อหารือเรื่องอิหร่านและกาซา หลังไอเซนคอตขึ้นแทนเนทันยาฮูเมื่อสัปดาห์ก่อน",
-   "en": "A new chapter in US–Israel talks.",
+   "title": "G20 leaders press for AI rules at summit in Florida",
+   "th": "ผู้นำ G20 ที่ประชุมใกล้ไมอามี เรียกร้องให้มีการกำกับดูแล AI ซึ่งต่างจากจุดยืนของทรัมป์ เจ้าภาพที่อยากให้ผู้พัฒนาดูแลกันเอง วันนี้ (15 ธ.ค.) มีวงหารือเรื่อง AI โดยเฉพาะ",
+   "en": "AI rules are now a top world issue.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-15-2026"
   },
   {
-   "title": "Serbia tightens security after deadly factory blasts",
-   "th": "เหตุระเบิดต่อเนื่องที่โรงงานวัตถุระเบิดชานกรุงเบลเกรด เสียชีวิต 14 ราย บาดเจ็บกว่า 1,700 คน ทางการเสริมความปลอดภัยสถานที่ด้านกลาโหม และยังไม่ตัดประเด็นการก่อวินาศกรรม",
-   "en": "Cause still under investigation.",
+   "title": "Russia announces three holiday ceasefires in Ukraine",
+   "th": "กระทรวงกลาโหมรัสเซียประกาศหยุดยิงในยูเครน 3 ช่วง ช่วงละ 48 ชม. ครอบคลุมคริสต์มาส (24–26 ธ.ค.) ปีใหม่ (31 ธ.ค.–2 ม.ค.) และคริสต์มาสออร์โธดอกซ์ (6–8 ม.ค.)",
+   "en": "A short pause for the holidays.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-15-2026"
   },
   {
-   "title": "Australia marks one year since Bondi shootings",
-   "th": "ออสเตรเลียลดธงครึ่งเสา รำลึกครบ 1 ปีเหตุกราดยิงที่งานฮานุกกาห์ หาดบอนได ซึ่งมีผู้เสียชีวิต 15 ราย",
-   "en": "A day of remembrance in Sydney.",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+   "title": "Magnitude 5.8 quake kills at least 39 in northwest China",
+   "th": "แผ่นดินไหวขนาด 5.8 ที่มณฑลกานซู่ ประเทศจีน เมื่อวาน (14 ธ.ค.) มีผู้เสียชีวิตอย่างน้อย 39 ราย ส่งทีมกู้ภัยกว่า 1,000 คนเข้าช่วยเหลือ",
+   "en": "Rescue work continues in Gansu.",
+   "source": "Nation Thailand (Reuters)",
+   "url": "https://www.nationthailand.com/news/world/40074609"
   }
  ],
  "social": [
   {
-   "title": "Threads expands Close Friends to US users",
-   "th": "Social Media Today รายงานว่า Threads ขยายฟีเจอร์ Close Friends ให้ผู้ใช้ในสหรัฐฯ แชร์โพสต์เฉพาะกลุ่มคนสนิทได้ ลดการเจอบอตและคอมเมนต์เชิงลบ",
-   "why": "สัญญาณว่า Meta ดันการแชร์แบบส่วนตัวมากขึ้น แบรนด์อาจต้องคิดคอนเทนต์ที่ 'ชวนแชร์ต่อในกลุ่มเล็ก'",
+   "title": "TikTok releases its 2027 trends forecast",
+   "th": "Social Media Today รายงานว่า TikTok เผยรายงานคาดการณ์เทรนด์ปี 2027 วิเคราะห์ 9 การเปลี่ยนแปลงทางวัฒนธรรม และแนะนำว่านักการตลาดจะใช้ธีมเหล่านี้เชื่อมกับผู้ใช้ได้อย่างไร",
+   "why": "เอาไปใช้วางแผนคอนเทนต์ Q1 ปีหน้าได้เลย ควรเปิดอ่านตัวเต็มก่อนทำแผนปี",
    "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+   "url": "https://mpsocial.com/t/social-media-news-december-14-2026"
   },
   {
-   "title": "YouTube tests conversational AI editing tools",
-   "th": "YouTube ทดสอบเครื่องมือ AI แบบพิมพ์คุยสั่ง ช่วยจัดระเบียบและตัดต่อฟุตเทจที่มีอยู่ (ไม่สร้างภาพสังเคราะห์ขึ้นใหม่)",
-   "why": "ถ้าเปิดใช้จริง ทีมเล็กตัดคลิปสั้น/Shorts จากฟุตเทจรีวิวรถหรืออีเวนต์ได้เร็วขึ้นมาก",
+   "title": "YouTube adds GIFs in mobile comments, camera & teleprompter in Create app",
+   "th": "YouTube เพิ่ม GIF ในคอมเมนต์บนมือถือ เพิ่มกล้องและเทเลพรอมป์เตอร์ในแอป Create และกำลังทดสอบระบบจูงใจสำหรับไลฟ์สด",
+   "why": "ช่องคอมเมนต์คุยกันสนุกขึ้น และถ่ายคลิปพูดหน้ากล้อง/Shorts ได้ง่ายขึ้นในแอปเดียว",
    "source": "MP Social (via Social Media Today)",
-   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+   "url": "https://mpsocial.com/t/social-media-news-december-14-2026"
   },
   {
-   "title": "YouTube: 'culture starts online' before it hits search",
-   "th": "Search Engine Journal เล่าถึงรายงาน Culture & Trends ของ YouTube ที่ชี้ว่าความสนใจของคนก่อตัวบน YouTube ก่อนจะกลายเป็นคำค้นหา",
-   "why": "ใช้เทรนด์บน YouTube/โซเชียลเป็นเรดาร์ล่วงหน้า วางคอนเทนต์ก่อนคู่แข่งที่รอดูแค่ข้อมูลคีย์เวิร์ด",
+   "title": "ChatGPT lets businesses claim a profile",
+   "th": "Search Engine Journal เปรียบเทียบ Google Business Profile กับ ChatGPT Business Hub ที่ให้ธุรกิจเคลมโปรไฟล์ได้ พร้อมแนะนำการรายงานตัวเลขจากทั้งสองแหล่งคู่กัน",
+   "why": "ลูกค้าเริ่มหาแบรนด์ผ่าน AI แล้ว ควรเช็กว่าแบรนด์ที่ดูแลมีข้อมูลถูกต้องบน ChatGPT ด้วย",
    "source": "MP Social (via Search Engine Journal)",
-   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+   "url": "https://mpsocial.com/t/social-media-news-december-14-2026"
   },
   {
-   "title": "Google: Year in Search, fast spam update, AI-slop signals",
-   "th": "SEO Pulse สรุปว่า Google ปล่อยอัปเดตสแปมที่จบเร็ว ข้อมูล Year in Search ชี้คนค้นหาด้วยคำที่ยาวขึ้น และมีสไลด์ใหม่พูดถึงสัญญาณคอนเทนต์ AI คุณภาพต่ำใน Discover",
-   "why": "คอนเทนต์ AI ที่ทำลวกๆ เสี่ยงโดนลดการมองเห็น ควรเน้นงานที่มีมุมมองจริงและตอบคำถามยาวๆ ของลูกค้า",
+   "title": "45% of sites that lost search visits still grew total traffic",
+   "th": "SEJ รายงานว่า 45% ของเว็บที่เสียทราฟฟิกจากการค้นหา ยังมีทราฟฟิกรวมเพิ่มขึ้นในการเทียบ 2 ปี โดยดูทั้งการลดลงของ organic search และการเข้าจาก AI",
+   "why": "อย่าพึ่งแค่ SEO — โซเชียลและช่องทางอื่นช่วยพยุงทราฟฟิกได้ เป็นข้อมูลดีไว้คุยกับลูกค้า",
    "source": "MP Social (via Search Engine Journal)",
-   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+   "url": "https://mpsocial.com/t/social-media-news-december-14-2026"
   },
   {
-   "title": "Hootsuite: how to pick an AI social media assistant",
-   "th": "Hootsuite แนะนำให้เริ่มใช้ AI ผู้ช่วยโซเชียลกับงานความเสี่ยงต่ำก่อน และให้คนดูแลงานอ่อนไหวอย่างการตอบคำร้องเรียนหรือจัดการวิกฤตเอง",
-   "why": "หลักคิดดีสำหรับวางกระบวนการทีม: ให้ AI ร่าง/จัดคิว แต่คนเคาะงานที่กระทบภาพลักษณ์แบรนด์",
-   "source": "MP Social (via Hootsuite)",
-   "url": "https://mpsocial.com/t/social-media-news-december-13-2026/164070"
+   "title": "Why Instagram Reels look blurry after upload",
+   "th": "SMTasker แนะนำให้เทียบไฟล์ต้นฉบับ ไฟล์ที่ export และ Reel ที่โพสต์ เพื่อหาว่าคุณภาพตกตรงไหน และเปลี่ยนทีละตัวแปรเวลาแก้ปัญหา",
+   "why": "เช็กลิสต์ง่ายๆ ให้ทีมใช้ก่อนโพสต์ ลดปัญหาคลิปรีวิวรถดูไม่คมชัด",
+   "source": "MP Social (via SMTasker)",
+   "url": "https://mpsocial.com/t/social-media-news-december-14-2026"
   }
  ],
  "lifestyle": {
-  "title": "WFH Monday, gentle at home",
-  "body": "วันนี้กทม.ขอให้ทำงานจากบ้านถ้าทำได้ เพราะฝุ่นอาจสะสม ถ้าต้องออกไปใส่หน้ากาก N95 พักสายตาทุกชั่วโมง ยืดเหยียดหรือเดินในบ้านเบาๆ 15 นาที กินมื้อเช้าก่อนขยับตัว แล้วคืนนี้หลัง 4 ทุ่มลองมองหาดาวตกนะ",
+  "title": "A calm Tuesday in the city",
+  "body": "วันนี้มีปิดถนนรอบเกาะรัตนโกสินทร์และฝุ่นยังอาจสะสม ถ้าต้องเดินทางลองใช้รถไฟฟ้า ใส่หน้ากาก N95 กินมื้อเช้าก่อนออกจากบ้าน เย็นนี้ยืดเหยียดหรือโยคะเบาๆ 15 นาทีที่บ้านก็พอ",
   "note": "Check air: Bangkok Air Quality Information Centre"
  },
  "word": {
-  "word": "remote",
-  "pos": "adj.",
-  "ipa": "/rɪˈməʊt/",
-  "th": "ทางไกล, จากระยะไกล",
-  "def": "done from a distance, not in the same place, e.g. working from home.",
-  "ex": "My team is working remote today because of the haze."
+  "word": "forecast",
+  "pos": "n./v.",
+  "ipa": "/ˈfɔːkɑːst/",
+  "th": "การคาดการณ์, พยากรณ์",
+  "def": "a statement about what is likely to happen in the future.",
+  "ex": "TikTok's 2027 trends forecast can help us plan next year's content."
  },
  "english": {
-  "title": "Asking to work from home",
+  "title": "Planning around road closures",
   "dialogue": [
    [
     "Nadda",
-    "Hi, is it okay if I work from home today?"
+    "Are you driving to the office today?"
    ],
    [
-    "Manager",
-    "Sure. Because of the PM2.5?"
-   ],
-   [
-    "Nadda",
-    "Yes, the city asked people to stay in if they can."
-   ],
-   [
-    "Manager",
-    "Good idea. Join the 10 a.m. call online."
+    "Friend",
+    "I was, but some roads near Sanam Luang are closed."
    ],
    [
     "Nadda",
-    "Will do. I'll be on Teams all day."
+    "Right, I'd take the BTS instead."
    ],
    [
-    "Manager",
-    "Great, stay safe."
+    "Friend",
+    "Good call. It might be busy, though."
+   ],
+   [
+    "Nadda",
+    "Then let's leave a bit earlier."
+   ],
+   [
+    "Friend",
+    "Sounds like a plan."
    ]
   ],
   "vocab": [
    [
-    "work from home",
-    "ทำงานจากบ้าน"
+    "road closure",
+    "การปิดถนน"
    ],
    [
-    "join the call",
-    "เข้าประชุมออนไลน์"
+    "take the BTS",
+    "นั่งรถไฟฟ้า BTS"
    ],
    [
-    "stay in",
-    "อยู่แต่ในบ้าน"
+    "Good call.",
+    "คิดถูกแล้ว/ตัดสินใจดี"
    ],
    [
-    "Will do.",
-    "ได้เลย (รับคำสั้นๆ)"
+    "Sounds like a plan.",
+    "ตกลงตามนั้น"
    ]
   ],
   "tip": {
-   "instead": "Can I work at home today?",
-   "better": "Is it okay if I work from home today?",
-   "why": "'work from home' เป็นสำนวนมาตรฐาน และ 'Is it okay if…' สุภาพกว่า 'Can I…' เวลาขออนุญาตหัวหน้า"
+   "instead": "The road is close.",
+   "better": "The road is closed.",
+   "why": "'closed' (ปิดอยู่) ต่างจาก 'close' (ใกล้) — เวลาพูดถึงถนนที่ปิด ใช้ closed เสมอ"
   }
  },
  "know": [
   {
-   "title": "Where do the Geminids come from?",
-   "body": "ฝนดาวตกเจมินิดส์เกิดจากโลกโคจรผ่านเศษหินและฝุ่นของดาวเคราะห์น้อย 3200 Phaethon เศษเหล่านี้เสียดสีกับชั้นบรรยากาศจนลุกไหม้เป็นแสงวาบ"
+   "title": "What does a trends forecast do?",
+   "body": "รายงานคาดการณ์เทรนด์รวบรวมพฤติกรรมและความสนใจที่กำลังเติบโต เพื่อช่วยแบรนด์วางแผนล่วงหน้า ไม่ใช่คำทำนายแน่นอน แต่เป็นแผนที่ชี้ทิศทาง"
   },
   {
-   "title": "What is 'ventilation rate'?",
-   "body": "อัตราการระบายอากาศบอกว่าอากาศถ่ายเทได้ดีแค่ไหน ถ้าตัวเลขต่ำ ฝุ่นจะลอยค้างใกล้พื้น กทม.จึงคาดว่าฝุ่นจะสะสมช่วง 14–16 ธ.ค."
+   "title": "Why is magnitude measured on a scale?",
+   "body": "ขนาดแผ่นดินไหวใช้มาตราแบบลอการิทึม เพิ่มขึ้น 1 ระดับหมายถึงพลังงานที่ปล่อยออกมามากขึ้นราว 32 เท่า"
   }
  ],
  "on_this_day": [
   {
-   "year": "1911",
-   "text": "Roald Amundsen's team became the first to reach the South Pole."
+   "year": "1939",
+   "text": "Gone with the Wind premiered in Atlanta, USA."
   },
   {
-   "year": "1819",
-   "text": "Alabama became the 22nd US state."
+   "year": "1791",
+   "text": "The US Bill of Rights was ratified."
   }
  ],
  "three_things": [
-  "Work from home if you can and mask up outside",
-  "Look for Geminid meteors after 10pm",
-  "Practise 'Is it okay if I work from home today?'"
+  "Check road closures before heading out",
+  "Skim TikTok's 2027 trends forecast",
+  "Practise: 'The road is closed.'"
  ],
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "weather": {
-  "max": 35,
-  "min": 28,
-  "rain": 53,
-  "uv": 7,
-  "cond": "Light drizzle",
-  "humidity": 86,
+  "max": 33,
+  "min": 25,
+  "rain": 61,
+  "uv": 6,
+  "cond": "Showers",
+  "humidity": 94,
   "source": "Open-Meteo",
-  "fetched": "06:23"
+  "fetched": "06:27"
  },
  "wordsearch": {
   "grid": [
-   "JOSTARBRDI",
-   "SSKYLURSCT",
-   "MIVLJJDFLY",
-   "FEAVMTMGFV",
-   "JCTRCMANRK",
-   "UERELFSLBC",
-   "ERDMOAKHAH",
-   "OGCOTRSAKO",
-   "WCFTVCAZBM",
-   "YHHEVIREIE"
+   "PWDVNWTVVW",
+   "HCRJGARWFT",
+   "JIPLANAJOK",
+   "YDFELPIORH",
+   "HHVTRENDEI",
+   "GARENKSRCD",
+   "RFJYSVEAAP",
+   "CSEAIWPOSG",
+   "NHMGSARETI",
+   "SNREELFYRF"
   ],
   "words": [
    {
-    "word": "REMOTE",
+    "word": "FORECAST",
     "cells": [
      [
+      1,
+      8
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      8
+     ],
+     [
       4,
-      3
+      8
      ],
      [
       5,
-      3
+      8
      ],
      [
       6,
-      3
+      8
      ],
      [
       7,
-      3
+      8
      ],
      [
       8,
-      3
-     ],
-     [
-      9,
-      3
+      8
      ]
     ]
    },
    {
-    "word": "METEOR",
+    "word": "TREND",
     "cells": [
      [
-      2,
-      0
-     ],
-     [
-      3,
-      1
-     ],
-     [
       4,
-      2
-     ],
-     [
-      5,
       3
      ],
      [
-      6,
+      4,
       4
      ],
      [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "TRAIN",
+    "cells": [
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "ROAD",
+    "cells": [
+     [
+      8,
+      6
+     ],
+     [
       7,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "REEL",
+    "cells": [
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
       5
      ]
     ]
    },
    {
-    "word": "HAZE",
+    "word": "PLAN",
     "cells": [
      [
-      6,
-      7
-     ],
-     [
-      7,
-      7
-     ],
-     [
-      8,
-      7
-     ],
-     [
-      9,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "STAR",
-    "cells": [
-     [
-      0,
+      2,
       2
      ],
      [
-      0,
+      2,
       3
      ],
      [
-      0,
+      2,
       4
      ],
      [
-      0,
+      2,
       5
      ]
     ]
@@ -304,30 +354,26 @@
     "word": "MASK",
     "cells": [
      [
-      3,
-      6
+      8,
+      2
      ],
      [
-      4,
-      6
-     ],
-     [
-      5,
-      6
+      7,
+      3
      ],
      [
       6,
-      6
+      4
+     ],
+     [
+      5,
+      5
      ]
     ]
    },
    {
-    "word": "HOME",
+    "word": "GIF",
     "cells": [
-     [
-      6,
-      9
-     ],
      [
       7,
       9
@@ -339,44 +385,6 @@
      [
       9,
       9
-     ]
-    ]
-   },
-   {
-    "word": "CALL",
-    "cells": [
-     [
-      4,
-      1
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      2,
-      3
-     ],
-     [
-      1,
-      4
-     ]
-    ]
-   },
-   {
-    "word": "SKY",
-    "cells": [
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      3
      ]
     ]
    }
@@ -386,74 +394,90 @@
   "puzzle": [
    [
     0,
-    2,
-    0,
-    0,
-    4,
-    0
-   ],
-   [
-    6,
-    0,
-    1,
-    3,
-    0,
-    0
-   ],
-   [
-    5,
-    0,
-    0,
-    1,
-    3,
-    2
-   ],
-   [
-    1,
-    3,
-    0,
-    0,
-    0,
-    4
-   ],
-   [
-    2,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   [
-    4,
     0,
     3,
     2,
-    5,
+    0,
     6
-   ]
-  ],
-  "solution": [
+   ],
+   [
+    2,
+    4,
+    6,
+    5,
+    0,
+    3
+   ],
    [
     3,
     2,
-    5,
+    0,
     6,
-    4,
+    0,
     1
    ],
    [
     6,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   [
     4,
+    0,
+    0,
+    1,
+    3,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  ],
+  "solution": [
+   [
+    5,
     1,
     3,
     2,
-    5
+    4,
+    6
    ],
    [
-    5,
-    6,
+    2,
     4,
+    6,
+    5,
+    1,
+    3
+   ],
+   [
+    3,
+    2,
+    4,
+    6,
+    5,
+    1
+   ],
+   [
+    6,
+    5,
+    1,
+    3,
+    2,
+    4
+   ],
+   [
+    4,
+    6,
+    5,
     1,
     3,
     2
@@ -462,25 +486,9 @@
     1,
     3,
     2,
-    5,
-    6,
-    4
-   ],
-   [
-    2,
-    5,
-    6,
     4,
-    1,
-    3
-   ],
-   [
-    4,
-    1,
-    3,
-    2,
-    5,
-    6
+    6,
+    5
    ]
   ]
  }
