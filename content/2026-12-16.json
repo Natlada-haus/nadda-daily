@@ -1,0 +1,502 @@
+{
+ "issue_no": 65,
+ "tagline": "วันพระราชพิธีถวายพระเพลิงพระบรมศพ · รถไฟฟ้าฟรี-มอเตอร์เวย์ฟรีวันนี้ · YouTube เปิด Dynamic Thumbnails",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Royal cremation of Queen Sirikit today: free trains and toll-free motorways",
+   "th": "วันนี้ (16 ธ.ค.) เป็นวันพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง และเป็นวันหยุดราชการเป็นกรณีพิเศษ รถไฟฟ้าในกรุงเทพฯ 6 ระบบ (BTS, MRT, สายสีแดง ฯลฯ) ให้นั่งฟรี โดย BTS และ MRT เริ่มตั้งแต่ตี 3 ส่วนกรมทางหลวงยกเว้นค่าผ่านทางมอเตอร์เวย์ 4 สาย (M7 กรุงเทพฯ–ชลบุรี–พัทยา, M9 สองช่วง, M81 บางใหญ่–กาญจนบุรี) ตลอด 24 ชั่วโมง",
+   "en": "Today is a day of remembrance; travel by train if you can.",
+   "source": "Nation Thailand / Pattaya Mail",
+   "url": "https://www.nationthailand.com/thailand/bangkok/40074545"
+  },
+  {
+   "title": "Dec 16 holiday does not force private companies to close",
+   "th": "ศูนย์ต่อต้านข่าวปลอมชี้แจงว่า ข่าวที่แชร์กันว่ารัฐสั่งให้บริษัทเอกชนทุกแห่งปิดวันที่ 16 ธ.ค. ไม่เป็นความจริง กระทรวงแรงงานเพียงขอความร่วมมือให้นายจ้างอนุญาตให้ลูกจ้างลาไปร่วมพระราชพิธี ไม่ได้บังคับปิดกิจการ",
+   "en": "Check with your own employer about today.",
+   "source": "Pattaya Mail",
+   "url": "https://www.pattayamail.com/news/thailand-rejects-claims-that-all-private-companies-must-close-on-december-16-574901"
+  },
+  {
+   "title": "Elevated road section collapses in Lat Krabang",
+   "th": "เมื่อเย็นวันจันทร์ (14 ธ.ค.) ชิ้นส่วนทางยกระดับที่กำลังก่อสร้างในโครงการอ่อนนุช–ลาดกระบังของ กทม. ถล่มลงบนถนนหลวงแพ่ง เขตลาดกระบัง มีผู้เสียชีวิต 2 ราย บาดเจ็บราว 10 ราย เบื้องต้นพบว่าเครนที่ยกชิ้นส่วนล้ม ถนนช่วงนั้นถูกปิดการจราจร",
+   "en": "Avoid Luang Phaeng Road near Wat Polmanee for now.",
+   "source": "Bangkok Post (via Thailand Construction News)",
+   "url": "https://thailand-construction.com/two-killed-10-hurt-as-under-construction-elevated-road-collapses-in-lat-krabang-bangkok/"
+  }
+ ],
+ "world": [
+  {
+   "title": "Trump tells G20 the US 'totally rejects' global AI oversight",
+   "th": "ที่ประชุม G20 ในฟลอริดา (15 ธ.ค.) ทรัมป์ประกาศว่าสหรัฐฯ ปฏิเสธความพยายามสร้างระบบกำกับ AI ระดับโลก โดยสนับสนุนการกำกับแบบเบาๆ ขณะที่ผู้นำหลายประเทศกังวลเรื่องความเสี่ยงของ AI",
+   "en": "AI rules remain a split issue among world leaders.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+  },
+  {
+   "title": "Zelensky says he is ready to step down if Russia stops the war",
+   "th": "ประธานาธิบดีเซเลนสกีของยูเครนกล่าว (15 ธ.ค.) ว่าพร้อมลงจากตำแหน่งและไม่ลงเลือกตั้งอีก หากช่วยให้สงครามกับรัสเซียยุติได้",
+   "en": "A new signal in the search for peace.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+  },
+  {
+   "title": "Messi named MLS MVP for a record third straight year",
+   "th": "ลิโอเนล เมสซี ได้รับรางวัลผู้เล่นทรงคุณค่า (MVP) ของเมเจอร์ลีกซอกเกอร์ สหรัฐฯ เป็นปีที่ 3 ติดต่อกัน ทำสถิติใหม่",
+   "en": "Consistency wins.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+  }
+ ],
+ "social": [
+  {
+   "title": "Instagram, Facebook and WhatsApp went down for hours on Dec 14",
+   "th": "Meta ล่มหลายชั่วโมงช่วงเช้ามืด 14 ธ.ค. Downdetector ได้รับรายงานปัญหา Instagram กว่า 180,000 ครั้ง Meta ยืนยันว่าเกิดจากระบบภายใน ไม่ใช่การโจมตีทางไซเบอร์",
+   "why": "ควรมีแผนสำรองพร้อมข้อความชี้แจงสำเร็จรูป (holding statement) และช่องทางสำรอง เผื่อแพลตฟอร์มล่มช่วงแคมเปญ",
+   "source": "PR Daily (citing CNBC)",
+   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+  },
+  {
+   "title": "YouTube adds dynamic thumbnails, GIF comments and mobile likeness detection",
+   "th": "YouTube Studio ให้อัปโหลดได้ถึง 3 thumbnail ต่อวิดีโอ แล้วระบบเลือกโชว์ภาพที่ได้ผลดีกับแต่ละกลุ่มผู้ชม พร้อมเปิด GIF ในคอมเมนต์บนมือถือ และเครื่องมือตรวจจับ/ขอลบคลิป AI ที่ปลอมหน้าตาบุคคลผ่านแอปมือถือ",
+   "why": "ทดสอบ thumbnail หลายแบบได้ในตัว และใช้ปกป้องแบรนด์/พรีเซนเตอร์จากคลิป AI ปลอมได้เร็วขึ้น",
+   "source": "PR Daily",
+   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+  },
+  {
+   "title": "Meta launches Edits Plus ($4.99/month) and free Edits Cloud",
+   "th": "แอปตัดต่อ Edits ของ Meta มีแพ็กเกจ Edits Plus เดือนละ 4.99 ดอลลาร์ ได้พื้นที่ 200GB และใช้ฟีเจอร์ AI ได้มากขึ้น ส่วน Edits Cloud ฟรีให้พื้นที่ 10GB",
+   "why": "ถ้าทีมตัด Reels บ่อย พื้นที่คลาวด์ช่วยให้ส่งงานต่อกันลื่นขึ้น ลองเทียบกับเครื่องมือที่ใช้อยู่",
+   "source": "PR Daily (citing TechCrunch)",
+   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+  },
+  {
+   "title": "Threads rolls out Close Friends for up to 50 people",
+   "th": "Threads เปิดฟีเจอร์ Close Friends แชร์โพสต์ให้กลุ่มเล็กได้สูงสุด 50 คน และมีแค่เจ้าของบัญชีที่เห็นรายชื่อ",
+   "why": "เหมาะกับคอมมูนิตี้ VIP/แฟนตัวจริงของแบรนด์ แต่ต้องระวังโพสต์หลุดออกไปเหมือนเป็นโพสต์สาธารณะ",
+   "source": "PR Daily",
+   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+  },
+  {
+   "title": "TikTok Next 2027: build episodic worlds, not one-off virality",
+   "th": "รายงาน TikTok Next 2027 ชี้ว่า 76% ของผู้ใช้ค้นพบเทรนด์ใหม่บน TikTok และแนะนำให้แบรนด์เปลี่ยนจากการไล่ไวรัลครั้งเดียว ไปสร้างคอนเทนต์ต่อเนื่องเป็นตอนๆ ที่คนติดตามได้ยาว",
+   "why": "ไอเดียทำซีรีส์คอนเทนต์ต่อเนื่องให้ลูกค้า แทนการทำโพสต์ตามเทรนด์แบบจบในตัว",
+   "source": "MM+M",
+   "url": "https://www.mmm-online.com/news/tiktok-2027-trend-forecast-episodic-worldbuilding/"
+  },
+  {
+   "title": "Thai fake news: viral claim that all firms must close on Dec 16",
+   "th": "ข่าวที่แชร์ในโซเชียลว่ารัฐสั่งบริษัทเอกชนทุกแห่งปิดวันที่ 16 ธ.ค. ถูกศูนย์ต่อต้านข่าวปลอมชี้แจงว่าไม่จริง",
+   "why": "ก่อนแบรนด์โพสต์เรื่องวันหยุดหรือประกาศสำคัญ ต้องเช็กกับแหล่งทางการก่อนเสมอ",
+   "source": "Pattaya Mail",
+   "url": "https://www.pattayamail.com/news/thailand-rejects-claims-that-all-private-companies-must-close-on-december-16-574901"
+  }
+ ],
+ "lifestyle": {
+  "title": "A quiet, respectful Wednesday",
+  "body": "วันนี้กรุงเทพฯ อากาศร้อนช่วงกลางวันและอาจมีฝุ่นควันสะสม ถ้าออกไปข้างนอกให้ใส่หน้ากาก พกน้ำ ใส่เสื้อผ้าโทนสุภาพ และกินมื้อเช้าก่อนออกจากบ้าน ช่วงเย็นเดินเบาๆ หรือยืดเหยียด 15 นาทีที่บ้านก็พอ",
+  "note": "Weather: Thai Meteorological Department via Nation Thailand"
+ },
+ "word": {
+  "word": "tribute",
+  "pos": "n.",
+  "ipa": "/ˈtrɪbjuːt/",
+  "th": "การแสดงความเคารพ, การถวายสักการะ",
+  "def": "something you say or do to show respect and admiration for someone.",
+  "ex": "Thousands of people came to pay tribute to the Queen Mother."
+ },
+ "english": {
+  "title": "Getting around on the Singapore MRT",
+  "dialogue": [
+   [
+    "Nadda",
+    "Excuse me, which line goes to Marina Bay?"
+   ],
+   [
+    "Staff",
+    "Take the red line, then change at Raffles Place."
+   ],
+   [
+    "Nadda",
+    "Can I pay with my card at the gate?"
+   ],
+   [
+    "Staff",
+    "Yes, just tap your contactless card."
+   ],
+   [
+    "Nadda",
+    "Great. How long does it take?"
+   ],
+   [
+    "Staff",
+    "About fifteen minutes."
+   ]
+  ],
+  "vocab": [
+   [
+    "change at ...",
+    "เปลี่ยนสายที่สถานี ..."
+   ],
+   [
+    "tap your card",
+    "แตะบัตร"
+   ],
+   [
+    "contactless",
+    "แบบไร้สัมผัส"
+   ],
+   [
+    "How long does it take?",
+    "ใช้เวลานานแค่ไหน"
+   ]
+  ],
+  "tip": {
+   "instead": "How long it takes?",
+   "better": "How long does it take?",
+   "why": "คำถามต้องมี does นำหน้าประธาน — ประโยคบอกเล่าค่อยเรียงแบบ it takes"
+  }
+ },
+ "know": [
+  {
+   "title": "What is a dynamic thumbnail?",
+   "body": "คือการอัปภาพปกหลายแบบให้วิดีโอเดียว แล้วแพลตฟอร์มเลือกโชว์ภาพที่ได้ผลดีที่สุดกับผู้ชมแต่ละกลุ่ม คล้าย A/B test อัตโนมัติ"
+  },
+  {
+   "title": "What is a holding statement?",
+   "body": "ข้อความสั้นที่เตรียมไว้ล่วงหน้า ใช้แจ้งลูกค้าทันทีเมื่อเกิดเหตุ เช่น ระบบล่ม เพื่อบอกว่ารู้ปัญหาแล้วและกำลังติดตาม ระหว่างรอข้อมูลจริง"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1773",
+   "text": "The Boston Tea Party took place in Boston, Massachusetts."
+  },
+  {
+   "year": "1775",
+   "text": "Novelist Jane Austen was born in Steventon, England."
+  }
+ ],
+ "three_things": [
+  "Take the free train if you head out today",
+  "Try 3 thumbnails on your next YouTube video",
+  "Practise: 'How long does it take?'"
+ ],
+ "date": "2026-12-16",
+ "weather": {
+  "max": 33,
+  "min": 26,
+  "rain": 24,
+  "uv": 7,
+  "cond": "Light drizzle",
+  "humidity": 93,
+  "source": "Open-Meteo",
+  "fetched": "06:19"
+ },
+ "wordsearch": {
+  "grid": [
+   "VPILGBEIBC",
+   "BJTRAINMPV",
+   "OTYULAUYTG",
+   "FGIDKHMCUI",
+   "HLPCTWVAKD",
+   "EJFJKMKFPY",
+   "AFRVAEBRLA",
+   "TIGIFSTEEJ",
+   "NNWVNEAEMU",
+   "TRIBUTENTE"
+  ],
+  "words": [
+   {
+    "word": "TRIBUTE",
+    "cells": [
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "TICKET",
+    "cells": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "THUMB",
+    "cells": [
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      0,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "TRAIN",
+    "cells": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "FREE",
+    "cells": [
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "HEAT",
+    "cells": [
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "GIF",
+    "cells": [
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "MAP",
+    "cells": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    4,
+    1,
+    0
+   ],
+   [
+    5,
+    4,
+    1,
+    3,
+    2,
+    6
+   ],
+   [
+    0,
+    2,
+    0,
+    5,
+    0,
+    1
+   ],
+   [
+    6,
+    0,
+    4,
+    0,
+    3,
+    0
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    5,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    4,
+    1,
+    3,
+    2,
+    6,
+    5
+   ],
+   [
+    2,
+    6,
+    5,
+    4,
+    1,
+    3
+   ],
+   [
+    5,
+    4,
+    1,
+    3,
+    2,
+    6
+   ],
+   [
+    3,
+    2,
+    6,
+    5,
+    4,
+    1
+   ],
+   [
+    6,
+    5,
+    4,
+    1,
+    3,
+    2
+   ],
+   [
+    1,
+    3,
+    2,
+    6,
+    5,
+    4
+   ]
+  ]
+ }
+}
