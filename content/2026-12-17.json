@@ -1,0 +1,494 @@
+{
+ "issue_no": 66,
+ "tagline": "ปิดถนน 11 สายถึงเที่ยงวันนี้ · ครม.ไฟเขียวค่าเหยียบแผ่นดิน 450 บาท · Meta เพิ่มระบบดูแลวัยรุ่น",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "11 Bangkok roads closed until noon today for the royal cremation ceremony",
+   "th": "กองบังคับการตำรวจจราจรประกาศปิดถนน 11 สายรอบพื้นที่พระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง วันนี้ (17 ธ.ค.) ตั้งแต่ 00:01–12:00 น. และมีเส้นทางเลี่ยงให้ใช้ ถ้าต้องเดินทางช่วงเช้าแถวเกาะรัตนโกสินทร์ เผื่อเวลาหรือใช้รถไฟฟ้าแทน",
+   "en": "Leave earlier and avoid the old-town area this morning.",
+   "source": "Thairath via Ground News",
+   "url": "https://ground.news/article/december-17-2026-11-roads-closed-for-the-royal-cremation-ceremony-alternative-routes-available"
+  },
+  {
+   "title": "Cabinet approves a flat 450-baht arrival fee for foreign tourists",
+   "th": "ครม.อนุมัติเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติแบบเหมาจ่าย 450 บาท โดยรวมประกันภัยและใช้ได้หลายครั้ง เริ่มเก็บจากผู้เดินทางทางอากาศก่อน",
+   "en": "Tourists will pay a small fee that includes insurance.",
+   "source": "Khaosod English / Thaiger",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/15/thai-cabinet-approves-450-baht-tourist-entry-fee-with-insurance-and-multiple-entries/"
+  },
+  {
+   "title": "Prachachat Party votes to leave Anutin's coalition",
+   "th": "กรรมการบริหารพรรคประชาชาติลงมติ 12 ต่อ 5 ถอนตัวจากรัฐบาลผสมที่นำโดยภูมิใจไทย โดยอ้างความล่าช้าของการสอบสวนคดีลอบยิง ส.ส.ของพรรค",
+   "en": "The government coalition just got a little smaller.",
+   "source": "Prachatai English / THAI.NEWS",
+   "url": "https://prachataienglish.com/node/12165"
+  },
+  {
+   "title": "Home solar subsidy cap raised to 75,000 baht",
+   "th": "ครม.ขยายเพดานเงินอุดหนุนติดโซลาร์รูฟท็อปบ้านเรือนเป็น 75,000 บาท และลดขนาดระบบขั้นต่ำจาก 5 kW เหลือ 3 kW ภายใต้โครงการติดโซลาร์ 1 ล้านหลังคาเรือน",
+   "en": "Smaller homes can now join the solar scheme.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/policy/40074668"
+  }
+ ],
+ "world": [
+  {
+   "title": "Italy bans social media accounts for children under 13",
+   "th": "อิตาลีห้ามเด็กอายุต่ำกว่า 13 ปีมีบัญชีโซเชียล (16 ธ.ค.) เด็ก 13–14 ปีใช้ได้เฉพาะบัญชีที่ผูกกับผู้ปกครอง และมีบัญชีของตัวเองได้ตั้งแต่ 15 ปี",
+   "en": "More countries are limiting kids' social media.",
+   "source": "The Straits Times (Reuters)",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
+  },
+  {
+   "title": "Malaysia receives wanted drug syndicate suspect from Indonesia",
+   "th": "ตำรวจอินโดนีเซียส่งตัว Devid Udin ผู้ต้องสงสัยคดีเครือข่ายค้ายาข้ามชาติให้ตำรวจมาเลเซียเมื่อ 16 ธ.ค. และมีกำหนดบินกลับกัวลาลัมเปอร์เช้าวันนี้",
+   "en": "Neighbours working together on cross-border crime.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
+  },
+  {
+   "title": "Consumer group calls for ban on some Norwegian farmed salmon",
+   "th": "กลุ่มผู้บริโภคยุโรป Foodwatch เผยภาพปลาแซลมอนป่วยและตายในฟาร์มนอร์เวย์ 3 แห่งของ Mowi และเรียกร้องให้แบนก่อนช่วงเทศกาล",
+   "en": "Food sourcing stories can go viral fast before holidays.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
+  }
+ ],
+ "social": [
+  {
+   "title": "Meta rolls out new teen protections on Instagram and Facebook in the US",
+   "th": "Meta เพิ่มมาตรการสำหรับบัญชีวัยรุ่นใน IG/FB ที่สหรัฐฯ รวมถึงการเตือนให้พักทุก 15 นาที หลังข้อตกลงยอมความมูลค่าราว 18,000 ล้านดอลลาร์",
+   "why": "แบรนด์ที่กลุ่มเป้าหมายมีวัยรุ่นอาจเห็น reach/เวลาดูลดลง ควรวางคอนเทนต์ให้จบเร็วและเลี่ยงการ target เด็ก",
+   "source": "TechCrunch / Meta Newsroom",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+  },
+  {
+   "title": "TikTok launches 'Promi', an AI promotions agent",
+   "th": "TikTok เปิดตัว Promi ผู้ช่วย AI ในเครื่องมือ Promote ที่แนะนำเป้าหมาย งบ และอื่นๆ แบบเฉพาะบัญชีให้ผู้ลงโฆษณา",
+   "why": "ลองใช้ช่วยตั้งงบบูสต์โพสต์เล็กๆ ได้ แต่ควรเทียบผลกับการตั้งเองก่อนเชื่อทั้งหมด",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+  },
+  {
+   "title": "Italy joins the wave of under-13 social media bans",
+   "th": "อิตาลีห้ามเด็กต่ำกว่า 13 ปีมีบัญชีโซเชียล และให้ 13–14 ปีใช้ผ่านบัญชีที่ผูกกับผู้ปกครอง",
+   "why": "กฎอายุผู้ใช้กำลังเข้มขึ้นทั่วโลก แคมเปญที่เกี่ยวกับเด็ก/ครอบครัวต้องเช็กกฎของแต่ละประเทศ",
+   "source": "Reuters via The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
+  },
+  {
+   "title": "'67' meme made Thailand's Google Year in Search top 5",
+   "th": "Google Year in Search 2026 ของไทย: คำว่า '67' (มีมจากเพลง Doot Doot (6 7)) ติดอันดับ 5 แซงราคาน้ำมันและผลเลือกตั้ง ส่วน Gemini อันดับ 2 และ Claude อันดับ 8",
+   "why": "มีมที่ไม่มีความหมายก็ติดเทรนด์ได้ เป็นไอเดียคอนเทนต์สรุปปีสนุกๆ ตอนท้ายปี",
+   "source": "Time Out Bangkok",
+   "url": "https://www.timeout.com/bangkok/news/thailand-google-searches-121526"
+  },
+  {
+   "title": "Thai X trends: #SayMerryXmasHNY and series fandom tags",
+   "th": "เทรนด์ X ไทยช่วงนี้มีแฮชแท็กอวยพรคริสต์มาสปีใหม่ #SayMerryXmasHNY และแท็กซีรีส์ #MySecretBoyfriendsEP6 ขึ้นอันดับต้นๆ",
+   "why": "แฟนด้อมยังขับเคลื่อนเทรนด์ไทย และแท็กเทศกาลเริ่มมาแล้ว ได้เวลาเตรียมโพสต์อวยพรปลายปี",
+   "source": "Endless Social Radar / Rattibha",
+   "url": "https://endless.app/radar/trends/thailand"
+  }
+ ],
+ "lifestyle": {
+  "title": "A gentle Thursday",
+  "body": "กรุงเทพฯ กลางวันยังร้อนราว 34–35°C ถ้าต้องออกเช้า เช็กถนนปิดก่อนและพกน้ำ กินมื้อเช้าก่อนออกจากบ้าน ช่วงเย็นเดินเบาๆ หรือโยคะยืดเหยียด 15 นาทีก็พอ",
+  "note": "Weather: Thai Meteorological Department via Bangkok Post"
+ },
+ "word": {
+  "word": "farewell",
+  "pos": "n.",
+  "ipa": "/ˌfeəˈwel/",
+  "th": "การอำลา",
+  "def": "the act of saying goodbye, especially in a formal way.",
+  "ex": "The nation said a final farewell with deep gratitude."
+ },
+ "english": {
+  "title": "Ordering at a Singapore hawker centre",
+  "dialogue": [
+   [
+    "Nadda",
+    "Hi, one chicken rice, please."
+   ],
+   [
+    "Uncle",
+    "Eat here or take away?"
+   ],
+   [
+    "Nadda",
+    "Eat here. Can I have it less spicy?"
+   ],
+   [
+    "Uncle",
+    "Sure. Anything to drink?"
+   ],
+   [
+    "Nadda",
+    "One iced lemon tea, please. Can I pay by QR?"
+   ],
+   [
+    "Uncle",
+    "Yes, scan here."
+   ]
+  ],
+  "vocab": [
+   [
+    "eat here or take away?",
+    "ทานที่นี่หรือกลับบ้าน"
+   ],
+   [
+    "less spicy",
+    "เผ็ดน้อย"
+   ],
+   [
+    "anything to drink?",
+    "รับเครื่องดื่มไหม"
+   ],
+   [
+    "Can I pay by QR?",
+    "จ่ายด้วย QR ได้ไหม"
+   ]
+  ],
+  "tip": {
+   "instead": "I want one chicken rice.",
+   "better": "One chicken rice, please.",
+   "why": "ใส่ please ท้ายประโยคฟังสุภาพและเป็นธรรมชาติกว่า I want"
+  }
+ },
+ "know": [
+  {
+   "title": "What is an arrival fee?",
+   "body": "ค่าธรรมเนียมที่เก็บจากนักท่องเที่ยวต่างชาติเมื่อเข้าประเทศ มักนำไปพัฒนาแหล่งท่องเที่ยวและประกันภัยนักท่องเที่ยว"
+  },
+  {
+   "title": "What is Year in Search?",
+   "body": "สรุปประจำปีของ Google ที่จัดอันดับคำค้นซึ่งโตเร็วที่สุดเมื่อเทียบกับปีก่อน ไม่ใช่คำที่ค้นมากที่สุด"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1903",
+   "text": "The Wright brothers made the first powered airplane flights at Kitty Hawk, North Carolina."
+  },
+  {
+   "year": "1989",
+   "text": "'The Simpsons' premiered as a half-hour series on Fox in the US."
+  }
+ ],
+ "three_things": [
+  "Check road closures before heading out this morning",
+  "Plan a fun year-end recap post",
+  "Practise: 'One chicken rice, please.'"
+ ],
+ "date": "2026-12-17",
+ "weather": {
+  "max": 34,
+  "min": 26,
+  "rain": 75,
+  "uv": 7,
+  "cond": "Light drizzle",
+  "humidity": 88,
+  "source": "Open-Meteo",
+  "fetched": "06:22"
+ },
+ "wordsearch": {
+  "grid": [
+   "GNLDVJWEHM",
+   "OUTGGFBYBN",
+   "BJRTRAMMEC",
+   "YKJSJRNEEQ",
+   "UCSOTETMBR",
+   "NSPLLWLEVT",
+   "FLIAUEWMWR",
+   "EECRULEECI",
+   "ELYPDLTVHC",
+   "AEFPFCRSRE"
+  ],
+  "words": [
+   {
+    "word": "FAREWELL",
+    "cells": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "SOLAR",
+    "cells": [
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "SPICY",
+    "cells": [
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "RICE",
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "MEME",
+    "cells": [
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "word": "TEEN",
+    "cells": [
+     [
+      4,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      1,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "FEE",
+    "cells": [
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      8,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "QR",
+    "cells": [
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    6,
+    0,
+    2,
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    1,
+    3,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    5,
+    0,
+    3,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    2,
+    5,
+    0
+   ],
+   [
+    0,
+    2,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  ],
+  "solution": [
+   [
+    6,
+    4,
+    2,
+    5,
+    1,
+    3
+   ],
+   [
+    5,
+    1,
+    3,
+    6,
+    4,
+    2
+   ],
+   [
+    2,
+    5,
+    1,
+    3,
+    6,
+    4
+   ],
+   [
+    3,
+    6,
+    4,
+    2,
+    5,
+    1
+   ],
+   [
+    4,
+    2,
+    5,
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    3,
+    6,
+    4,
+    2,
+    5
+   ]
+  ]
+ }
+}

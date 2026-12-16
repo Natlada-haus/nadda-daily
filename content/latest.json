@@ -1,263 +1,234 @@
 {
- "issue_no": 65,
- "tagline": "วันพระราชพิธีถวายพระเพลิงพระบรมศพ · รถไฟฟ้าฟรี-มอเตอร์เวย์ฟรีวันนี้ · YouTube เปิด Dynamic Thumbnails",
+ "issue_no": 66,
+ "tagline": "ปิดถนน 11 สายถึงเที่ยงวันนี้ · ครม.ไฟเขียวค่าเหยียบแผ่นดิน 450 บาท · Meta เพิ่มระบบดูแลวัยรุ่น",
  "thailand": [
   {
    "lead": true,
-   "title": "Royal cremation of Queen Sirikit today: free trains and toll-free motorways",
-   "th": "วันนี้ (16 ธ.ค.) เป็นวันพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง และเป็นวันหยุดราชการเป็นกรณีพิเศษ รถไฟฟ้าในกรุงเทพฯ 6 ระบบ (BTS, MRT, สายสีแดง ฯลฯ) ให้นั่งฟรี โดย BTS และ MRT เริ่มตั้งแต่ตี 3 ส่วนกรมทางหลวงยกเว้นค่าผ่านทางมอเตอร์เวย์ 4 สาย (M7 กรุงเทพฯ–ชลบุรี–พัทยา, M9 สองช่วง, M81 บางใหญ่–กาญจนบุรี) ตลอด 24 ชั่วโมง",
-   "en": "Today is a day of remembrance; travel by train if you can.",
-   "source": "Nation Thailand / Pattaya Mail",
-   "url": "https://www.nationthailand.com/thailand/bangkok/40074545"
+   "title": "11 Bangkok roads closed until noon today for the royal cremation ceremony",
+   "th": "กองบังคับการตำรวจจราจรประกาศปิดถนน 11 สายรอบพื้นที่พระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง วันนี้ (17 ธ.ค.) ตั้งแต่ 00:01–12:00 น. และมีเส้นทางเลี่ยงให้ใช้ ถ้าต้องเดินทางช่วงเช้าแถวเกาะรัตนโกสินทร์ เผื่อเวลาหรือใช้รถไฟฟ้าแทน",
+   "en": "Leave earlier and avoid the old-town area this morning.",
+   "source": "Thairath via Ground News",
+   "url": "https://ground.news/article/december-17-2026-11-roads-closed-for-the-royal-cremation-ceremony-alternative-routes-available"
   },
   {
-   "title": "Dec 16 holiday does not force private companies to close",
-   "th": "ศูนย์ต่อต้านข่าวปลอมชี้แจงว่า ข่าวที่แชร์กันว่ารัฐสั่งให้บริษัทเอกชนทุกแห่งปิดวันที่ 16 ธ.ค. ไม่เป็นความจริง กระทรวงแรงงานเพียงขอความร่วมมือให้นายจ้างอนุญาตให้ลูกจ้างลาไปร่วมพระราชพิธี ไม่ได้บังคับปิดกิจการ",
-   "en": "Check with your own employer about today.",
-   "source": "Pattaya Mail",
-   "url": "https://www.pattayamail.com/news/thailand-rejects-claims-that-all-private-companies-must-close-on-december-16-574901"
+   "title": "Cabinet approves a flat 450-baht arrival fee for foreign tourists",
+   "th": "ครม.อนุมัติเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติแบบเหมาจ่าย 450 บาท โดยรวมประกันภัยและใช้ได้หลายครั้ง เริ่มเก็บจากผู้เดินทางทางอากาศก่อน",
+   "en": "Tourists will pay a small fee that includes insurance.",
+   "source": "Khaosod English / Thaiger",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/15/thai-cabinet-approves-450-baht-tourist-entry-fee-with-insurance-and-multiple-entries/"
   },
   {
-   "title": "Elevated road section collapses in Lat Krabang",
-   "th": "เมื่อเย็นวันจันทร์ (14 ธ.ค.) ชิ้นส่วนทางยกระดับที่กำลังก่อสร้างในโครงการอ่อนนุช–ลาดกระบังของ กทม. ถล่มลงบนถนนหลวงแพ่ง เขตลาดกระบัง มีผู้เสียชีวิต 2 ราย บาดเจ็บราว 10 ราย เบื้องต้นพบว่าเครนที่ยกชิ้นส่วนล้ม ถนนช่วงนั้นถูกปิดการจราจร",
-   "en": "Avoid Luang Phaeng Road near Wat Polmanee for now.",
-   "source": "Bangkok Post (via Thailand Construction News)",
-   "url": "https://thailand-construction.com/two-killed-10-hurt-as-under-construction-elevated-road-collapses-in-lat-krabang-bangkok/"
+   "title": "Prachachat Party votes to leave Anutin's coalition",
+   "th": "กรรมการบริหารพรรคประชาชาติลงมติ 12 ต่อ 5 ถอนตัวจากรัฐบาลผสมที่นำโดยภูมิใจไทย โดยอ้างความล่าช้าของการสอบสวนคดีลอบยิง ส.ส.ของพรรค",
+   "en": "The government coalition just got a little smaller.",
+   "source": "Prachatai English / THAI.NEWS",
+   "url": "https://prachataienglish.com/node/12165"
+  },
+  {
+   "title": "Home solar subsidy cap raised to 75,000 baht",
+   "th": "ครม.ขยายเพดานเงินอุดหนุนติดโซลาร์รูฟท็อปบ้านเรือนเป็น 75,000 บาท และลดขนาดระบบขั้นต่ำจาก 5 kW เหลือ 3 kW ภายใต้โครงการติดโซลาร์ 1 ล้านหลังคาเรือน",
+   "en": "Smaller homes can now join the solar scheme.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/policy/40074668"
   }
  ],
  "world": [
   {
-   "title": "Trump tells G20 the US 'totally rejects' global AI oversight",
-   "th": "ที่ประชุม G20 ในฟลอริดา (15 ธ.ค.) ทรัมป์ประกาศว่าสหรัฐฯ ปฏิเสธความพยายามสร้างระบบกำกับ AI ระดับโลก โดยสนับสนุนการกำกับแบบเบาๆ ขณะที่ผู้นำหลายประเทศกังวลเรื่องความเสี่ยงของ AI",
-   "en": "AI rules remain a split issue among world leaders.",
-   "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+   "title": "Italy bans social media accounts for children under 13",
+   "th": "อิตาลีห้ามเด็กอายุต่ำกว่า 13 ปีมีบัญชีโซเชียล (16 ธ.ค.) เด็ก 13–14 ปีใช้ได้เฉพาะบัญชีที่ผูกกับผู้ปกครอง และมีบัญชีของตัวเองได้ตั้งแต่ 15 ปี",
+   "en": "More countries are limiting kids' social media.",
+   "source": "The Straits Times (Reuters)",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
   },
   {
-   "title": "Zelensky says he is ready to step down if Russia stops the war",
-   "th": "ประธานาธิบดีเซเลนสกีของยูเครนกล่าว (15 ธ.ค.) ว่าพร้อมลงจากตำแหน่งและไม่ลงเลือกตั้งอีก หากช่วยให้สงครามกับรัสเซียยุติได้",
-   "en": "A new signal in the search for peace.",
+   "title": "Malaysia receives wanted drug syndicate suspect from Indonesia",
+   "th": "ตำรวจอินโดนีเซียส่งตัว Devid Udin ผู้ต้องสงสัยคดีเครือข่ายค้ายาข้ามชาติให้ตำรวจมาเลเซียเมื่อ 16 ธ.ค. และมีกำหนดบินกลับกัวลาลัมเปอร์เช้าวันนี้",
+   "en": "Neighbours working together on cross-border crime.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
   },
   {
-   "title": "Messi named MLS MVP for a record third straight year",
-   "th": "ลิโอเนล เมสซี ได้รับรางวัลผู้เล่นทรงคุณค่า (MVP) ของเมเจอร์ลีกซอกเกอร์ สหรัฐฯ เป็นปีที่ 3 ติดต่อกัน ทำสถิติใหม่",
-   "en": "Consistency wins.",
+   "title": "Consumer group calls for ban on some Norwegian farmed salmon",
+   "th": "กลุ่มผู้บริโภคยุโรป Foodwatch เผยภาพปลาแซลมอนป่วยและตายในฟาร์มนอร์เวย์ 3 แห่งของ Mowi และเรียกร้องให้แบนก่อนช่วงเทศกาล",
+   "en": "Food sourcing stories can go viral fast before holidays.",
    "source": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026"
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
   }
  ],
  "social": [
   {
-   "title": "Instagram, Facebook and WhatsApp went down for hours on Dec 14",
-   "th": "Meta ล่มหลายชั่วโมงช่วงเช้ามืด 14 ธ.ค. Downdetector ได้รับรายงานปัญหา Instagram กว่า 180,000 ครั้ง Meta ยืนยันว่าเกิดจากระบบภายใน ไม่ใช่การโจมตีทางไซเบอร์",
-   "why": "ควรมีแผนสำรองพร้อมข้อความชี้แจงสำเร็จรูป (holding statement) และช่องทางสำรอง เผื่อแพลตฟอร์มล่มช่วงแคมเปญ",
-   "source": "PR Daily (citing CNBC)",
-   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+   "title": "Meta rolls out new teen protections on Instagram and Facebook in the US",
+   "th": "Meta เพิ่มมาตรการสำหรับบัญชีวัยรุ่นใน IG/FB ที่สหรัฐฯ รวมถึงการเตือนให้พักทุก 15 นาที หลังข้อตกลงยอมความมูลค่าราว 18,000 ล้านดอลลาร์",
+   "why": "แบรนด์ที่กลุ่มเป้าหมายมีวัยรุ่นอาจเห็น reach/เวลาดูลดลง ควรวางคอนเทนต์ให้จบเร็วและเลี่ยงการ target เด็ก",
+   "source": "TechCrunch / Meta Newsroom",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
   },
   {
-   "title": "YouTube adds dynamic thumbnails, GIF comments and mobile likeness detection",
-   "th": "YouTube Studio ให้อัปโหลดได้ถึง 3 thumbnail ต่อวิดีโอ แล้วระบบเลือกโชว์ภาพที่ได้ผลดีกับแต่ละกลุ่มผู้ชม พร้อมเปิด GIF ในคอมเมนต์บนมือถือ และเครื่องมือตรวจจับ/ขอลบคลิป AI ที่ปลอมหน้าตาบุคคลผ่านแอปมือถือ",
-   "why": "ทดสอบ thumbnail หลายแบบได้ในตัว และใช้ปกป้องแบรนด์/พรีเซนเตอร์จากคลิป AI ปลอมได้เร็วขึ้น",
-   "source": "PR Daily",
-   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+   "title": "TikTok launches 'Promi', an AI promotions agent",
+   "th": "TikTok เปิดตัว Promi ผู้ช่วย AI ในเครื่องมือ Promote ที่แนะนำเป้าหมาย งบ และอื่นๆ แบบเฉพาะบัญชีให้ผู้ลงโฆษณา",
+   "why": "ลองใช้ช่วยตั้งงบบูสต์โพสต์เล็กๆ ได้ แต่ควรเทียบผลกับการตั้งเองก่อนเชื่อทั้งหมด",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
   },
   {
-   "title": "Meta launches Edits Plus ($4.99/month) and free Edits Cloud",
-   "th": "แอปตัดต่อ Edits ของ Meta มีแพ็กเกจ Edits Plus เดือนละ 4.99 ดอลลาร์ ได้พื้นที่ 200GB และใช้ฟีเจอร์ AI ได้มากขึ้น ส่วน Edits Cloud ฟรีให้พื้นที่ 10GB",
-   "why": "ถ้าทีมตัด Reels บ่อย พื้นที่คลาวด์ช่วยให้ส่งงานต่อกันลื่นขึ้น ลองเทียบกับเครื่องมือที่ใช้อยู่",
-   "source": "PR Daily (citing TechCrunch)",
-   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+   "title": "Italy joins the wave of under-13 social media bans",
+   "th": "อิตาลีห้ามเด็กต่ำกว่า 13 ปีมีบัญชีโซเชียล และให้ 13–14 ปีใช้ผ่านบัญชีที่ผูกกับผู้ปกครอง",
+   "why": "กฎอายุผู้ใช้กำลังเข้มขึ้นทั่วโลก แคมเปญที่เกี่ยวกับเด็ก/ครอบครัวต้องเช็กกฎของแต่ละประเทศ",
+   "source": "Reuters via The Straits Times",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-17-2026"
   },
   {
-   "title": "Threads rolls out Close Friends for up to 50 people",
-   "th": "Threads เปิดฟีเจอร์ Close Friends แชร์โพสต์ให้กลุ่มเล็กได้สูงสุด 50 คน และมีแค่เจ้าของบัญชีที่เห็นรายชื่อ",
-   "why": "เหมาะกับคอมมูนิตี้ VIP/แฟนตัวจริงของแบรนด์ แต่ต้องระวังโพสต์หลุดออกไปเหมือนเป็นโพสต์สาธารณะ",
-   "source": "PR Daily",
-   "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-68/"
+   "title": "'67' meme made Thailand's Google Year in Search top 5",
+   "th": "Google Year in Search 2026 ของไทย: คำว่า '67' (มีมจากเพลง Doot Doot (6 7)) ติดอันดับ 5 แซงราคาน้ำมันและผลเลือกตั้ง ส่วน Gemini อันดับ 2 และ Claude อันดับ 8",
+   "why": "มีมที่ไม่มีความหมายก็ติดเทรนด์ได้ เป็นไอเดียคอนเทนต์สรุปปีสนุกๆ ตอนท้ายปี",
+   "source": "Time Out Bangkok",
+   "url": "https://www.timeout.com/bangkok/news/thailand-google-searches-121526"
   },
   {
-   "title": "TikTok Next 2027: build episodic worlds, not one-off virality",
-   "th": "รายงาน TikTok Next 2027 ชี้ว่า 76% ของผู้ใช้ค้นพบเทรนด์ใหม่บน TikTok และแนะนำให้แบรนด์เปลี่ยนจากการไล่ไวรัลครั้งเดียว ไปสร้างคอนเทนต์ต่อเนื่องเป็นตอนๆ ที่คนติดตามได้ยาว",
-   "why": "ไอเดียทำซีรีส์คอนเทนต์ต่อเนื่องให้ลูกค้า แทนการทำโพสต์ตามเทรนด์แบบจบในตัว",
-   "source": "MM+M",
-   "url": "https://www.mmm-online.com/news/tiktok-2027-trend-forecast-episodic-worldbuilding/"
-  },
-  {
-   "title": "Thai fake news: viral claim that all firms must close on Dec 16",
-   "th": "ข่าวที่แชร์ในโซเชียลว่ารัฐสั่งบริษัทเอกชนทุกแห่งปิดวันที่ 16 ธ.ค. ถูกศูนย์ต่อต้านข่าวปลอมชี้แจงว่าไม่จริง",
-   "why": "ก่อนแบรนด์โพสต์เรื่องวันหยุดหรือประกาศสำคัญ ต้องเช็กกับแหล่งทางการก่อนเสมอ",
-   "source": "Pattaya Mail",
-   "url": "https://www.pattayamail.com/news/thailand-rejects-claims-that-all-private-companies-must-close-on-december-16-574901"
+   "title": "Thai X trends: #SayMerryXmasHNY and series fandom tags",
+   "th": "เทรนด์ X ไทยช่วงนี้มีแฮชแท็กอวยพรคริสต์มาสปีใหม่ #SayMerryXmasHNY และแท็กซีรีส์ #MySecretBoyfriendsEP6 ขึ้นอันดับต้นๆ",
+   "why": "แฟนด้อมยังขับเคลื่อนเทรนด์ไทย และแท็กเทศกาลเริ่มมาแล้ว ได้เวลาเตรียมโพสต์อวยพรปลายปี",
+   "source": "Endless Social Radar / Rattibha",
+   "url": "https://endless.app/radar/trends/thailand"
   }
  ],
  "lifestyle": {
-  "title": "A quiet, respectful Wednesday",
-  "body": "วันนี้กรุงเทพฯ อากาศร้อนช่วงกลางวันและอาจมีฝุ่นควันสะสม ถ้าออกไปข้างนอกให้ใส่หน้ากาก พกน้ำ ใส่เสื้อผ้าโทนสุภาพ และกินมื้อเช้าก่อนออกจากบ้าน ช่วงเย็นเดินเบาๆ หรือยืดเหยียด 15 นาทีที่บ้านก็พอ",
-  "note": "Weather: Thai Meteorological Department via Nation Thailand"
+  "title": "A gentle Thursday",
+  "body": "กรุงเทพฯ กลางวันยังร้อนราว 34–35°C ถ้าต้องออกเช้า เช็กถนนปิดก่อนและพกน้ำ กินมื้อเช้าก่อนออกจากบ้าน ช่วงเย็นเดินเบาๆ หรือโยคะยืดเหยียด 15 นาทีก็พอ",
+  "note": "Weather: Thai Meteorological Department via Bangkok Post"
  },
  "word": {
-  "word": "tribute",
+  "word": "farewell",
   "pos": "n.",
-  "ipa": "/ˈtrɪbjuːt/",
-  "th": "การแสดงความเคารพ, การถวายสักการะ",
-  "def": "something you say or do to show respect and admiration for someone.",
-  "ex": "Thousands of people came to pay tribute to the Queen Mother."
+  "ipa": "/ˌfeəˈwel/",
+  "th": "การอำลา",
+  "def": "the act of saying goodbye, especially in a formal way.",
+  "ex": "The nation said a final farewell with deep gratitude."
  },
  "english": {
-  "title": "Getting around on the Singapore MRT",
+  "title": "Ordering at a Singapore hawker centre",
   "dialogue": [
    [
     "Nadda",
-    "Excuse me, which line goes to Marina Bay?"
+    "Hi, one chicken rice, please."
    ],
    [
-    "Staff",
-    "Take the red line, then change at Raffles Place."
-   ],
-   [
-    "Nadda",
-    "Can I pay with my card at the gate?"
-   ],
-   [
-    "Staff",
-    "Yes, just tap your contactless card."
+    "Uncle",
+    "Eat here or take away?"
    ],
    [
     "Nadda",
-    "Great. How long does it take?"
+    "Eat here. Can I have it less spicy?"
    ],
    [
-    "Staff",
-    "About fifteen minutes."
+    "Uncle",
+    "Sure. Anything to drink?"
+   ],
+   [
+    "Nadda",
+    "One iced lemon tea, please. Can I pay by QR?"
+   ],
+   [
+    "Uncle",
+    "Yes, scan here."
    ]
   ],
   "vocab": [
    [
-    "change at ...",
-    "เปลี่ยนสายที่สถานี ..."
+    "eat here or take away?",
+    "ทานที่นี่หรือกลับบ้าน"
    ],
    [
-    "tap your card",
-    "แตะบัตร"
+    "less spicy",
+    "เผ็ดน้อย"
    ],
    [
-    "contactless",
-    "แบบไร้สัมผัส"
+    "anything to drink?",
+    "รับเครื่องดื่มไหม"
    ],
    [
-    "How long does it take?",
-    "ใช้เวลานานแค่ไหน"
+    "Can I pay by QR?",
+    "จ่ายด้วย QR ได้ไหม"
    ]
   ],
   "tip": {
-   "instead": "How long it takes?",
-   "better": "How long does it take?",
-   "why": "คำถามต้องมี does นำหน้าประธาน — ประโยคบอกเล่าค่อยเรียงแบบ it takes"
+   "instead": "I want one chicken rice.",
+   "better": "One chicken rice, please.",
+   "why": "ใส่ please ท้ายประโยคฟังสุภาพและเป็นธรรมชาติกว่า I want"
   }
  },
  "know": [
   {
-   "title": "What is a dynamic thumbnail?",
-   "body": "คือการอัปภาพปกหลายแบบให้วิดีโอเดียว แล้วแพลตฟอร์มเลือกโชว์ภาพที่ได้ผลดีที่สุดกับผู้ชมแต่ละกลุ่ม คล้าย A/B test อัตโนมัติ"
+   "title": "What is an arrival fee?",
+   "body": "ค่าธรรมเนียมที่เก็บจากนักท่องเที่ยวต่างชาติเมื่อเข้าประเทศ มักนำไปพัฒนาแหล่งท่องเที่ยวและประกันภัยนักท่องเที่ยว"
   },
   {
-   "title": "What is a holding statement?",
-   "body": "ข้อความสั้นที่เตรียมไว้ล่วงหน้า ใช้แจ้งลูกค้าทันทีเมื่อเกิดเหตุ เช่น ระบบล่ม เพื่อบอกว่ารู้ปัญหาแล้วและกำลังติดตาม ระหว่างรอข้อมูลจริง"
+   "title": "What is Year in Search?",
+   "body": "สรุปประจำปีของ Google ที่จัดอันดับคำค้นซึ่งโตเร็วที่สุดเมื่อเทียบกับปีก่อน ไม่ใช่คำที่ค้นมากที่สุด"
   }
  ],
  "on_this_day": [
   {
-   "year": "1773",
-   "text": "The Boston Tea Party took place in Boston, Massachusetts."
+   "year": "1903",
+   "text": "The Wright brothers made the first powered airplane flights at Kitty Hawk, North Carolina."
   },
   {
-   "year": "1775",
-   "text": "Novelist Jane Austen was born in Steventon, England."
+   "year": "1989",
+   "text": "'The Simpsons' premiered as a half-hour series on Fox in the US."
   }
  ],
  "three_things": [
-  "Take the free train if you head out today",
-  "Try 3 thumbnails on your next YouTube video",
-  "Practise: 'How long does it take?'"
+  "Check road closures before heading out this morning",
+  "Plan a fun year-end recap post",
+  "Practise: 'One chicken rice, please.'"
  ],
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "weather": {
-  "max": 33,
+  "max": 34,
   "min": 26,
-  "rain": 24,
+  "rain": 75,
   "uv": 7,
   "cond": "Light drizzle",
-  "humidity": 93,
+  "humidity": 88,
   "source": "Open-Meteo",
-  "fetched": "06:19"
+  "fetched": "06:22"
  },
  "wordsearch": {
   "grid": [
-   "VPILGBEIBC",
-   "BJTRAINMPV",
-   "OTYULAUYTG",
-   "FGIDKHMCUI",
-   "HLPCTWVAKD",
-   "EJFJKMKFPY",
-   "AFRVAEBRLA",
-   "TIGIFSTEEJ",
-   "NNWVNEAEMU",
-   "TRIBUTENTE"
+   "GNLDVJWEHM",
+   "OUTGGFBYBN",
+   "BJRTRAMMEC",
+   "YKJSJRNEEQ",
+   "UCSOTETMBR",
+   "NSPLLWLEVT",
+   "FLIAUEWMWR",
+   "EECRULEECI",
+   "ELYPDLTVHC",
+   "AEFPFCRSRE"
   ],
   "words": [
    {
-    "word": "TRIBUTE",
+    "word": "FAREWELL",
     "cells": [
      [
-      9,
-      0
-     ],
-     [
-      9,
-      1
-     ],
-     [
-      9,
-      2
-     ],
-     [
-      9,
-      3
-     ],
-     [
-      9,
-      4
-     ],
-     [
-      9,
+      1,
       5
      ],
      [
-      9,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "TICKET",
-    "cells": [
-     [
       2,
-      1
+      5
      ],
      [
       3,
-      2
+      5
      ],
      [
       4,
-      3
+      5
      ],
      [
       5,
-      4
+      5
      ],
      [
       6,
@@ -265,92 +236,130 @@
      ],
      [
       7,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "THUMB",
-    "cells": [
-     [
-      4,
-      4
-     ],
-     [
-      3,
       5
-     ],
-     [
-      2,
-      6
-     ],
-     [
-      1,
-      7
-     ],
-     [
-      0,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "TRAIN",
-    "cells": [
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      1,
-      4
-     ],
-     [
-      1,
-      5
-     ],
-     [
-      1,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "FREE",
-    "cells": [
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      7
-     ],
-     [
-      7,
-      7
      ],
      [
       8,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "SOLAR",
+    "cells": [
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "SPICY",
+    "cells": [
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "RICE",
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "MEME",
+    "cells": [
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
       7
      ]
     ]
    },
    {
-    "word": "HEAT",
+    "word": "TEEN",
     "cells": [
      [
       4,
-      0
+      6
      ],
      [
-      5,
-      0
+      3,
+      7
      ],
+     [
+      2,
+      8
+     ],
+     [
+      1,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "FEE",
+    "cells": [
      [
       6,
       0
@@ -358,40 +367,23 @@
      [
       7,
       0
+     ],
+     [
+      8,
+      0
      ]
     ]
    },
    {
-    "word": "GIF",
-    "cells": [
-     [
-      7,
-      2
-     ],
-     [
-      7,
-      3
-     ],
-     [
-      7,
-      4
-     ]
-    ]
-   },
-   {
-    "word": "MAP",
+    "word": "QR",
     "cells": [
      [
       3,
-      6
+      9
      ],
      [
       4,
-      7
-     ],
-     [
-      5,
-      8
+      9
      ]
     ]
    }
@@ -400,102 +392,102 @@
  "sudoku": {
   "puzzle": [
    [
+    6,
+    0,
+    2,
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    1,
+    3,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    5,
+    0,
+    3,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    2,
+    5,
+    0
+   ],
+   [
+    0,
+    2,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
     0,
     0,
     0,
     0,
     0,
     5
-   ],
-   [
-    0,
-    0,
-    0,
-    4,
-    1,
-    0
-   ],
-   [
-    5,
-    4,
-    1,
-    3,
-    2,
-    6
-   ],
-   [
-    0,
-    2,
-    0,
-    5,
-    0,
-    1
-   ],
-   [
-    6,
-    0,
-    4,
-    0,
-    3,
-    0
-   ],
-   [
-    1,
-    0,
-    2,
-    0,
-    5,
-    0
    ]
   ],
   "solution": [
    [
+    6,
     4,
-    1,
-    3,
     2,
-    6,
-    5
-   ],
-   [
-    2,
-    6,
     5,
-    4,
     1,
     3
    ],
    [
     5,
-    4,
     1,
     3,
-    2,
-    6
-   ],
-   [
-    3,
-    2,
     6,
-    5,
     4,
-    1
-   ],
-   [
-    6,
-    5,
-    4,
-    1,
-    3,
     2
    ],
    [
+    2,
+    5,
     1,
     3,
-    2,
     6,
-    5,
     4
+   ],
+   [
+    3,
+    6,
+    4,
+    2,
+    5,
+    1
+   ],
+   [
+    4,
+    2,
+    5,
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    3,
+    6,
+    4,
+    2,
+    5
    ]
   ]
  }
