@@ -1,0 +1,478 @@
+{
+ "issue_no": 67,
+ "tagline": "ฝุ่น PM2.5 กทม.พุ่งสูงช่วง 18–20 ธ.ค. · ต่อใบขับขี่ออนไลน์เริ่ม 30 ธ.ค. · YouTube เพิ่มฟีเจอร์ Custom Feeds",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Bangkok PM2.5 exceeds safe limit, forecast to worsen Dec 18–20",
+   "th": "ศูนย์สื่อสารการแก้ไขปัญหามลพิษทางอากาศเตือนฝุ่น PM2.5 ในกรุงเทพฯ ปริมณฑล ภาคกลาง และภาคตะวันตกมีแนวโน้มพุ่งสูงช่วงวันที่ 18–20 ธ.ค. หลังตรวจวัดเช้าวันที่ 17 ธ.ค. พบค่าฝุ่นใน กทม. และปริมณฑลอยู่ที่ 26.0–70.6 มคก./ลบ.ม. เกินมาตรฐาน 43 จุด ออกนอกอาคารวันนี้ควรใส่หน้ากากกันฝุ่น",
+   "en": "Wear a mask outdoors as Bangkok air quality dips through Sunday.",
+   "source": "The Thaiger",
+   "url": "https://thethaiger.com/news/bangkok/pm25-bangkok-central-thailand-forecast-december-18"
+  },
+  {
+   "title": "Drivers aged 55 or under can renew Thai driving licences online from Dec 30",
+   "th": "กรมการขนส่งทางบกเปิดให้ผู้ขับขี่อายุไม่เกิน 55 ปี ที่ใบขับขี่หมดอายุไม่เกิน 1 ปี ต่อใบขับขี่ออนไลน์เต็มรูปแบบพร้อมส่งถึงบ้านได้ตั้งแต่วันที่ 30 ธ.ค. นี้ โดยต้องตรวจสายตาและขอใบรับรองแพทย์อิเล็กทรอนิกส์จากคลินิกหรือโรงพยาบาลที่ขึ้นทะเบียน",
+   "en": "Eligible drivers can skip the queue and get renewed licences by post.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40074730"
+  },
+  {
+   "title": "Thailand and UN FAO launch pilot to restore northern farmland hit by arsenic",
+   "th": "กระทรวงเกษตรฯ จับมือองค์การอาหารและการเกษตรแห่งสหประชาชาติ (FAO) เตรียมเริ่มโครงการนำร่องฟื้นฟูพื้นที่เกษตรในลุ่มน้ำกก สาย และรวก จ.เชียงใหม่และเชียงราย ในเดือน ม.ค. 2027 หลังตรวจดิน 250 จุด พบ 30 จุดเสี่ยงที่ต้องเร่งฟื้นฟู",
+   "en": "Thirty at-risk river-basin farm sites are set for urgent restoration.",
+   "source": "The Thaiger",
+   "url": "https://thethaiger.com/news/national/un-arsenic-contamination-northern-thailand"
+  },
+  {
+   "title": "State Railway approves 957 million baht for Airport Rail Link takeover",
+   "th": "การรถไฟแห่งประเทศไทยอนุมัติงบ 957 ล้านบาทสำหรับการรับโอนกิจการรถไฟฟ้าแอร์พอร์ต เรล ลิงก์ ขณะที่ท่าอากาศยานสุวรรณภูมิได้นำภาพจากกล้องวงจรปิดมาชี้แจงกรณีนักท่องเที่ยวญี่ปุ่นอ้างว่าต้องรอตรวจคนเข้าเมืองนาน 6 ชั่วโมง",
+   "en": "SRT moves ahead with the Airport Rail Link handover.",
+   "source": "The Thaiger",
+   "url": "https://thethaiger.com/video-podcasts/thailand-video-news-17-12-2026"
+  }
+ ],
+ "world": [
+  {
+   "title": "Google agrees to $1B FTC settlement, lets US schools turn off AI in Search",
+   "th": "Google ตกลงยอมความกับคณะกรรมาธิการการค้าสหรัฐฯ (FTC) ด้วยวงเงิน 1,000 ล้านดอลลาร์ เพื่อให้นักเรียนและโรงเรียนในสหรัฐฯ สามารถปิดฟีเจอร์ AI Overviews ใน Google Search ได้ หลังนักการศึกษาวิจารณ์การบังคับเปิด AI ในห้องเรียน",
+   "en": "Schools in the US can now opt out of AI summaries in Search.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/"
+  },
+  {
+   "title": "Israeli artillery fire hits UN facility in southern Syria, killing four",
+   "th": "กระสุนปืนใหญ่ของอิสราเอลตกใส่สถานที่ของสหประชาชาติทางตอนใต้ของซีเรีย ทำให้เจ้าหน้าที่ UN เสียชีวิต 4 ราย รวมถึงกำลังพลรักษาสันติภาพจากเนปาล และมีผู้บาดเจ็บอีก 12 ราย",
+   "en": "Four UN personnel were killed and 12 injured in the strike.",
+   "source": "AP via TVB News",
+   "url": "https://news.tvb.com/sc/1212358-GlobalnewshighlightsfromAP"
+  },
+  {
+   "title": "Singapore's STI slips 1.4% as local bank stocks retreat",
+   "th": "ดัชนีตลาดหุ้นสิงคโปร์ (STI) ปรับลดลง 1.41% ปิดที่ 4,687.85 จุด หลังหุ้นกลุ่มธนาคารรายใหญ่ของสิงคโปร์อ่อนตัวลงในการซื้อขายล่าสุด",
+   "en": "Bank shares weighed on Singapore's benchmark stock index.",
+   "source": "The Business Times",
+   "url": "https://www.businesstimes.com.sg/companies-markets/singapore-banks-lacklustre-showing-drags-sti-index-sinks-1-4"
+  }
+ ],
+ "social": [
+  {
+   "title": "YouTube rolls out 6 new features globally, led by Custom Feeds",
+   "th": "YouTube เปิดตัว 6 ฟีเจอร์ใหม่ทั่วโลก (17 ธ.ค.) ไฮไลต์คือ Custom Feeds ให้ผู้ใช้สร้างฟีดจัดหมวดตามความสนใจได้เอง (Premium ได้สูงสุด 8 ฟีด, ผู้ใช้ฟรี 3 ฟีด) ทั้งบน Android, iOS และเว็บ พร้อม Custom App Icons สำหรับสมาชิก Premium",
+   "why": "คนดูเลือกจัดฟีดเฉพาะทางได้เองมากขึ้น คอนเทนต์แบรนด์บน YouTube ต้องวางหมวดหมู่และคีย์เวิร์ดให้ชัดเพื่อติดฟีดเฉพาะกลุ่ม",
+   "source": "ProPakistani",
+   "url": "https://propakistani.pk/2026/12/17/youtube-premium-gets-six-new-upgrades-after-price-hike/"
+  },
+  {
+   "title": "Ngern Tid Lor hits 20.8M views on TikTok Thailand; 'The Curious Caper' sound surges",
+   "th": "ข้อมูลเรดาร์ TikTok ไทย (17 ธ.ค.) พบคลิปของ @ngerntidlor (เงินติดล้อ) แคมเปญ 'ไม่กล้าก็ไม่เปลี่ยน' ขึ้นอันดับ 1 คลิปยอดวิวสูงสุดในไทยที่ 20.8 ล้านวิว ส่วนซาวด์ 'The Curious Caper' ถูกใช้แล้วกว่า 152.8K คลิป",
+   "why": "คลิปแบรนด์ไทยสไตล์เล่าเรื่องให้กำลังใจยังกวาดยอดวิวได้มหาศาล และลองหยิบซาวด์ The Curious Caper มาจับจังหวะคลิปสั้นช่วงนี้ได้",
+   "source": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/thailand"
+  },
+  {
+   "title": "Top December TikTok formats: 'My moon my man' montage & relatable POV clips",
+   "th": "Virlo สแกน 45,060 คลิปบน TikTok และ IG เดือน ธ.ค. พบเทรนด์ 'My moon my man couple montage' นำโด่งกว่า 4,090 คลิป ตามด้วยฟอร์แมต POV 'In this town everybody goes out partying except me' (Man City ทำทะลุ 1.6M วิว) และ 'Wearing vs Styling outfit'",
+   "why": "ฟอร์แมต POV ขี้เล่นและคลิปเปรียบเทียบ Wearing vs Styling หยิบมาดัดแปลงเล่าจุดเด่นสินค้าไลฟ์สไตล์หรือมุมเบื้องหลังทีมได้ง่าย",
+   "source": "Virlo",
+   "url": "https://virlo.ai/trends/2026-12"
+  },
+  {
+   "title": "Meta urges TikTok and YouTube to match its new teen-safety standards",
+   "th": "หลังเปิดตัวระบบจำกัดเวลาและดูแลบัญชีวัยรุ่นบน IG/FB ในสหรัฐฯ Meta ออกแถลงการณ์เรียกร้องให้แพลตฟอร์มคู่แข่งอย่าง TikTok และ YouTube ใช้มาตรฐานดูแลวัยรุ่นระดับเดียวกันทั้งอุตสาหกรรม",
+   "why": "มาตรฐานความปลอดภัยเยาวชนกำลังเป็นบรรทัดฐานทุกแพลตฟอร์ม แผนคอนเทนต์และมีเดียปี 2027 ควรเช็กอายุกลุ่มเป้าหมายและ compliance ตั้งแต่บรีฟ",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+  },
+  {
+   "title": "Coca-Cola, Hershey's & Bath & Body Works top System1's 2026 US Holiday Ads",
+   "th": "System1 จัดอันดับ 20 โฆษณาเทศกาลยอดเยี่ยมของสหรัฐฯ ปี 2026 อันดับ 1 ร่วมคือ Coca-Cola 'Holidays Are Coming' และ Hershey's 'Sounds Like the Holidays' (5.9 ดาวเท่ากัน) ตามด้วย Bath & Body Works 'Season of Wonder' (5.8 ดาว) ชูสูตรสำเร็จ Character, Consistency และ Craft",
+   "why": "แคมเปญเทศกาลที่ได้คะแนนอารมณ์สูงสุดมักต่อยอดคาแรกเตอร์และความคุ้นเคยเดิมของแบรนด์ มากกว่าเปลี่ยนคอนเซ็ปต์ใหม่หมดทุกปี",
+   "source": "Roastbrief / System1",
+   "url": "https://roastbrief.us/the-three-cs-of-the-holidays-character-consistency-and-craft-define-2026s-top-us-ads/"
+  }
+ ],
+ "lifestyle": {
+  "title": "Mask & umbrella for Friday",
+  "body": "วันนี้กรุงเทพฯ อุณหภูมิราว 26–34°C มีโอกาสฝนราว 63% และฝุ่น PM2.5 เริ่มขยับสูงช่วง 18–20 ธ.ค. พกร่มกับหน้ากากกันฝุ่นติดกระเป๋าไว้ ดื่มน้ำให้พอ และอย่าลืมทานมื้อเช้าก่อนเริ่มงาน ส่วนช่วงเย็นพักในร่ม ยืดเหยียดเบาๆ หรือโยคะสบายๆ สัก 15 นาทีก็พอแล้วครับ",
+  "note": "Weather: Open-Meteo (Bangkok, 18 Dec 2026)"
+ },
+ "word": {
+  "word": "haze",
+  "pos": "n.",
+  "ipa": "/heɪz/",
+  "th": "หมอกควัน / ฝุ่นควัน",
+  "def": "thin smoke, dust, or mist in the air that makes it hard to see clearly.",
+  "ex": "Bangkok mornings can have a light haze when PM2.5 levels rise."
+ },
+ "english": {
+  "title": "Checking in at a hotel in Singapore",
+  "dialogue": [
+   [
+    "Nadda",
+    "Hi, I have a reservation under Nat."
+   ],
+   [
+    "Staff",
+    "Welcome! May I see your passport, please?"
+   ],
+   [
+    "Nadda",
+    "Here you go. Is early check-in available?"
+   ],
+   [
+    "Staff",
+    "Your room is ready now. Breakfast is from 7 to 10."
+   ],
+   [
+    "Nadda",
+    "Lovely, thank you. Could I get an extra key card?"
+   ],
+   [
+    "Staff",
+    "Of course. Here are two key cards for room 1208."
+   ]
+  ],
+  "vocab": [
+   [
+    "under [name]",
+    "จองไว้ในชื่อ..."
+   ],
+   [
+    "early check-in",
+    "เช็กอินก่อนเวลา"
+   ],
+   [
+    "extra key card",
+    "คีย์การ์ดเพิ่ม"
+   ],
+   [
+    "Here you go",
+    "นี่ครับ/ค่ะ (เวลายื่นของให้)"
+   ]
+  ],
+  "tip": {
+   "instead": "Give me one more key card.",
+   "better": "Could I get an extra key card?",
+   "why": "ใช้ Could I get... ฟังสุภาพและเป็นธรรมชาติกว่า Give me... เวลาขอของเพิ่มที่โรงแรมหรือร้านอาหาร"
+  }
+ },
+ "know": [
+  {
+   "title": "What is PM2.5?",
+   "body": "ฝุ่นละอองขนาดเล็กไม่เกิน 2.5 ไมครอน เล็กกว่าเส้นผมราว 25 เท่า จึงลอยเข้าสู่ปอดได้ง่าย วันที่ค่าฝุ่นเกินมาตรฐานควรใส่หน้ากาก N95 หรือ KF94 และเลี่ยงออกกำลังกายกลางแจ้ง"
+  },
+  {
+   "title": "What is System1's Star Rating?",
+   "body": "คะแนนวัดอารมณ์ผู้ชมโฆษณาตั้งแต่ 1 ถึง 5.9 ดาว โดยโฆษณาที่ได้เกิน 5 ดาวมักสร้างความจำแบรนด์ระยะยาวได้สูงมากผ่านการเล่าเรื่องที่อบอุ่นหรือมีคาแรกเตอร์จดจำง่าย"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1892",
+   "text": "Tchaikovsky's ballet 'The Nutcracker' premiered at the Mariinsky Theatre in Saint Petersburg, Russia."
+  },
+  {
+   "year": "2022",
+   "text": "Argentina defeated France on penalties in the FIFA World Cup final in Qatar after a dramatic 3–3 draw."
+  }
+ ],
+ "three_things": [
+  "Pack a mask today — PM2.5 is rising through Sunday",
+  "Check YouTube's new Custom Feeds & the Curious Caper TikTok sound",
+  "Practise: 'Could I get an extra key card?'"
+ ],
+ "date": "2026-12-18",
+ "weather": {
+  "max": 34,
+  "min": 26,
+  "rain": 63,
+  "uv": 6,
+  "cond": "Heavy drizzle",
+  "humidity": 90,
+  "source": "Open-Meteo",
+  "fetched": "06:28"
+ },
+ "wordsearch": {
+  "grid": [
+   "SCPFVWAOLG",
+   "PLUAKAFPJO",
+   "FIGSMHAZEO",
+   "RPAIAYNODV",
+   "BMLDPUDLAP",
+   "RMRDTHJUJI",
+   "IAESIKOMIM",
+   "CEAPNARTJV",
+   "FHMGSWREEL",
+   "MNJJJJDBUL"
+  ],
+  "words": [
+   {
+    "word": "HOTEL",
+    "cells": [
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "HAZE",
+    "cells": [
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "MASK",
+    "cells": [
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "FEED",
+    "cells": [
+     [
+      8,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "REEL",
+    "cells": [
+     [
+      8,
+      6
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "CLIP",
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "CARD",
+    "cells": [
+     [
+      7,
+      0
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "AI",
+    "cells": [
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    3,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    3,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    4,
+    3,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    6
+   ],
+   [
+    2,
+    0,
+    0,
+    1,
+    4,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    3,
+    2,
+    5,
+    6,
+    1,
+    4
+   ],
+   [
+    6,
+    1,
+    4,
+    3,
+    2,
+    5
+   ],
+   [
+    5,
+    6,
+    1,
+    4,
+    3,
+    2
+   ],
+   [
+    4,
+    3,
+    2,
+    5,
+    6,
+    1
+   ],
+   [
+    1,
+    4,
+    3,
+    2,
+    5,
+    6
+   ],
+   [
+    2,
+    5,
+    6,
+    1,
+    4,
+    3
+   ]
+  ]
+ }
+}
