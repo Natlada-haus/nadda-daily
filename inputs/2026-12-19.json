@@ -1,0 +1,191 @@
+{
+ "issue_no": 68,
+ "tagline": "กทม.เตือนฝุ่น PM2.5 ระดับสีส้มทั้ง 6 โซนวันนี้ · ไทยตอนบนเตรียมเย็นลง 2–6°C · TikTok เพิ่มฟีเจอร์ Autocut & Close Friends",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Bangkok braces for orange-level PM2.5 across all six zones on Dec 19",
+   "th": "กทม.เตือนประชาชนทั้ง 6 กลุ่มเขตเฝ้าระวังฝุ่น PM2.5 ระดับสีส้มในวันนี้ (19 ธ.ค.) เนื่องจากสภาพอากาศนิ่งและลมอ่อนทำให้ฝุ่นสะสมตัว พร้อมขอความร่วมมือหน่วยงานพิจารณา Work From Home ลดฝุ่นจราจร โดยคาดว่าสถานการณ์จะคลี่คลายช่วงสั้นๆ ก่อนกลับมาสูงอีกครั้งวันที่ 23–25 ธ.ค.",
+   "en": "BMA warns all six Bangkok zones face orange-level PM2.5 today due to stagnant air.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/thailand/bangkok/40074793"
+  },
+  {
+   "title": "Cold air from China to drop temperatures 2–6°C across upper Thailand from Sunday",
+   "th": "กรมอุตุนิยมวิทยาคาดมวลอากาศเย็นจากจีนจะแผ่ปกคลุมไทยตอนบนตั้งแต่วันอาทิตย์ถึงวันพฤหัสบดีหน้า ทำให้อุณหภูมิภาคอีสานลดลง 4–6°C ส่วนภาคเหนือ ภาคกลาง รวมกรุงเทพฯ และปริมณฑล และภาคตะวันออกลดลง 2–5°C และอาจมีฝนตกบางพื้นที่ช่วงต้นสัปดาห์",
+   "en": "Upper Thailand and Bangkok are set to cool down by 2–5°C starting Sunday.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3374670/temperatures-to-fall-by-26-degrees"
+  },
+  {
+   "title": "Planned water & power maintenance across Bangkok and metro areas Dec 19–22",
+   "th": "การประปานครหลวง (กปน.) แจ้งพื้นที่กรุงเทพฯ และสมุทรปราการบางจุดเตรียมสำรองน้ำช่วงวันที่ 19–22 ธ.ค. ขณะที่การไฟฟ้านครหลวง (กฟน.) ประกาศดับไฟชั่วคราว 35 จุดในกรุงเทพฯ นนทบุรี และสมุทรปราการ ช่วงเสาร์-อาทิตย์ที่ 19–20 ธ.ค. เพื่อปรับปรุงระบบสายส่งและหม้อแปลง",
+   "en": "MWA and MEA have scheduled localized water and power maintenance across Greater Bangkok this weekend.",
+   "source": "THAI.NEWS",
+   "url": "https://thai.news/latest"
+  },
+  {
+   "title": "TAT clarifies 200M-baht Tomorrowland Thailand funding as year-two sign-ups surge",
+   "th": "การท่องเที่ยวแห่งประเทศไทย (ททท.) ชี้แจงการสนับสนุนงบจัดงาน Tomorrowland Thailand รวม 200 ล้านบาท แบ่งจ่าย 2 งวดตามสัญญา (160 ล้านบาทก่อนงาน และ 40 ล้านบาทหลังจบงาน) ขณะที่ผู้จัดฝั่งเบลเยียมเผยยอดลงทะเบียนล่วงหน้าสำหรับปีที่ 2 ในเดือน ธ.ค. 2027 พุ่งสูงมาก",
+   "en": "TAT details its 200M-baht Tomorrowland contract as pre-registrations surge for the 2027 edition.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/blogs/news/world/40074802"
+  }
+ ],
+ "world": [
+  {
+   "title": "Bank of Japan hikes rate to 31-year high of 1.5%, ECB raises to 2.75%",
+   "th": "ธนาคารกลางญี่ปุ่น (BOJ) ปรับขึ้นอัตราดอกเบี้ยนโยบายสู่ระดับ 1.5% สูงสุดในรอบ 31 ปี และเป็นการขึ้นครั้งที่ 3 ของปี 2026 ด้านธนาคารกลางยุโรป (ECB) ขึ้นดอกเบี้ย 0.25% สู่ 2.75% เช่นกัน ขณะที่ธนาคารกลางอังกฤษ (BoE) คงดอกเบี้ยไว้ที่ 4%",
+   "en": "BOJ lifted rates to 1.5% and the ECB raised to 2.75%, while the Bank of England held at 4%.",
+   "source": "Level Headlines",
+   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+  },
+  {
+   "title": "8 nations meet in Berlin on shipping security in Black Sea, Hormuz & Red Sea",
+   "th": "รัฐมนตรีต่างประเทศจาก 8 ชาติ (เยอรมนี ฝรั่งเศส อังกฤษ อิตาลี อียิปต์ ปากีสถาน ซาอุดีอาระเบีย และตุรกี) ประชุมร่วมกันที่กรุงเบอร์ลิน เพื่อหาทางออกทางการทูตในการคุ้มครองเส้นทางเดินเรือสำคัญทั้งทะเลดำ ช่องแคบฮอร์มุซ และทะเลแดง หลังความตึงเครียดกระทบราคาพลังงานและอาหารโลก",
+   "en": "Eight foreign ministers met in Berlin to safeguard key global shipping lanes.",
+   "source": "Level Headlines",
+   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+  },
+  {
+   "title": "Ukraine unlocks all 6 EU membership reform clusters in Brussels",
+   "th": "ยูเครนปลดล็อกหมวดปฏิรูปการเข้าเป็นสมาชิกสหภาพยุโรปครบทั้ง 6 หมวดแล้วในการประชุมที่กรุงบรัสเซลส์ เปิดทางสู่การเจรจาเต็มรูปแบบครอบคลุมสิ่งแวดล้อม คมนาคม เกษตรกรรม และนโยบายภูมิภาค โดย EU ยังคงย้ำเงื่อนไขด้านหลักนิติธรรม",
+   "en": "Ukraine opened its final two EU accession reform clusters in Brussels.",
+   "source": "Level Headlines",
+   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+  }
+ ],
+ "social": [
+  {
+   "title": "TikTok adds Autocut highlight maker, customizable recaps & Close Friends sharing",
+   "th": "TikTok ปล่อยฟีเจอร์รับเทศกาลปลายปี ทั้ง 'Autocut' ช่วยตัดต่อคลิปไฮไลต์จากรูปและวิดีโอในเครื่องอัตโนมัติ ฟีเจอร์ปรับแต่ง Year-End Recap พื้นหลังโปรไฟล์ วอลเปเปอร์แชตธีมเทศกาล และการแชร์คอนเทนต์เฉพาะกลุ่ม Close Friends",
+   "why": "ใช้ฟีเจอร์ Recap และ Close Friends เป็นลูกเล่นทำคอนเทนต์สรุปปีของแบรนด์ หรือชวนลูกเพจแชร์โมเมนต์ปลายปีแบบใกล้ชิดขึ้นได้ทันที",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
+  },
+  {
+   "title": "X open-source algorithm update: 'post video' weight jumps 0 → 25 & quotes 5 → 7",
+   "th": "โค้ดอัลกอริทึมแบบเปิดของ X ที่อัปเดตเมื่อวันที่ 15 ธ.ค. เผยการปรับน้ำหนักฟีด For You ครั้งใหญ่ โดยเปิดสัญญาณ 'post video' จาก 0 เป็น 25 และเพิ่มน้ำหนักการ Quote จาก 5 เป็น 7 พร้อมเพิ่มบทลงโทษเมื่อผู้ใช้กด 'Not interested'",
+   "why": "ถ้าวางแผนคอนเทนต์บน X ช่วงนี้ วิดีโอสั้นและโพสต์ที่กระตุ้นให้คน Quote ต่อยอดความเห็นจะได้เปรียบเรื่อง Reach สูงกว่าโพสต์ข้อความล้วนอย่างชัดเจน",
+   "source": "LaunchKudos",
+   "url": "https://launchkudos.com/news/x-algorithm-weights-december-2026"
+  },
+  {
+   "title": "Marketing Brew's 2026 Social Trends: Craftsmanship & offline moments beat AI slop",
+   "th": "Marketing Brew สรุปเทรนด์โซเชียลมาร์เก็ตติ้งแห่งปี 2026 ชี้ว่าท่ามกลางกระแสคอนเทนต์ AI ล้นฟีด ('AI slop') แบรนด์ที่ชนะใจผู้ชมคือแบรนด์ที่เน้นงานคราฟต์จริงใจ ความเรียล ไม่ปรุงแต่งเกินจริง และการชวนคนออกมาเจอกันในโลกออฟไลน์",
+   "why": "เป็นแกนสำคัญสำหรับวางแผนคอนเทนต์ปี 2027: ลดงานที่ดูสำเร็จรูปเกินไป แล้วเพิ่มเบื้องหลังงานจริง เรื่องราวคนจริง และกิจกรรมที่เชื่อมออนไลน์สู่ออฟไลน์",
+   "source": "Marketing Brew",
+   "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026"
+  },
+  {
+   "title": "ELLE Thailand: 'Thai Culture Goes Viral' 2026 — Gen Z remixes Thai identity",
+   "th": "ELLE Thailand ย้อนปรากฏการณ์ไวรัลวัฒนธรรมไทยตลอดปี 2026 ที่คนรุ่นใหม่นำความเป็นไทยมาตีความใหม่จนฮิตทั่วฟีด ตั้งแต่กระแสเพลง 'Bangkok City' สไบแมตช์ยีนส์ มาลัยรัดเกล้า ถือดอกบัวเช็กอินปากคลองตลาด ไปจนถึงแต่งชุดไทยถ่ายรูปบัตรประชาชน",
+   "why": "อินไซต์ทองของตลาดไทย: หยิบวัฒนธรรมไทยมาผสมความสนุกแบบโมเดิร์นในชีวิตประจำวันจะจุดติดไวและแชร์ต่อได้ง่ายกว่าการสื่อสารแบบทางการ",
+   "source": "ELLE Thailand",
+   "url": "https://ellethailand.com/2026-thai-culture-goes-viral/"
+  },
+  {
+   "title": "Instagram's 90-minute long-form videos open new space for brand storytelling",
+   "th": "Vavo Digital วิเคราะห์โอกาสจากฟีเจอร์วิดีโอยาวสูงสุด 90 นาทีบน Instagram ที่เปิดให้ครีเอเตอร์และแบรนด์สร้างคอนเทนต์เชิงลึกอย่างมินิสารคดี เบื้องหลังแคมเปญ หรือรายการพูดคุยโดยไม่ต้องโยกผู้ชมออกไปแพลตฟอร์มอื่น",
+   "why": "เหมาะกับแคมเปญที่ต้องการเล่าเรื่องแบรนด์ลึกๆ หรือรีวิวสินค้าแบบเจาะลึก (เช่น ยานยนต์หรือไลฟ์สไตล์) ควบคู่กับ Reels สั้นที่ทำหน้าที่ดึงคนเข้าช่อง",
+   "source": "Vavo Digital",
+   "url": "https://vavodigital.com/instagram-90-minute-videos-brand-campaigns/"
+  }
+ ],
+ "lifestyle": {
+  "title": "Cozy Saturday indoors — dusty air & light drizzle",
+  "body": "วันเสาร์นี้กรุงเทพฯ อุณหภูมิราว 25–33°C มีฝนปรอยๆ โอกาสฝนราว 62% และฝุ่น PM2.5 อยู่ระดับสีส้มทั้ง 6 โซน ถ้าออกข้างนอกอย่าลืมพกหน้ากากกันฝุ่นกับร่มติดตัวนะครับ ส่วนถ้าพักอยู่บ้าน ลองยืดเหยียดเบาๆ หรือโยคะสบายๆ สัก 15 นาที ทานมื้อเช้าให้เรียบร้อย แล้วค่อยๆ เตรียมลิสต์ของทริปสิงคโปร์สัปดาห์หน้าแบบไม่รีบครับ",
+  "note": "Weather: wttr.in (Bangkok, 19 Dec 2026)"
+ },
+ "word": {
+  "word": "stagnant",
+  "pos": "adj.",
+  "ipa": "/ˈstæɡ.nənt/",
+  "th": "นิ่ง ไม่ไหลเวียน / ซบเซา",
+  "def": "not flowing or moving, especially of air or water; or not growing or developing.",
+  "ex": "Stagnant winter air often traps PM2.5 over Bangkok until stronger winds arrive."
+ },
+ "english": {
+  "title": "Ordering coffee & brunch at a Singapore café",
+  "dialogue": [
+   [
+    "Nadda",
+    "Hi! Do you have a table for two by the window?"
+   ],
+   [
+    "Staff",
+    "Sure, right this way. Would you like to start with drinks?"
+   ],
+   [
+    "Nadda",
+    "Yes please — an iced oat latte, less sweet."
+   ],
+   [
+    "Staff",
+    "Got it. Anything to eat? Our sourdough toast is popular."
+   ],
+   [
+    "Nadda",
+    "Sounds great! Could we share the avocado toast and a slice of pizza?"
+   ],
+   [
+    "Staff",
+    "Of course. I'll bring your latte right out."
+   ]
+  ],
+  "vocab": [
+   [
+    "right this way",
+    "เชิญทางนี้เลยครับ/ค่ะ"
+   ],
+   [
+    "less sweet",
+    "หวานน้อย"
+   ],
+   [
+    "popular",
+    "เมนูยอดนิยม"
+   ],
+   [
+    "share [a dish]",
+    "สั่งมาแบ่งกันทาน"
+   ]
+  ],
+  "tip": "ในคาเฟ่สิงคโปร์สั่งกาแฟหวานน้อยใช้คำว่า 'less sweet' หรือถ้าเป็นร้านโกปี๊ท้องถิ่นจะพูดว่า 'siew dai' (เสี่ยวไต่ = หวานน้อย) ได้เลยครับ"
+ },
+ "know": [
+  {
+   "title": "What is a 'basis point' (bps)?",
+   "body": "หน่วยวัดอัตราดอกเบี้ยที่ธนาคารกลางทั่วโลกใช้ โดย 100 basis points เท่ากับ 1% ดังนั้นเวลาข่าวบอกว่า ECB ขึ้นดอกเบี้ย 25 bps จึงหมายถึงการปรับขึ้น 0.25% นั่นเองครับ"
+  },
+  {
+   "title": "Why does PM2.5 spike right before cool weather?",
+   "body": "ก่อนลมหนาวพัดเข้ามาเต็มตัว มักเกิดภาวะ 'อากาศปิด' ที่ลมอ่อนและชั้นอากาศเย็นกดทับอากาศอุ่นใกล้พื้นดินไว้ ทำให้ฝุ่นควันลอยขึ้นไม่ได้และสะสมตัวสูงชั่วคราว ก่อนจะค่อยๆ จางลงเมื่อลมแรงขึ้นครับ"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1843",
+   "text": "Charles Dickens' novella 'A Christmas Carol' was first published in London, helping shape modern holiday traditions."
+  },
+  {
+   "year": "1997",
+   "text": "James Cameron's 'Titanic' opened in North American cinemas, going on to become the first film to pass $1 billion at the global box office."
+  }
+ ],
+ "three_things": [
+  "Wear a mask outdoors today — orange-level PM2.5 across all 6 Bangkok zones",
+  "Note X's Dec 15 algorithm shift (video 0→25, quotes 5→7) & TikTok's new Autocut",
+  "Practise: 'An iced oat latte, less sweet, please.'"
+ ],
+ "wordsearch_words": [
+  "COOL",
+  "DUST",
+  "CAFE",
+  "REEL",
+  "CLIP",
+  "RATE",
+  "SHIP",
+  "VIBE"
+ ]
+}
