@@ -1,255 +1,263 @@
 {
- "issue_no": 68,
- "tagline": "กทม.เตือนฝุ่น PM2.5 ระดับสีส้มทั้ง 6 โซนวันนี้ · ไทยตอนบนเตรียมเย็นลง 2–6°C · TikTok เพิ่มฟีเจอร์ Autocut & Close Friends",
+ "issue_no": 69,
+ "tagline": "ลมแรงเริ่มพัดช่วยคลายฝุ่น กทม. 20–22 ธ.ค. · ต้นทุนสุขภาพจากฝุ่นไทยแตะ 3 แสนล้าน/ปี · YouTube Shorts บนจอทีวีทะลุ 2 พันล้าน ชม./เดือน",
  "thailand": [
   {
    "lead": true,
-   "title": "Bangkok braces for orange-level PM2.5 across all six zones on Dec 19",
-   "th": "กทม.เตือนประชาชนทั้ง 6 กลุ่มเขตเฝ้าระวังฝุ่น PM2.5 ระดับสีส้มในวันนี้ (19 ธ.ค.) เนื่องจากสภาพอากาศนิ่งและลมอ่อนทำให้ฝุ่นสะสมตัว พร้อมขอความร่วมมือหน่วยงานพิจารณา Work From Home ลดฝุ่นจราจร โดยคาดว่าสถานการณ์จะคลี่คลายช่วงสั้นๆ ก่อนกลับมาสูงอีกครั้งวันที่ 23–25 ธ.ค.",
-   "en": "BMA warns all six Bangkok zones face orange-level PM2.5 today due to stagnant air.",
+   "title": "Bang Khen and Lak Si hit hardest by PM2.5; stronger winds to bring relief Dec 20–22",
+   "th": "รายงานคุณภาพอากาศ กทม. เมื่อวันเสาร์ (19 ธ.ค.) พบเขตบางเขนมีค่าฝุ่น PM2.5 สูงสุดที่ 53.5 มคก./ลบ.ม. เกินค่ามาตรฐาน (37.5 มคก./ลบ.ม.) เกือบ 43% และสถานีตรวจวัดฝั่งเหนือของกรุงเทพฯ เกินเกณฑ์ทุกจุด โดยทางการแนะใส่หน้ากาก N95 และคาดว่าลมที่แรงขึ้นช่วงวันที่ 20–22 ธ.ค. จะช่วยพัดพาฝุ่นให้คลี่คลายลง",
+   "en": "Bang Khen peaked at 53.5 µg/m³ on Saturday, but stronger winds are forecast to ease Bangkok's haze from today through Dec 22.",
    "source": "The Nation",
-   "url": "https://www.nationthailand.com/thailand/bangkok/40074793"
+   "url": "https://www.nationthailand.com/health-wellness/40074813"
   },
   {
-   "title": "Cold air from China to drop temperatures 2–6°C across upper Thailand from Sunday",
-   "th": "กรมอุตุนิยมวิทยาคาดมวลอากาศเย็นจากจีนจะแผ่ปกคลุมไทยตอนบนตั้งแต่วันอาทิตย์ถึงวันพฤหัสบดีหน้า ทำให้อุณหภูมิภาคอีสานลดลง 4–6°C ส่วนภาคเหนือ ภาคกลาง รวมกรุงเทพฯ และปริมณฑล และภาคตะวันออกลดลง 2–5°C และอาจมีฝนตกบางพื้นที่ช่วงต้นสัปดาห์",
-   "en": "Upper Thailand and Bangkok are set to cool down by 2–5°C starting Sunday.",
+   "title": "Annual healthcare cost of Thai air pollution put at 300 billion baht",
+   "th": "กระทรวงพาณิชย์ประเมินผลกระทบฝุ่น PM2.5 สร้างความเสียหายต่อเศรษฐกิจไทยรวมราว 4.53 หมื่นล้านดอลลาร์ (1.55 ล้านล้านบาท) ต่อปี โดยเฉพาะภาระค่าใช้จ่ายด้านสุขภาพและค่าครองชีพของประชาชนทั้งหน้ากากและการรักษาพยาบาลที่เพิ่มขึ้นสูงถึง 3 แสนล้านบาทต่อปี",
+   "en": "Thailand's Commerce Ministry puts the annual healthcare burden from air pollution at 300 billion baht.",
    "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3374670/temperatures-to-fall-by-26-degrees"
+   "url": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn"
   },
   {
-   "title": "Planned water & power maintenance across Bangkok and metro areas Dec 19–22",
-   "th": "การประปานครหลวง (กปน.) แจ้งพื้นที่กรุงเทพฯ และสมุทรปราการบางจุดเตรียมสำรองน้ำช่วงวันที่ 19–22 ธ.ค. ขณะที่การไฟฟ้านครหลวง (กฟน.) ประกาศดับไฟชั่วคราว 35 จุดในกรุงเทพฯ นนทบุรี และสมุทรปราการ ช่วงเสาร์-อาทิตย์ที่ 19–20 ธ.ค. เพื่อปรับปรุงระบบสายส่งและหม้อแปลง",
-   "en": "MWA and MEA have scheduled localized water and power maintenance across Greater Bangkok this weekend.",
-   "source": "THAI.NEWS",
-   "url": "https://thai.news/latest"
+   "title": "Thai dengue deaths rise to 56 even as total cases fall 28%",
+   "th": "กรมควบคุมโรคเผยยอดผู้เสียชีวิตจากไข้เลือดออกในไทยปีนี้เพิ่มเป็น 56 ราย สูงกว่าทั้งปี 2025 ที่มี 47 ราย แม้จำนวนผู้ป่วยสะสมจะลดลง 28% จาก 57,440 รายในปีก่อน โดยกลุ่มเด็กอายุ 10–14 ปีมีอัตราการติดเชื้อสูงสุด ทางการเร่งคุมเข้มพื้นที่ภาคใต้และภาคกลาง",
+   "en": "Thailand has recorded 56 dengue deaths this year, surpassing last year's 47 despite a 28% drop in overall cases.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3375285/thai-dengue-deaths-rise-but-total-cases-down-28"
   },
   {
-   "title": "TAT clarifies 200M-baht Tomorrowland Thailand funding as year-two sign-ups surge",
-   "th": "การท่องเที่ยวแห่งประเทศไทย (ททท.) ชี้แจงการสนับสนุนงบจัดงาน Tomorrowland Thailand รวม 200 ล้านบาท แบ่งจ่าย 2 งวดตามสัญญา (160 ล้านบาทก่อนงาน และ 40 ล้านบาทหลังจบงาน) ขณะที่ผู้จัดฝั่งเบลเยียมเผยยอดลงทะเบียนล่วงหน้าสำหรับปีที่ 2 ในเดือน ธ.ค. 2027 พุ่งสูงมาก",
-   "en": "TAT details its 200M-baht Tomorrowland contract as pre-registrations surge for the 2027 edition.",
+   "title": "Two royal processions mark Queen Sirikit's final cremation rites",
+   "th": "เมื่อวันเสาร์ที่ 19 ธ.ค. มีการจัดริ้วขบวนพระบรมราชอิสริยยศ 2 ริ้วขบวน ในพระราชพิธีวันสุดท้ายของการถวายพระเพลิงพระบรมศพสมเด็จพระบรมราชชนนีพันปีหลวง โดยอัญเชิญพระบรมอัฐิประดิษฐาน ณ พระบรมมหาราชวังในเวลาเที่ยง และประกอบพิธีบรรจุพระบรมราชสรีรางคาร ณ พระอารามหลวง 2 แห่งในเวลา 17.00 น.",
+   "en": "Two royal processions on Saturday marked the final day of Queen Sirikit's cremation rites in Bangkok.",
    "source": "The Nation",
-   "url": "https://www.nationthailand.com/blogs/news/world/40074802"
+   "url": "https://www.nationthailand.com/news/general/40074808"
   }
  ],
  "world": [
   {
-   "title": "Bank of Japan hikes rate to 31-year high of 1.5%, ECB raises to 2.75%",
-   "th": "ธนาคารกลางญี่ปุ่น (BOJ) ปรับขึ้นอัตราดอกเบี้ยนโยบายสู่ระดับ 1.5% สูงสุดในรอบ 31 ปี และเป็นการขึ้นครั้งที่ 3 ของปี 2026 ด้านธนาคารกลางยุโรป (ECB) ขึ้นดอกเบี้ย 0.25% สู่ 2.75% เช่นกัน ขณะที่ธนาคารกลางอังกฤษ (BoE) คงดอกเบี้ยไว้ที่ 4%",
-   "en": "BOJ lifted rates to 1.5% and the ECB raised to 2.75%, while the Bank of England held at 4%.",
-   "source": "Level Headlines",
-   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+   "title": "Christopher Nolan's 'The Odyssey' leads 99th Oscars shortlists with 7 mentions",
+   "th": "ภาพยนตร์มหากาพย์ 'The Odyssey' ของผู้กำกับคริสโตเฟอร์ โนแลน (Universal Pictures) ขึ้นแท่นนำโผรอบคัดเลือก (Shortlists) รางวัลออสการ์ครั้งที่ 99 โดยติดโผมากถึง 7 สาขา ขณะที่ 'Dune: Part Three' ก็ติดโผเข้าชิงหลายสาขาเช่นกัน",
+   "en": "Christopher Nolan's 'The Odyssey' tops the 99th Academy Awards shortlists with seven category mentions.",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/timlammers/2026/12/15/the-odyssey-leads-oscar-nominee-shortlists-with-mentions-in-7-categories/"
   },
   {
-   "title": "8 nations meet in Berlin on shipping security in Black Sea, Hormuz & Red Sea",
-   "th": "รัฐมนตรีต่างประเทศจาก 8 ชาติ (เยอรมนี ฝรั่งเศส อังกฤษ อิตาลี อียิปต์ ปากีสถาน ซาอุดีอาระเบีย และตุรกี) ประชุมร่วมกันที่กรุงเบอร์ลิน เพื่อหาทางออกทางการทูตในการคุ้มครองเส้นทางเดินเรือสำคัญทั้งทะเลดำ ช่องแคบฮอร์มุซ และทะเลแดง หลังความตึงเครียดกระทบราคาพลังงานและอาหารโลก",
-   "en": "Eight foreign ministers met in Berlin to safeguard key global shipping lanes.",
-   "source": "Level Headlines",
-   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+   "title": "G20 Miami sets 'Back to Basics' pro-growth tone for 2027 amid US–China risks",
+   "th": "การประชุมสุดยอดผู้นำ G20 ที่ไมอามี (14–15 ธ.ค.) วางแนวทางเศรษฐกิจปี 2027 ภายใต้ธีม 'Back to Basics' เน้นลดกฎระเบียบที่เป็นอุปสรรคเพื่อหนุนการเติบโต แต่ตลาดโลกยังจับตาความเสี่ยงจากการหมดอายุของข้อตกลงสงบศึกการค้าสหรัฐฯ–จีน มาตรการคุมชิป และห่วงโซ่อุปทาน",
+   "en": "The G20 Miami summit backed a pro-growth 2027 agenda, though US–China trade and chip-curb risks still cloud markets.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/news/world/40074824"
   },
   {
-   "title": "Ukraine unlocks all 6 EU membership reform clusters in Brussels",
-   "th": "ยูเครนปลดล็อกหมวดปฏิรูปการเข้าเป็นสมาชิกสหภาพยุโรปครบทั้ง 6 หมวดแล้วในการประชุมที่กรุงบรัสเซลส์ เปิดทางสู่การเจรจาเต็มรูปแบบครอบคลุมสิ่งแวดล้อม คมนาคม เกษตรกรรม และนโยบายภูมิภาค โดย EU ยังคงย้ำเงื่อนไขด้านหลักนิติธรรม",
-   "en": "Ukraine opened its final two EU accession reform clusters in Brussels.",
-   "source": "Level Headlines",
-   "url": "https://levelheadlines.com/briefs/2026-12-18/"
+   "title": "Spot gold slips on stronger dollar as traders price in January US rate-hike odds",
+   "th": "ราคาทองคำสปอตในตลาดนิวยอร์กปิดสัปดาห์ราว 3,657.16 ดอลลาร์ต่อออนซ์ ลดลงกว่า 2% ในรอบสัปดาห์และติดลบเป็นสัปดาห์ที่ 2 ติดต่อกัน หลังดอลลาร์และบอนด์ยีลด์ปรับตัวสูงขึ้น โดยนักลงทุนประเมินโอกาสที่สหรัฐฯ จะขึ้นดอกเบี้ยในเดือน ม.ค. ไว้สูงถึง 85%",
+   "en": "Spot gold traded near $3,657/oz for a second weekly drop as markets priced in an 85% chance of a January US rate rise.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/business/trading-investment/40074806"
   }
  ],
  "social": [
   {
-   "title": "TikTok adds Autocut highlight maker, customizable recaps & Close Friends sharing",
-   "th": "TikTok ปล่อยฟีเจอร์รับเทศกาลปลายปี ทั้ง 'Autocut' ช่วยตัดต่อคลิปไฮไลต์จากรูปและวิดีโอในเครื่องอัตโนมัติ ฟีเจอร์ปรับแต่ง Year-End Recap พื้นหลังโปรไฟล์ วอลเปเปอร์แชตธีมเทศกาล และการแชร์คอนเทนต์เฉพาะกลุ่ม Close Friends",
-   "why": "ใช้ฟีเจอร์ Recap และ Close Friends เป็นลูกเล่นทำคอนเทนต์สรุปปีของแบรนด์ หรือชวนลูกเพจแชร์โมเมนต์ปลายปีแบบใกล้ชิดขึ้นได้ทันที",
+   "title": "Meta 2026 wrap: Muse AI agent hits smart glasses in US beta alongside IG Restyle & teen standards",
+   "th": "Meta สรุปไฮไลต์ปี 2026 เมื่อ 18 ธ.ค. ชูการปล่อย Muse ผู้ช่วย AI ส่วนตัวลงแว่นตา Meta AI Glasses (เบต้าในสหรัฐฯ) พร้อมโมเดลสร้าง/ตัดต่อวิดีโอใหม่ในฟีเจอร์ Restyle บน Instagram และแอป Edits ควบคู่กับการประกาศมาตรฐานความปลอดภัยวัยรุ่นชุดใหม่บน IG และ Facebook",
+   "why": "ฟีเจอร์ Restyle และ Edits ช่วยทีมทำคลิป Story/Reels ได้ไวขึ้นมาก แต่แบรนด์ที่มีกลุ่มเป้าหมายวัยรุ่นต้องจับตาเกณฑ์ความปลอดภัยใหม่ของ Meta ที่อาจกระทบการเข้าถึงกลุ่มนี้",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+  },
+  {
+   "title": "YouTube CTV 2026 stats: 2B+ hours of Shorts & 900M+ hours of podcasts watched monthly on TV",
+   "th": "YouTube เปิดเผยสถิติการรับชมผ่านหน้าจอทีวี (Connected TV) ปี 2026 พบว่าคนดู YouTube Shorts บนทีวีทะลุ 2,000 ล้านชั่วโมงต่อเดือน และรับชมพอดแคสต์กว่า 900 ล้านชั่วโมงต่อเดือน พร้อมปรับระบบนับยอด Co-view สำหรับการดูร่วมกันหน้าจอเดียว",
+   "why": "คลิปสั้นและพอดแคสต์ไม่ได้ถูกดูแค่บนมือถือแล้ว การวางฟอนต์ใหญ่ชัดและจังหวะภาพที่ดูสบายตาบนจอทีวีช่วยเพิ่มโอกาสเข้าถึงกลุ่มครอบครัวและยอดดูซ้ำได้ดีขึ้น",
    "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
+   "url": "https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980/"
   },
   {
-   "title": "X open-source algorithm update: 'post video' weight jumps 0 → 25 & quotes 5 → 7",
-   "th": "โค้ดอัลกอริทึมแบบเปิดของ X ที่อัปเดตเมื่อวันที่ 15 ธ.ค. เผยการปรับน้ำหนักฟีด For You ครั้งใหญ่ โดยเปิดสัญญาณ 'post video' จาก 0 เป็น 25 และเพิ่มน้ำหนักการ Quote จาก 5 เป็น 7 พร้อมเพิ่มบทลงโทษเมื่อผู้ใช้กด 'Not interested'",
-   "why": "ถ้าวางแผนคอนเทนต์บน X ช่วงนี้ วิดีโอสั้นและโพสต์ที่กระตุ้นให้คน Quote ต่อยอดความเห็นจะได้เปรียบเรื่อง Reach สูงกว่าโพสต์ข้อความล้วนอย่างชัดเจน",
-   "source": "LaunchKudos",
-   "url": "https://launchkudos.com/news/x-algorithm-weights-december-2026"
+   "title": "TikTok Thailand radar: Downy hits 62.5M views as holiday & local Isan sounds lead",
+   "th": "เรดาร์ TikTok ไทย (19 ธ.ค.) จาก Endless เผยคลิปแบรนด์ @downyth_official สเปรย์ฉีดผ้าหอมกวาดยอดวิว 62.5M ขณะที่แผ่นเสียงฮิตในไทยนำโดย 'All I Want for Christmas Is You' (18.4M คลิป), 'The Curious Caper' (156.4K คลิป) และเสียงต้นฉบับอีสาน 'baomee1' (107.9K คลิป)",
+   "why": "สัปดาห์ก่อนคริสต์มาส คอนเทนต์แบรนด์ที่หยิบแผ่นเสียงเทศกาลหรือเสียงจังหวะสนุกแบบโลคอลไทยมาเล่นกับปัญหาชีวิตประจำวัน (เช่น กลิ่นผ้า) กำลังได้แรงดันฟีดสูงมาก",
+   "source": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/thailand/songs"
   },
   {
-   "title": "Marketing Brew's 2026 Social Trends: Craftsmanship & offline moments beat AI slop",
-   "th": "Marketing Brew สรุปเทรนด์โซเชียลมาร์เก็ตติ้งแห่งปี 2026 ชี้ว่าท่ามกลางกระแสคอนเทนต์ AI ล้นฟีด ('AI slop') แบรนด์ที่ชนะใจผู้ชมคือแบรนด์ที่เน้นงานคราฟต์จริงใจ ความเรียล ไม่ปรุงแต่งเกินจริง และการชวนคนออกมาเจอกันในโลกออฟไลน์",
-   "why": "เป็นแกนสำคัญสำหรับวางแผนคอนเทนต์ปี 2027: ลดงานที่ดูสำเร็จรูปเกินไป แล้วเพิ่มเบื้องหลังงานจริง เรื่องราวคนจริง และกิจกรรมที่เชื่อมออนไลน์สู่ออฟไลน์",
-   "source": "Marketing Brew",
-   "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026"
+   "title": "Global TikTok formats Dec 2026: 'Wearing vs Styling' & 'My moon my man' montages surge",
+   "th": "Virlo สแกนคลิป TikTok และ IG กว่า 47,000 คลิปในเดือน ธ.ค. 2026 พบเทรนด์ขาขึ้นอันดับ 1 คือ 'My moon my man couple montage' (4,353 คลิป) ตามด้วยมีม 'In this town everybody goes out partying except me' (1,814 คลิป) และฟอร์แมต 'Wearing vs Styling outfit' (1,569 คลิป)",
+   "why": "ฟอร์แมต 'Wearing vs Styling' ปรับเข้ากับสินค้าแบรนด์ได้หลากหลายมาก ไม่ว่าจะแฟชั่น ไลฟ์สไตล์ หรือรีวิวรถ/แกดเจ็ต แค่เทียบให้เห็นชัดใน 10 วินาทีว่า 'ใช้แบบธรรมดา vs ใช้แบบมีสไตล์' ต่างกันยังไง",
+   "source": "Virlo",
+   "url": "https://virlo.ai/trends/2026-12"
   },
   {
-   "title": "ELLE Thailand: 'Thai Culture Goes Viral' 2026 — Gen Z remixes Thai identity",
-   "th": "ELLE Thailand ย้อนปรากฏการณ์ไวรัลวัฒนธรรมไทยตลอดปี 2026 ที่คนรุ่นใหม่นำความเป็นไทยมาตีความใหม่จนฮิตทั่วฟีด ตั้งแต่กระแสเพลง 'Bangkok City' สไบแมตช์ยีนส์ มาลัยรัดเกล้า ถือดอกบัวเช็กอินปากคลองตลาด ไปจนถึงแต่งชุดไทยถ่ายรูปบัตรประชาชน",
-   "why": "อินไซต์ทองของตลาดไทย: หยิบวัฒนธรรมไทยมาผสมความสนุกแบบโมเดิร์นในชีวิตประจำวันจะจุดติดไวและแชร์ต่อได้ง่ายกว่าการสื่อสารแบบทางการ",
-   "source": "ELLE Thailand",
-   "url": "https://ellethailand.com/2026-thai-culture-goes-viral/"
-  },
-  {
-   "title": "Instagram's 90-minute long-form videos open new space for brand storytelling",
-   "th": "Vavo Digital วิเคราะห์โอกาสจากฟีเจอร์วิดีโอยาวสูงสุด 90 นาทีบน Instagram ที่เปิดให้ครีเอเตอร์และแบรนด์สร้างคอนเทนต์เชิงลึกอย่างมินิสารคดี เบื้องหลังแคมเปญ หรือรายการพูดคุยโดยไม่ต้องโยกผู้ชมออกไปแพลตฟอร์มอื่น",
-   "why": "เหมาะกับแคมเปญที่ต้องการเล่าเรื่องแบรนด์ลึกๆ หรือรีวิวสินค้าแบบเจาะลึก (เช่น ยานยนต์หรือไลฟ์สไตล์) ควบคู่กับ Reels สั้นที่ทำหน้าที่ดึงคนเข้าช่อง",
-   "source": "Vavo Digital",
-   "url": "https://vavodigital.com/instagram-90-minute-videos-brand-campaigns/"
+   "title": "Coca-Cola's AI Christmas ad tops System1's 2026 UK ranking; luxury brands bet on human craft",
+   "th": "ผลจัดอันดับโฆษณาคริสต์มาสอังกฤษปี 2026 จาก System1 พบว่า 'Holidays Are Coming' เวอร์ชัน AI ของ Coca-Cola คว้าอันดับ 1 ที่ 5.9 ดาว เฉือน Morrisons ด้วยคะแนน Spike (1.70 vs 1.68) ขณะที่แบรนด์หรูอย่าง Dior, Prada และ Gucci สวนกระแสด้วยการชูแอนิเมชันวาดมือและซูเปอร์สตาร์ (Mariah Carey)",
+   "why": "บทเรียนชัดๆ สำหรับแผนคอนเทนต์ปีหน้า: AI เวิร์กมากเมื่อแบรนด์มี Brand Asset แข็งแรงติดตาอยู่แล้ว แต่ถ้าแบรนด์ขายอารมณ์และความพรีเมียม งานคราฟต์และคาแรกเตอร์มนุษย์ยังสร้างความต่างได้เหนือกว่า",
+   "source": "BannerTag",
+   "url": "https://www.bannertag.com/christmas-ads-2026/"
   }
  ],
  "lifestyle": {
-  "title": "Cozy Saturday indoors — dusty air & light drizzle",
-  "body": "วันเสาร์นี้กรุงเทพฯ อุณหภูมิราว 25–33°C มีฝนปรอยๆ โอกาสฝนราว 62% และฝุ่น PM2.5 อยู่ระดับสีส้มทั้ง 6 โซน ถ้าออกข้างนอกอย่าลืมพกหน้ากากกันฝุ่นกับร่มติดตัวนะครับ ส่วนถ้าพักอยู่บ้าน ลองยืดเหยียดเบาๆ หรือโยคะสบายๆ สัก 15 นาที ทานมื้อเช้าให้เรียบร้อย แล้วค่อยๆ เตรียมลิสต์ของทริปสิงคโปร์สัปดาห์หน้าแบบไม่รีบครับ",
-  "note": "Weather: wttr.in (Bangkok, 19 Dec 2026)"
+  "title": "Breezier Sunday ahead — prep gently for Singapore week",
+  "body": "วันอาทิตย์นี้กรุงเทพฯ อุณหภูมิราว 26–32°C มีฝนประปรายเล็กน้อย (โอกาสฝน 21%) และลมเริ่มแรงขึ้นช่วยไล่ฝุ่น PM2.5 ช่วงวันที่ 20–22 ธ.ค. เหมาะกับการทานมื้อเช้าอุ่นๆ ก่อนออกไปเดินเล่นเบาๆ หรือยืดเหยียดสบายๆ แล้วค่อยๆ เช็กแพลนเสื้อผ้ากับคาเฟ่สำหรับทริปสิงคโปร์สุดสัปดาห์หน้า (26–28 ธ.ค.) แบบไม่ต้องรีบครับ",
+  "note": "Weather: wttr.in (Bangkok, 20 Dec 2026)"
  },
  "word": {
-  "word": "stagnant",
-  "pos": "adj.",
-  "ipa": "/ˈstæɡ.nənt/",
-  "th": "นิ่ง ไม่ไหลเวียน / ซบเซา",
-  "def": "not flowing or moving, especially of air or water; or not growing or developing.",
-  "ex": "Stagnant winter air often traps PM2.5 over Bangkok until stronger winds arrive."
+  "word": "respite",
+  "pos": "n.",
+  "ipa": "/ˈres.paɪt/",
+  "th": "ช่วงพักหายใจ / การผ่อนคลายชั่วคราว",
+  "def": "a short period of rest or relief from something difficult or unpleasant.",
+  "ex": "Stronger winds from Sunday should bring a brief respite from Bangkok's PM2.5 haze."
  },
  "english": {
-  "title": "Ordering coffee & brunch at a Singapore café",
+  "title": "Asking for MRT directions in Singapore",
   "dialogue": [
    [
     "Nadda",
-    "Hi! Do you have a table for two by the window?"
+    "Excuse me, does this train go to Orchard?"
    ],
    [
-    "Staff",
-    "Sure, right this way. Would you like to start with drinks?"
-   ],
-   [
-    "Nadda",
-    "Yes please — an iced oat latte, less sweet."
-   ],
-   [
-    "Staff",
-    "Got it. Anything to eat? Our sourdough toast is popular."
+    "Local",
+    "Not directly — take the red line two stops to Dhoby Ghaut, then transfer."
    ],
    [
     "Nadda",
-    "Sounds great! Could we share the avocado toast and a slice of pizza?"
+    "Got it! Is Dhoby Ghaut an easy interchange?"
    ],
    [
-    "Staff",
-    "Of course. I'll bring your latte right out."
+    "Local",
+    "Super easy, just follow the brown signs for the Thomson-East Coast Line."
+   ],
+   [
+    "Nadda",
+    "Thanks so much! And which exit is closest to ION Orchard?"
+   ],
+   [
+    "Local",
+    "Take Exit 2 — it leads straight into the mall."
    ]
   ],
   "vocab": [
    [
-    "right this way",
-    "เชิญทางนี้เลยครับ/ค่ะ"
+    "interchange",
+    "สถานีจุดเชื่อมต่อรถไฟฟ้า"
    ],
    [
-    "less sweet",
-    "หวานน้อย"
+    "transfer",
+    "เปลี่ยนสายรถไฟฟ้า"
    ],
    [
-    "popular",
-    "เมนูยอดนิยม"
+    "follow the signs",
+    "เดินตามป้ายบอกทาง"
    ],
    [
-    "share [a dish]",
-    "สั่งมาแบ่งกันทาน"
+    "leads straight into",
+    "เชื่อมตรงเข้าไปยัง..."
    ]
   ],
-  "tip": "ในคาเฟ่สิงคโปร์สั่งกาแฟหวานน้อยใช้คำว่า 'less sweet' หรือถ้าเป็นร้านโกปี๊ท้องถิ่นจะพูดว่า 'siew dai' (เสี่ยวไต่ = หวานน้อย) ได้เลยครับ"
+  "tip": "รถไฟฟ้า MRT สิงคโปร์แตะบัตรเครดิต/เดบิต Contactless (Visa/Mastercard) หรือ Apple Pay เข้า-ออกได้เลยไม่ต้องซื้อบัตรแยก แค่ใช้บัตรใบเดิมตอน Tap in และ Tap out ครับ"
  },
  "know": [
   {
-   "title": "What is a 'basis point' (bps)?",
-   "body": "หน่วยวัดอัตราดอกเบี้ยที่ธนาคารกลางทั่วโลกใช้ โดย 100 basis points เท่ากับ 1% ดังนั้นเวลาข่าวบอกว่า ECB ขึ้นดอกเบี้ย 25 bps จึงหมายถึงการปรับขึ้น 0.25% นั่นเองครับ"
+   "title": "What is Connected TV (CTV)?",
+   "body": "หมายถึงทีวีที่เชื่อมต่ออินเทอร์เน็ตได้ (ทั้ง Smart TV และทีวีที่ต่อกล่องอย่าง Apple TV หรือ Chromecast) เพื่อดูสตรีมมิงและ YouTube ซึ่งตอนนี้กลายเป็นหน้าจอที่เติบโตเร็วที่สุดของ YouTube จนแบรนด์เริ่มวางแผนทำคอนเทนต์สั้นและพอดแคสต์ให้ดูดีบนจอใหญ่ด้วยครับ"
   },
   {
-   "title": "Why does PM2.5 spike right before cool weather?",
-   "body": "ก่อนลมหนาวพัดเข้ามาเต็มตัว มักเกิดภาวะ 'อากาศปิด' ที่ลมอ่อนและชั้นอากาศเย็นกดทับอากาศอุ่นใกล้พื้นดินไว้ ทำให้ฝุ่นควันลอยขึ้นไม่ได้และสะสมตัวสูงชั่วคราว ก่อนจะค่อยๆ จางลงเมื่อลมแรงขึ้นครับ"
+   "title": "Why does cooler air hit Thailand right around Dec 20–21?",
+   "body": "ช่วงวันที่ 21–22 ธ.ค. ของทุกปีคือวันเหมายัน (Winter Solstice) ที่ซีกโลกเหนือมีกลางคืนยาวที่สุดและอากาศหนาวจัด ทำให้มวลอากาศเย็นกำลังแรงจากจีนมักแผ่ลงมาปกคลุมไทยตอนบนในช่วงนี้พอดีครับ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1843",
-   "text": "Charles Dickens' novella 'A Christmas Carol' was first published in London, helping shape modern holiday traditions."
+   "year": "1803",
+   "text": "The Louisiana Purchase was formally completed in New Orleans, doubling the territory of the United States."
   },
   {
-   "year": "1997",
-   "text": "James Cameron's 'Titanic' opened in North American cinemas, going on to become the first film to pass $1 billion at the global box office."
+   "year": "1999",
+   "text": "Macau was formally transferred from Portugal to China, becoming a Special Administrative Region."
   }
  ],
  "three_things": [
-  "Wear a mask outdoors today — orange-level PM2.5 across all 6 Bangkok zones",
-  "Note X's Dec 15 algorithm shift (video 0→25, quotes 5→7) & TikTok's new Autocut",
-  "Practise: 'An iced oat latte, less sweet, please.'"
+  "Stronger winds Dec 20–22 should bring relief after Saturday's Bangkok PM2.5 spike",
+  "YouTube Shorts passed 2B hours/month on TV — keep on-screen text large and readable",
+  "Practise: 'Which exit is closest to ION Orchard?'"
  ],
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "weather": {
-  "max": 33,
-  "min": 25,
-  "rain": 62,
+  "max": 32,
+  "min": 26,
+  "rain": 21,
   "uv": 7,
-  "cond": "Light drizzle",
-  "humidity": 87,
+  "cond": "Patchy rain nearby",
+  "humidity": 78,
   "source": "wttr.in",
-  "fetched": "06:22"
+  "fetched": "06:27"
  },
  "wordsearch": {
   "grid": [
-   "HREMPHHHSD",
-   "BBDIPGLJCU",
-   "BKLVTEIOIS",
-   "WCAGEYHLYT",
-   "UDARYMCOYE",
-   "CFSCKVIABB",
-   "OGHVSRIIFH",
-   "OUINOAVKWE",
-   "LLPSRTKMPD",
-   "ICGBJEJKRJ"
+   "JGKAIYUCCG",
+   "ORNDSGIFTT",
+   "WELJKTMHIC",
+   "BOCMUSEXID",
+   "GBCUITEENT",
+   "ABARDAAILB",
+   "FILMAEWODR",
+   "RNLIBFDMSG",
+   "MIFPEPTEWP",
+   "KTRAINMBMA"
   ],
   "words": [
    {
-    "word": "COOL",
+    "word": "TRAIN",
     "cells": [
      [
-      5,
-      0
+      9,
+      1
      ],
      [
-      6,
-      0
+      9,
+      2
      ],
      [
-      7,
-      0
+      9,
+      3
      ],
      [
-      8,
-      0
+      9,
+      4
+     ],
+     [
+      9,
+      5
      ]
     ]
    },
    {
-    "word": "DUST",
-    "cells": [
-     [
-      0,
-      9
-     ],
-     [
-      1,
-      9
-     ],
-     [
-      2,
-      9
-     ],
-     [
-      3,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "CAFE",
+    "word": "CRAFT",
     "cells": [
      [
       4,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "word": "WIND",
+    "cells": [
+     [
+      6,
       6
      ],
      [
@@ -257,39 +265,22 @@
       7
      ],
      [
-      6,
+      4,
       8
      ],
      [
-      7,
+      3,
       9
      ]
     ]
    },
    {
-    "word": "REEL",
+    "word": "GOLD",
     "cells": [
      [
       4,
-      3
+      0
      ],
-     [
-      3,
-      4
-     ],
-     [
-      2,
-      5
-     ],
-     [
-      1,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "CLIP",
-    "cells": [
      [
       3,
       1
@@ -301,73 +292,90 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "word": "MUSE",
+    "cells": [
+     [
+      3,
+      3
      ],
      [
-      0,
+      3,
       4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
      ]
     ]
    },
    {
-    "word": "RATE",
+    "word": "FILM",
     "cells": [
      [
       6,
-      5
+      0
      ],
      [
-      7,
-      5
-     ],
-     [
-      8,
-      5
-     ],
-     [
-      9,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "SHIP",
-    "cells": [
-     [
-      5,
-      2
+      6,
+      1
      ],
      [
       6,
       2
      ],
      [
-      7,
-      2
-     ],
-     [
-      8,
-      2
+      6,
+      3
      ]
     ]
    },
    {
-    "word": "VIBE",
+    "word": "EXIT",
     "cells": [
      [
-      7,
+      4,
       6
      ],
      [
-      6,
+      3,
       7
      ],
      [
-      5,
+      2,
       8
      ],
      [
-      4,
+      1,
       9
+     ]
+    ]
+   },
+   {
+    "word": "GIFT",
+    "cells": [
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
      ]
     ]
    }
@@ -377,101 +385,101 @@
   "puzzle": [
    [
     0,
-    2,
-    5,
+    1,
     6,
     0,
-    4
-   ],
-   [
     0,
-    0,
-    0,
-    3,
-    2,
     0
    ],
    [
+    0,
     2,
     0,
     0,
+    1,
+    0
+   ],
+   [
     0,
+    5,
+    4,
+    1,
     0,
     3
    ],
    [
     0,
-    4,
+    6,
     0,
     0,
     0,
     0
    ],
    [
+    5,
     0,
-    0,
-    2,
-    0,
+    1,
     6,
-    1
+    3,
+    2
    ],
    [
-    5,
     6,
+    3,
+    2,
     0,
     4,
-    0,
     0
    ]
   ],
   "solution": [
    [
-    3,
-    2,
-    5,
-    6,
-    1,
-    4
-   ],
-   [
-    6,
-    1,
     4,
+    1,
+    6,
     3,
     2,
     5
    ],
    [
+    3,
     2,
     5,
-    6,
-    1,
     4,
+    1,
+    6
+   ],
+   [
+    2,
+    5,
+    4,
+    1,
+    6,
     3
    ],
    [
     1,
-    4,
+    6,
     3,
     2,
     5,
-    6
+    4
    ],
    [
+    5,
     4,
-    3,
-    2,
-    5,
-    6,
-    1
-   ],
-   [
-    5,
-    6,
     1,
-    4,
+    6,
     3,
     2
+   ],
+   [
+    6,
+    3,
+    2,
+    5,
+    4,
+    1
    ]
   ]
  }
