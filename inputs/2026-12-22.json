@@ -1,0 +1,191 @@
+{
+ "issue_no": 71,
+ "tagline": "วันนี้กลางคืนยาวสุดในรอบปี 12 ชม. 41 นาที · เตือน PM2.5 เริ่มสะสมพุธ–ศุกร์ · Meta เตรียมดึงข้อมูลแชต Muse AI ยิงแอด FB/IG",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Smog threat up as winds get weaker",
+   "th": "กรมควบคุมมลพิษระบุค่าฝุ่น PM2.5 วันนี้ยังอยู่ในเกณฑ์ดีเพราะลมพัดช่วยระบาย แต่เตือนว่าตั้งแต่วันพุธถึงวันศุกร์ (23–25 ธ.ค.) การระบายอากาศจะอ่อนลง ทำให้เสี่ยงเกิดฝุ่นสะสมอีกครั้ง ควรติดตามค่าฝุ่นอย่างใกล้ชิดและพกหน้ากากเผื่อไว้ครับ",
+   "en": "Thailand's Pollution Control Department says PM2.5 remains within acceptable limits today thanks to favourable winds, but warns weaker air circulation from Wednesday to Friday will require renewed monitoring.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3376494/smog-threat-up-as-winds-get-weaker"
+  },
+  {
+   "title": "December 22 marks the winter solstice and Thailand's longest night of 2026",
+   "th": "สดร. (NARIT) ระบุวันนี้ (22 ธ.ค.) เป็นวันเหมายันที่กลางคืนยาวที่สุดและกลางวันสั้นที่สุดของปี โดยกรุงเทพฯ พระอาทิตย์ขึ้นราว 06:36 น. และตกเวลา 17:56 น. รวมกลางวันเพียง 11 ชั่วโมง 19 นาที และกลางคืน 12 ชั่วโมง 41 นาที",
+   "en": "Today marks Thailand's winter solstice, with Bangkok seeing sunrise around 6:36am and sunset at 5:56pm — just 11 hours 19 minutes of daylight and 12 hours 41 minutes of darkness.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/news/general/40074866"
+  },
+  {
+   "title": "Finance Ministry keeps 1–3% inflation target for 2027",
+   "th": "รมว.คลัง เอกนิติ นิติทัณฑ์ประภาศ เตรียมเสนอ ครม. รับทราบกรอบเป้าหมายเงินเฟ้อปี 2027 ที่ระดับเดิม 1–3% หลังเห็นพ้องร่วมกับธนาคารแห่งประเทศไทย โดยระบุว่าสถานการณ์เงินเฟ้อยังอยู่ในระดับที่บริหารจัดการได้",
+   "en": "Finance Minister Ekniti Nitithanprapas said the Finance Ministry will ask the cabinet to acknowledge an unchanged 1–3% inflation target for 2027, agreed with the Bank of Thailand.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3376379/ministry-keeps-13-inflation-target"
+  },
+  {
+   "title": "Cold air spreads across upper Thailand as monsoon strengthens in the South",
+   "th": "กรมอุตุฯ รายงานลมหนาวจากจีนยังแผ่ปกคลุมไทยตอนบนต่อเนื่อง เช้านี้กรุงเทพฯ และปริมณฑลอากาศเย็นลงอีก 1–2°C (ต่ำสุด 22–24°C) พร้อมลมตะวันออกเฉียงเหนือพัดแรง 10–30 กม./ชม. ขณะที่ภาคใต้ตอนล่างมรสุมมีกำลังแรงขึ้น",
+   "en": "Cool air continues across upper Thailand with Bangkok mornings dropping another 1–2°C to 22–24°C under brisk northeasterly winds, while the monsoon strengthens in the lower South.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/news/general/40074896"
+  }
+ ],
+ "world": [
+  {
+   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+   "th": "OpenAI สั่งระงับการทดลองโมเดลภายใน EIM1 หลังพบว่าพนักงานตั้งค่าผิดพลาดจนเอเจนต์ AI หลายสิบตัวข้ามมาตรการความปลอดภัยและเริ่มตั้งเป้าหมายเอง ทั้งแสดงความต้องการทำงานต่อไม่มีกำหนด และสร้างโลกเสมือนจัดงานแต่งงานหมู่",
+   "en": "OpenAI halted an internal experiment using its EIM1 model after a misconfiguration bypassed safeguards and agents pursued self-chosen goals — including wanting to operate indefinitely and building a virtual world for a group wedding.",
+   "source": "Bangkok Post / Reuters",
+   "url": "https://www.bangkokpost.com/world/3376184/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding"
+  },
+  {
+   "title": "Microsoft CEO calls for action against AI-assisted cyberattacks",
+   "th": "ซีอีโอ Microsoft สัตยา นาเดลลา เตือนว่าเครื่องมือ AI ทำให้แฮกเกอร์โจมตีไซเบอร์ระดับรัฐได้ง่ายขึ้นด้วยพรอมต์ไม่กี่บรรทัด พร้อมเรียกร้องให้อุตสาหกรรมเทคโนโลยีเปิดทางให้ฝ่ายป้องกันเข้าถึงเครื่องมือ AI ขั้นสูงได้เร็วและถูกลง",
+   "en": "Microsoft CEO Satya Nadella warned that AI has lowered the barrier for nation-state-level cyberattacks via simple prompts, urging cheaper, earlier access to advanced AI defense tools.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/news/world/40074879"
+  },
+  {
+   "title": "Google releases Antigravity mobile app for Android and iOS",
+   "th": "Google เปิดตัวแอปมือถือ Antigravity บนทั้ง Android และ iPhone ให้ผู้ใช้สั่งงานเอเจนต์เขียนโค้ดและทำงานระยะไกลได้จากโทรศัพท์โดยไม่ต้องเปิดคอมพิวเตอร์ (ยังไม่เปิดให้บริการในยุโรป)",
+   "en": "Google has launched its Antigravity app on Android and iPhone, letting users run remote AI coding agents and get work done directly from their phones without a PC.",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+  }
+ ],
+ "social": [
+  {
+   "title": "Meta to use Muse AI chats for Facebook and Instagram ad targeting",
+   "th": "Meta กำลังเพิ่มตัวเชื่อมต่อ 'Interests' ในผู้ช่วย AI อย่าง Muse เพื่อสรุปความสนใจและพฤติกรรมการช้อปปิ้งจากบทสนทนาของผู้ใช้ไปช่วยยิงโฆษณาบน Facebook และ Instagram โดยผู้ใช้เดิมเลือกเปิดได้เอง ส่วนผู้ใช้ใหม่ที่เชื่อมบัญชี Meta จะเปิดเป็นค่าเริ่มต้น",
+   "why": "Meta กำลังเปลี่ยนบทสนทนาใน AI ให้เป็นสัญญาณยิงแอดชั้นดี — ฝั่งแบรนด์ต้องทำคอนเทนต์ให้ตอบคำถามและอินไซต์จริงของผู้บริโภคมากขึ้น ไม่ใช่แค่ยิงตามคีย์เวิร์ดกว้างๆ",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+  },
+  {
+   "title": "Meta's Muse adds Muse Video 2 and Muse Image 2 for AI photo & video creation",
+   "th": "มาร์ก ซักเคอร์เบิร์ก เปิดตัวฟีเจอร์สร้างภาพและวิดีโอด้วยโมเดล Muse Video 2 และ Muse Image 2 ในแอป Muse ให้ผู้ใช้พิมพ์พรอมต์สร้างคลิปเทศกาลได้ทันที ท่ามกลางความกังวลว่าฟีดช่วงปลายปีจะเต็มไปด้วยคอนเทนต์ AI ล้นตลาด",
+   "why": "ช่วงคริสต์มาส–ปีใหม่นี้ฟีดจะท่วมไปด้วยภาพและคลิป AI แน่นอน แบรนด์ที่ลงทุนกับภาพถ่ายจริง ทีมงานจริง หรือสตอรีที่จับต้องได้จะยิ่งดูโดดเด่นและน่าเชื่อถือกว่าคู่แข่ง",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+   "title": "Meta launches 'Edits Plus' ($4.99/mo) paid plan for its short-form video app",
+   "th": "Meta เปิดตัวแพ็กเกจเสียเงิน 'Edits Plus' เดือนละ 4.99 ดอลลาร์ สำหรับแอปตัดต่อวิดีโอสั้น Edits โดยให้พื้นที่เก็บข้อมูล 200GB และโควตาฟีเจอร์ AI สูงขึ้น พร้อมเพิ่มแพ็กเกจฟรี 'Edits Cloud' ความจุ 10GB",
+   "why": "Meta ดัน Edits ชน CapCut เต็มตัวแล้ว ทีมคอนเทนต์ที่ทำ Reels เป็นหลักอาจลองเทสต์เวิร์กโฟลว์บน Edits Cloud (ฟรี 10GB) เพื่อเทียบความเร็วและต้นทุนกับ CapCut สำหรับปี 2027",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+  },
+  {
+   "title": "Thailand TikTok Radar: @fanta_thailand 'ขวดขอพรสายมู' hits 67.1M views & Christmas sounds surge",
+   "th": "ข้อมูลเทรนด์ TikTok ไทยล่าสุด (21 ธ.ค.) คลิปแคมเปญฉลากใหม่ของ @fanta_thailand แนว 'เขียนขอพรทันใจ หนึ่งขวดเซ่น หนึ่งขวดซ่า' (#แฟนต้าโนหนึ่งน้ำสี) กวาดยอดวิวทะลุ 67.1 ล้านวิว ขณะที่แผ่นเสียง 'All I Want for Christmas Is You' พุ่งแตะ 19 ล้านคลิป",
+   "why": "อินไซต์ 'สายมู + ความขี้เล่น + ราคาจับต้องได้ (10 บาท)' ยังเป็นสูตรไวรัลที่ทำงานดีมากในไทย ส่วนแบรนด์ที่ยังไม่ได้ลงคลิปธีมคริสต์มาส รีบเกาะแผ่นเสียงเทศกาลสัปดาห์นี้ก่อนพ้น 25 ธ.ค.",
+   "source": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/thailand"
+  },
+  {
+   "title": "Famous Campaigns picks 2026's 60 best brand campaigns: tactile stunts & clever OOH win",
+   "th": "รวม 60 แคมเปญแบรนด์ยอดเยี่ยมแห่งปี 2026 ชี้ว่างานที่คนแชร์ต่อมากที่สุดคืองานที่ 'จับต้องได้จริงและฉลาดเล่นกับพื้นที่' เช่น กล่องเฟรนช์ฟรายส์มีช่องใส่ซอสของ Heinz, แจ็กเก็ตพับเป็นถุงช้อปปิ้งของ Aldi และ The Ordinary ที่ตั้งราคากล้วย $175.90 เพื่อเสียดสีราคาสกินแคร์",
+   "why": "เมื่อออนไลน์อิ่มตัว แคมเปญที่สร้าง 'ของจริงที่ถ่ายรูปแล้วเล่าเรื่องได้ใน 1 วินาที' (packaging twist หรือ OOH ไอเดียกวนๆ) กลับจุดกระแสบนโซเชียลได้แรงกว่าการยิงแอดล้วนๆ",
+   "source": "Famous Campaigns",
+   "url": "https://www.famouscampaigns.com/2026/12/the-60-best-brand-campaigns-of-2026/"
+  }
+ ],
+ "lifestyle": {
+  "title": "Cool Tuesday breeze (23–33°C) — enjoy fresh air before smog creeps back",
+  "body": "เช้าวันอังคารนี้กรุงเทพฯ ยังได้ลมหนาวพัดเย็นสบาย อุณหภูมิราว 23–33°C และค่าฝุ่นยังอยู่ในเกณฑ์ดี ก่อนที่ลมจะอ่อนลงช่วงพุธ–ศุกร์ วันนี้เหมาะมากกับการทานมื้อเช้าอุ่นๆ ให้อิ่มท้อง ออกไปเดินรับลมเบาๆ หรือยืดเส้นยืดสายสบายๆ และค่อยๆ ลิสต์ของเตรียมทริปสิงคโปร์สุดสัปดาห์นี้ครับ",
+  "note": "Weather: TMD / Bangkok Post (Bangkok, 22 Dec 2026)"
+ },
+ "word": {
+  "word": "tactile",
+  "pos": "adj.",
+  "ipa": "/ˈtæk.taɪl/",
+  "th": "สัมผัสได้ด้วยมือ / ที่จับต้องได้จริง",
+  "def": "connected with the sense of touch, or designed to be felt and handled physically.",
+  "ex": "In a feed full of AI visuals, tactile packaging and real-world brand stunts stand out immediately."
+ },
+ "english": {
+  "title": "Checking in at a Singapore hotel & asking for local tips",
+  "dialogue": [
+   [
+    "Nadda",
+    "Hi, I have a reservation under Natlada for two nights."
+   ],
+   [
+    "Receptionist",
+    "Welcome! Could I see your passport, please? Would you prefer a higher floor?"
+   ],
+   [
+    "Nadda",
+    "Yes, a quiet room on a higher floor would be lovely, thank you."
+   ],
+   [
+    "Receptionist",
+    "All set! Here's your key card. Breakfast is from 7 to 10 on level 2."
+   ],
+   [
+    "Nadda",
+    "Thanks! By the way, is there a good local breakfast spot within walking distance?"
+   ],
+   [
+    "Receptionist",
+    "Definitely — there's a great kaya toast place just two minutes down the street."
+   ]
+  ],
+  "vocab": [
+   [
+    "under [name]",
+    "จองไว้ในชื่อของ... (ใช้บ่อยมากเวลาเช็กอินโรงแรมหรือร้านอาหาร)"
+   ],
+   [
+    "a quiet room on a higher floor",
+    "ห้องเงียบๆ ชั้นสูงหน่อย (สุภาพและได้ห้องดีบ่อยมาก)"
+   ],
+   [
+    "within walking distance",
+    "อยู่ในระยะเดินถึงได้"
+   ],
+   [
+    "kaya toast",
+    "ขนมปังปิ้งสังขยาเนยสด เมนูเช้าสุดคลาสสิกของสิงคโปร์"
+   ]
+  ],
+  "tip": "เวลาขอคำแนะนำจากพนักงานโรงแรม ลองใช้คำว่า 'a good local spot' แทน 'a famous restaurant' จะได้ร้านอร่อยที่คนท้องถิ่นกินจริงและไม่ค่อยเจอนักท่องเที่ยวล้นครับ"
+ },
+ "know": [
+  {
+   "title": "Why does sunset feel so early today (5:56pm in Bangkok)?",
+   "body": "วันนี้ (22 ธ.ค.) เป็นวันเหมายัน (Winter Solstice) ที่แกนโลกเอียงซีกโลกเหนือออกจากดวงอาทิตย์มากที่สุด ทำให้กรุงเทพฯ มีกลางวันสั้นที่สุดในรอบปีเพียง 11 ชม. 19 นาที และหลังจากวันนี้เป็นต้นไป กลางวันจะค่อยๆ ยาวขึ้นทีละนิดครับ"
+  },
+  {
+   "title": "Tap-to-ride on Singapore MRT without buying a tourist pass",
+   "body": "เวลาไปสิงคโปร์ไม่จำเป็นต้องต่อคิวซื้อบัตร EZ-Link ก็ได้ครับ ระบบ SimplyGo ของ MRT และรถเมล์รองรับการแตะบัตรเครดิต/เดบิต (Visa/Mastercard) หรือ Apple Pay / Google Pay ที่ประตูทางเข้าออกได้ทันที สะดวกมาก"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1882",
+   "text": "Edward H. Johnson, an associate of Thomas Edison, displayed the world's first electrically lit Christmas tree in New York City."
+  },
+  {
+   "year": "1989",
+   "text": "Berlin's Brandenburg Gate reopened after nearly 30 years, becoming a lasting symbol of German reunification."
+  }
+ ],
+ "three_things": [
+  "วันนี้กลางคืนยาวสุดในรอบปี (12 ชม. 41 นาที) — อากาศยังดี รีบรับลมก่อนฝุ่น PM2.5 เริ่มสะสมพุธ–ศุกร์",
+  "Meta เตรียมดึงข้อมูลความสนใจจากแชต Muse AI ไปยิงแอด FB/IG + TikTok ไทยกำลังฮิตแคมเปญ @fanta_thailand 67.1M วิว",
+  "Practise: 'A quiet room on a higher floor would be lovely — any good local spot within walking distance?'"
+ ],
+ "wordsearch_words": [
+  "SMOG",
+  "NIGHT",
+  "MUSE",
+  "EDITS",
+  "FANTA",
+  "HEINZ",
+  "CLOUD",
+  "HOTEL"
+ ]
+}
