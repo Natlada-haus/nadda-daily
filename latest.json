@@ -1,380 +1,297 @@
 {
- "issue_no": 72,
- "tagline": "เตือนน้ำทะเลหนุนสูง กทม.–6 จว. 23 ธ.ค.–1 ม.ค. · SpaceX จับ Starship สำเร็จทั้ง 2 ท่อน · IG ยันใส่ 'link in bio' ไม่ลด Reach",
+ "issue_no": 73,
+ "tagline": "คืนนี้ซูเปอร์ฟูลมูนใหญ่สุดของปี 7.8% · กนง. คงดอกเบี้ย 1.00% เอกฉันท์ · Meta เล็งสแกนแชต Muse AI ยิงแอด",
  "thailand": [
   {
    "lead": true,
-   "title": "Bangkok and six central provinces brace for high tides from Dec 23 to Jan 1",
-   "th": "ปภ. ประกาศเตือนกรุงเทพฯ และอีก 6 จังหวัดภาคกลางเตรียมรับมือภาวะน้ำทะเลหนุนสูงตั้งแต่วันนี้ (23 ธ.ค.) ถึง 1 ม.ค. ซึ่งอาจทำให้แม่น้ำเจ้าพระยาและลำคลองเอ่อล้นกระทบชุมชนริมน้ำและพื้นที่ลุ่มต่ำ แนะนำให้ติดตามระดับน้ำและวางแผนการเดินทางช่วงใกล้แม่น้ำครับ",
-   "en": "The Department of Disaster Prevention and Mitigation (DDPM) has placed Bangkok and six central provinces on alert for high tides from Dec 23 to Jan 1 that could cause rivers and canals to overflow into low-lying communities.",
+   "title": "Super full moon to light up skies across Thailand on Christmas Eve",
+   "th": "คืนคริสต์มาสอีฟนี้ (24 ธ.ค.) ท้องฟ้าทั่วไทยจะสว่างไสวด้วยปรากฏการณ์ 'ซูเปอร์ฟูลมูน' ครั้งใหญ่ที่สุดของปี โดยดวงจันทร์จะปรากฏใหญ่กว่าปกติราว 7.8% สถาบันวิจัยดาราศาสตร์แห่งชาติ (สดร. / NARIT) เปิดจุดดูดาวฟรี 5 แห่งทั่วประเทศ ชวนเงยหน้าชมจันทร์ส่งท้ายปีครับ",
+   "en": "Skywatchers across Thailand will see the year's largest super full moon tonight on Christmas Eve (Dec 24), appearing roughly 7.8% larger than usual, with NARIT hosting free stargazing events at five locations nationwide.",
    "source": "The Nation",
-   "url": "https://www.nationthailand.com/news/general/40074917"
+   "url": "https://www.nationthailand.com/news/general/40074775"
   },
   {
-   "title": "Bangkok dust within safe limits, though build-up may return Wed–Fri",
-   "th": "ศูนย์ข้อมูลคุณภาพอากาศ กทม. (AirBKK) รายงานค่าฝุ่น PM2.5 เมื่อวานยังอยู่ในเกณฑ์มาตรฐานทุกสถานี เฉลี่ย 18.9 มคก./ลบ.ม. (มาตรฐาน 37.5) แต่การระบายอากาศอยู่ในเกณฑ์อ่อนและมีโอกาสสะสมตัวเพิ่มขึ้นช่วงวันพุธ–ศุกร์ (23–25 ธ.ค.) ก่อนดีขึ้นวันเสาร์ พกหน้ากากติดกระเป๋าไว้จะอุ่นใจครับ",
-   "en": "AirBKK reported Bangkok PM2.5 remained within the 37.5 µg/m³ safety standard at a 18.9 µg/m³ average, but warned poor ventilation could allow dust build-up from Wednesday to Friday before improving on Saturday.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3376854/bangkok-dust-within-safe-limits"
-  },
-  {
-   "title": "KIHA 183 tourist trains to carry passengers home for New Year",
-   "th": "การรถไฟแห่งประเทศไทย (รฟท.) นำขบวนรถไฟท่องเที่ยว KIHA 183 มาเสริมให้บริการรับส่งผู้โดยสารกลับบ้านช่วงปีใหม่ รวมเพิ่มขบวนพิเศษ 40 เที่ยวระหว่างวันที่ 25 ธ.ค. – 3 ม.ค. พร้อมเส้นทางใหม่เชื่อมสนามบินอู่ตะเภา–กรุงเทพฯ และอุบลราชธานี",
-   "en": "The State Railway of Thailand will deploy its KIHA 183 tourist trains and run 40 extra services from Dec 25 to Jan 3, including new routes linking U-Tapao to Bangkok and Ubon Ratchathani.",
+   "title": "PM2.5 pollution returns to Bangkok, with two districts exceeding safety limit",
+   "th": "ค่าฝุ่น PM2.5 ในกรุงเทพฯ ขยับตัวสูงขึ้นอีกครั้งจากสภาพอากาศนิ่งและการระบายอากาศอ่อน โดยศูนย์ข้อมูลคุณภาพอากาศ กทม. รายงานค่าเฉลี่ยทั้งเมืองเมื่อวานพุ่งขึ้นมาอยู่ที่ 30.2 มคก./ลบ.ม. และมี 2 เขตคือปทุมวันกับหนองแขมที่เกินเกณฑ์มาตรฐาน 37.5 มคก./ลบ.ม. ออกนอกบ้านวันนี้พกหน้ากากไว้ก่อนนะครับ",
+   "en": "Bangkok's citywide PM2.5 average rose to 30.2 µg/m³ amid poor ventilation, with Pathum Wan and Nong Khaem exceeding the 37.5 µg/m³ national safety standard.",
    "source": "The Nation",
-   "url": "https://www.nationthailand.com/news/general/40074933"
+   "url": "https://www.nationthailand.com/thailand/bangkok/40074957"
   },
   {
-   "title": "Jan 8 named National Thai Costume Day",
-   "th": "ประกาศกำหนดให้วันที่ 8 มกราคมของทุกปีเป็น 'วันชุดไทยแห่งชาติ' (National Thai Costume Day) เพื่อร่วมเฉลิมฉลองและต่อยอดการอนุรักษ์ชุดไทย หลังองค์การยูเนสโก (UNESCO) ขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ",
-   "en": "January 8 has been designated National Thai Costume Day, celebrating and promoting Thailand's traditional dress following UNESCO's recognition of Chud Thai as intangible cultural heritage.",
-   "source": "Bangkok Post",
-   "url": "https://www.bangkokpost.com/thailand/general/3376903/jan-8-named-national-thai-costume-day"
+   "title": "Thailand holds rate at 1.00% in unanimous vote to aid economic recovery",
+   "th": "คณะกรรมการนโยบายการเงิน (กนง.) มีมติเอกฉันท์คงอัตราดอกเบี้ยนโยบายไว้ที่ 1.00% เพื่อประคองการฟื้นตัวของเศรษฐกิจไทย โดยคาดว่าจีดีพีจะชะลอเล็กน้อยจาก 2.5% ในปี 2569 เป็น 2.4% ในปี 2570 พร้อมจับตาความเสี่ยงเงินเฟ้อและผลข้างเคียงจากดอกเบี้ยต่ำต่อเนื่อง",
+   "en": "Thailand's Monetary Policy Committee voted unanimously to keep the policy interest rate unchanged at 1.00% to support recovery, forecasting growth to ease from 2.5% in 2026 to 2.4% in 2027.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/business/economy/40074979"
+  },
+  {
+   "title": "When and where to celebrate Christmas 2026 in Bangkok",
+   "th": "ชี้เป้าจุดเช็กอินคริสต์มาสทั่วกรุงคืนนี้: เอเชียทีคและไอคอนสยามจัดเต็มริมแม่น้ำเจ้าพระยาพร้อมพลุและการแสดงสด 24–26 ธ.ค., เซ็นทรัลเวิลด์ชูต้นคริสต์มาส LED สูง 40 เมตรคู่โชว์ Disney & Pixar, ส่วนสยามพารากอนมีขบวนพาเหรดและ One Bangkok มีร้องเพลงแครอลครับ",
+   "en": "Bangkok's Christmas Eve highlights include riverside fireworks and live shows at Asiatique and ICONSIAM (Dec 24–26), a 40-metre LED tree with Disney and Pixar shows at centralwOrld, parades at Siam Paragon, and carols at One Bangkok.",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/news/tourism/40074953"
   }
  ],
  "world": [
   {
-   "title": "SpaceX makes historic double catch of Starship rocket",
-   "th": "SpaceX สร้างประวัติศาสตร์ในการทดสอบบินครั้งที่ 16 (Flight 16) ด้วยการจับกู้คืนทั้งจรวดขับดันท่อนล่าง (Super Heavy booster) และยานอวกาศ Starship ท่อนบนกลับมาพร้อมกันได้สำเร็จเป็นครั้งแรกของโลก ถือเป็นก้าวสำคัญของจรวดนำกลับมาใช้ใหม่เต็มรูปแบบ",
-   "en": "SpaceX's 16th Starship flight test succeeded in recovering both the heavy booster and the Starship upper stage spacecraft together for the first time in history.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "th": "จีนและสหภาพยุโรปออกมาวิจารณ์ร่างกฎหมายสหรัฐฯ ที่ผ่านสภาผู้แทนฯ ด้วยคะแนน 331–0 เพื่อคุมเข้มการส่งออกชิป AI ขั้นสูงและอุปกรณ์ผลิตชิปไปยังจีน โดยกระทรวงพาณิชย์จีนเตือนว่าอาจออกมาตรการตอบโต้หากสหรัฐฯ เดินหน้าบังคับใช้",
-   "en": "China and the EU criticised US legislation passed 331–0 in the House to tighten oversight of advanced AI chip exports to China, with Beijing warning of possible countermeasures.",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+   "th": "ข้อตกลงหยุดยิงช่วงเทศกาลคริสต์มาสเป็นเวลา 2 วันระหว่างยูเครนและรัสเซียเริ่มต้นขึ้นแล้ว หลังตลอด 24 ชั่วโมงก่อนหน้ารัสเซียเพิ่งระดมโจมตีทางอากาศอย่างหนักจนมีผู้เสียชีวิตอย่างน้อย 16–19 รายและบาดเจ็บจำนวนมาก",
+   "en": "A two-day Christmas ceasefire between Ukraine and Russia has begun, following a heavy wave of Russian strikes over the prior 24 hours that killed at least 16 people and injured many more.",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
   },
   {
-   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-   "th": "Uber จับมือ WeRide ขยายความร่วมมือบริการรถยนต์ไร้คนขับสู่กรุงลอนดอน โดย WeRide เตรียมนำรถรุ่น GXR เข้ามาเริ่มวิ่งให้บริการในอีกไม่กี่สัปดาห์ข้างหน้า สะท้อนการแข่งขันตลาดแท็กซี่ไร้คนขับในยุโรปที่เริ่มร้อนแรงขึ้น",
-   "en": "Uber and autonomous vehicle firm WeRide are expanding their self-driving partnership to London, with WeRide expected to introduce its GXR autonomous vehicles in the coming weeks.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+   "title": "South America battles deadly floods and landslides as El Niño brings heavy rain",
+   "th": "หลายประเทศในอเมริกาใต้ทั้งเปรู ปารากวัย และโบลิเวียกำลังรับมือน้ำท่วมหนักและดินถล่มจากอิทธิพลเอลนีโญ โดยทางการต้องระดมกำลังทหารเข้าช่วยเหลือและประกาศภาวะฉุกเฉิน หลังเหตุดินถล่มทางตอนใต้ของเปรูคร่าชีวิตผู้คนแล้วอย่างน้อย 34 ราย",
+   "en": "Authorities in Peru, Paraguay, and Bolivia have deployed soldiers and emergency measures to cope with El Niño-driven floods and landslides, after a landslide in southern Peru killed at least 34 people.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/south-america-battles-deadly-floods-el-nio-threatens-more-heavy-rain-2026-12-23/"
+  },
+  {
+   "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across the US",
+   "th": "พายุฤดูหนาวลูกใหญ่พัดถล่มหลายพื้นที่ทั่วสหรัฐฯ ในช่วงพีคของการเดินทางกลับบ้านวันคริสต์มาส ก่อให้เกิดทั้งพายุทอร์นาโด คำเตือนพายุหิมะ และลมกระโชกแรง กระทบเที่ยวบินและการสัญจรทั่วประเทศ",
+   "en": "A major Christmas-week winter storm swept across parts of the United States, triggering tornadoes, blizzard warnings, and high-wind alerts during peak holiday travel.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas"
   }
  ],
  "social": [
   {
-   "title": "Instagram chief says adding 'link in bio' won't impact reach",
-   "th": "Adam Mosseri หัวหน้า Instagram ออกมาไขข้อข้องใจครีเอเตอร์ว่า การใส่คำว่า 'link in bio' ในแคปชันไม่ได้ทำให้โดนลด Reach อย่างที่หลายคนกังวล แต่สิ่งที่อาจกระทบการมองเห็นจริงคือการโพสต์คอนเทนต์ขายตรงมากเกินไป",
-   "why": "ใช้ CTA 'ลิงก์ในไบโอ' ได้อย่างสบายใจครับ — โฟกัสที่การคุมสัดส่วนคอนเทนต์ให้มีเรื่องเล่าและคุณค่าผสมกับโพสต์ขาย ดีกว่ามัวเลี่ยงคำคีย์เวิร์ด",
+   "title": "Meta will scan Muse AI interactions for ad targeting data",
+   "th": "Axios รายงานว่า Meta เพิ่มฟีเจอร์แบบเลือกเปิด (optional) ให้เอเจนต์ Muse AI สรุปโปรไฟล์ความสนใจและพฤติกรรมการช้อปปิ้งจากบทสนทนาของผู้ใช้ ส่งต่อไปปรับความแม่นยำของระบบยิงโฆษณาบนแพลตฟอร์ม",
+   "why": "ข้อมูลจากแชต AI กำลังกลายเป็นอินไซต์ชั้นดีของระบบยิงแอดครับ — แบรนด์ควรทำคอนเทนต์ที่สื่อสารโจทย์และความต้องการของลูกค้าให้ชัด เพื่อให้ระบบจับคู่กลุ่มเป้าหมายได้แม่นขึ้น",
    "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+   "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/"
   },
   {
-   "title": "Adding links to LinkedIn posts limits reach by 28%: Buffer report",
-   "th": "รายงานวิเคราะห์ข้อมูลจาก Buffer พบว่าโพสต์บน LinkedIn ที่แนบลิงก์พร้อมกล่อง Link Preview มียอด Impressions น้อยกว่าโพสต์ปกติเฉลี่ยถึง 28% เพราะอัลกอริทึมอยากให้คนอยู่บนแพลตฟอร์มต่อ",
-   "why": "ทริกสำคัญทั้งสำหรับอัปเดตพอร์ตโฟลิโอตัวเองและงานลูกค้าองค์กรบน LinkedIn — เล่าประเด็นหลักให้จบในโพสต์ แล้วค่อยวางลิงก์ไว้ในคอมเมนต์หรือหน้าโปรไฟล์แทนครับ",
+   "title": "Meta adds more data to help connect ads to conversions",
+   "th": "Meta เปิดตัวตัวเลือกใหม่ที่ช่วยนักโฆษณาจับคู่เหตุการณ์ตอบสนองต่อโฆษณา (ad response events) เข้ากับลูกค้าแต่ละรายได้แม่นยำขึ้นครอบคลุมกรอบเวลาที่ยาวกว่าเดิม เพื่อวัดผลแคมเปญได้ครบถ้วนขึ้น",
+   "why": "ช่วยวัดผลสินค้าที่ลูกค้าใช้เวลาตัดสินใจนานได้ดีขึ้นมากครับ — เวลาทำรีพอร์ตลูกค้าจะเชื่อมจุดระหว่างการเห็นคอนเทนต์กับยอดคอนเวอร์ชันระยะยาวได้ชัดกว่าเดิม",
    "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+   "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/"
   },
   {
-   "title": "YouTube adds AI-assisted effects creation for Shorts",
-   "th": "YouTube อัปเดตแอป Effect Maker เพิ่มโหมดพิมพ์พรอมต์คุยกับ AI เพื่อช่วยสร้างเอฟเฟกต์และฟิลเตอร์สำหรับ YouTube Shorts ให้ทำได้ง่ายและเร็วขึ้นกว่าเดิมมาก",
-   "why": "ลดต้นทุนและเวลาการทำลูกเล่น AR/ฟิลเตอร์เฉพาะแคมเปญ — แบรนด์ขนาดกลางหรือทีมเล็กสามารถสร้างเอฟเฟกต์ธีมเทศกาลหรือชาเลนจ์ให้คนเล่นตามบน Shorts ได้ไวขึ้นเยอะ",
+   "title": "Google acknowledges AI Overviews are eating into referral traffic",
+   "th": "Search Engine Roundtable เผยพบบทความบล็อกของ Google (ซึ่งถูกลบออกในเวลาต่อมา) ที่ยอมรับว่าฟีเจอร์ AI Overviews ทำให้จำนวนคลิกส่งต่อไปยังเว็บไซต์ภายนอกลดลง ตามพฤติกรรมการค้นหาที่เปลี่ยนไป",
+   "why": "ทราฟฟิกจาก Search แบบเดิมหดตัวจริงครับ — ช่องทางโซเชียลและคอมมูนิตี้ของแบรนด์จึงยิ่งสำคัญในฐานะหน้าด่านสร้างการค้นพบและดึงคนเข้าหาแบรนด์โดยตรง",
    "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+   "url": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/"
   },
   {
-   "title": "X offers variable profile images for light and dark modes",
-   "th": "X เปิดฟีเจอร์ใหม่ให้สมาชิก Premium Business สามารถตั้งรูปโปรไฟล์และภาพเฮดเดอร์แยกกันระหว่างโหมดสว่าง (Light Mode) และโหมดมืด (Dark Mode) พร้อมปรับแต่งให้เหมาะกับแต่ละโหมดได้อิสระ",
-   "why": "อัปเดตเช็กลิสต์ CI แบรนด์บน X ได้เลยครับ — การเตรียมอาร์ตเวิร์กโปรไฟล์แยก 2 โหมดช่วยให้โลโก้ไม่จมหรือดูแข็งทื่อเมื่อผู้ใช้เปิด Dark Mode",
+   "title": "Snapchat shares insights into its gaming promotions",
+   "th": "Snapchat เผยรายงานอินไซต์กลุ่มเกมเมอร์บนแพลตฟอร์ม พบว่าคอมมูนิตี้ผู้เล่นเกมมีแนวโน้มเล่นเกมเพื่อเชื่อมต่อกับเพื่อนและสังคมมากกว่าคนทั่วไปถึง 2.3 เท่า พร้อมชี้แนวทางโปรโมตเกมที่เน้นการมีส่วนร่วมร่วมกัน",
+   "why": "อินไซต์ตรงสายสำหรับงานเกมอย่าง Duckling Sort และ Pond Oven ครับ — คอนเทนต์ที่ชวนแท็กเพื่อน แข่งกัน หรือแชร์โมเมนต์อบอุ่นร่วมกันจะจุดกระแสได้ดีเป็นพิเศษ",
    "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514/"
+   "url": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660/"
   },
   {
-   "title": "UNESCO-listed Chud Thai takes over Bangkok BTS trains & city billboards",
-   "th": "แคมเปญ 'THAILAND PROUDLY PRESENTS CHUD THAI!' นำความงดงามของผ้าทอและการตัดเย็บชุดไทยขึ้นขบวนรถไฟฟ้า BTS และจอบิลบอร์ดทั่วกรุงเทพฯ เพื่อเฉลิมฉลองหลัง UNESCO ขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้",
-   "why": "เคส OOH + Soft Power ที่จับจังหวะข่าวใหญ่ได้ทันกระแส — เวลาแบรนด์ทำแคมเปญเกาะโมเมนต์ความภูมิใจของไทย การวางสื่อในจุดที่คนถ่ายรูปเช็กอินง่าย (BTS/จอกลางเมือง) จะช่วยจุดประกาย UGC บนโซเชียลได้ดีมาก",
-   "source": "The Nation",
-   "url": "https://www.nationthailand.com/life/art-culture/40074856"
+   "title": "MR. D.I.Y. ฉลองครบรอบ 10 ปีด้วยแคมเปญ 'Season of Giving' จัดรถเมล์ฟรี 10 สาย",
+   "th": "MR. D.I.Y. ส่งแคมเปญส่งท้ายปี 'Season of Giving ปันความสุขส่งท้ายปี' ฉลองครบรอบ 10 ปีในไทย เพิ่มมิติการให้ผ่านกิจกรรมจัดรถเมล์ฟรี 10 สาย ช่วยลดภาระการเดินทางและเชื่อมแบรนด์เข้ากับชีวิตประจำวันของผู้คน",
+   "why": "กรณีศึกษาแคมเปญไทยส่งท้ายปีที่เปลี่ยนงบโปรโมตเป็น 'ประโยชน์ที่จับต้องได้จริง' ทำให้แบรนด์ได้ทั้งความรู้สึกดีและไวรัลบอกต่อบนโซเชียลโดยไม่ต้องแข่งลดราคาอย่างเดียวครับ",
+   "source": "Marketing Oops!",
+   "url": "https://www.marketingoops.com/news/biz-news/mr-diy-season-of-giving-2026/"
   }
  ],
  "lifestyle": {
-  "title": "Midweek check-in: pack a mask & count down 3 days to Singapore",
-  "body": "เช้าวันพุธนี้ลมในกรุงเทพฯ เริ่มอ่อนลงและมีโอกาสฝุ่นสะสมช่วงพุธ–ศุกร์ แนะนำให้เช็กค่าฝุ่นก่อนออกจากบ้าน พกหน้ากากเผื่อไว้ และทานมื้อเช้าให้อิ่มก่อนขยับตัวเบาๆ นะครับ อีกแค่ 3 วันก็จะถึงทริปสิงคโปร์ (26–28 ธ.ค.) แล้ว วันนี้ค่อยๆ เช็กพาสปอร์ต ปลั๊กแปลงไฟ (Type G) และลิสต์ร้านอร่อยให้พร้อมแบบไม่เร่งรีบครับ",
-  "note": "Weather: Open-Meteo / AirBKK (Bangkok, 23 Dec 2026)"
+  "title": "Merry Christmas Eve! คืนนี้ชมจันทร์ & นับถอยหลัง 2 วันสู่สิงคโปร์",
+  "body": "สุขสันต์วันคริสต์มาสอีฟครับพี่นัดดา 🎄 วันนี้ค่าฝุ่นในกรุงเทพฯ ขยับขึ้นมาแถว 30.2 มคก./ลบ.ม. พกหน้ากากติดกระเป๋าไว้ ทานมื้อเช้าให้อิ่ม และออกกำลังกายเบาๆ ตามจังหวะที่สบายตัวนะครับ คืนนี้ลองแวะมองฟ้าดูซูเปอร์ฟูลมูนใหญ่ที่สุดของปีด้วย ส่วนทริปสิงคโปร์ (26–28 ธ.ค.) เหลืออีกแค่ 2 วัน — วันนี้เป็นวันแรกที่เปิดให้กรอก SG Arrival Card ออนไลน์ฟรี (ภายใน 3 วันก่อนเดินทาง) ทำเก็บไว้ก่อนได้เลย จะได้ผ่านตม. ชิลๆ ครับ",
+  "note": "Weather: Open-Meteo / AirBKK (Bangkok, 24 Dec 2026)"
  },
  "word": {
-  "word": "resilient",
+  "word": "luminous",
   "pos": "adj.",
-  "ipa": "/rɪˈzɪl.jənt/",
-  "th": "ยืดหยุ่น / ฟื้นตัวได้เร็ว",
-  "def": "able to recover quickly from difficulties, setbacks, or sudden changes.",
-  "ex": "A resilient social media plan adapts smoothly whenever platform algorithms change overnight."
+  "ipa": "/ˈluː.mɪ.nəs/",
+  "th": "ส่องสว่าง / เปล่งประกาย",
+  "def": "full of or shedding steady light; bright or shining, especially in the dark.",
+  "ex": "A luminous super full moon will brighten the Bangkok skyline this Christmas Eve."
  },
  "english": {
-  "title": "Ordering coffee & kaya toast at a Singapore kopitiam",
+  "title": "Checking into your Singapore hotel & asking for local tips",
   "dialogue": [
    [
     "Nadda",
-    "Good morning! Could I have one kaya toast set with soft-boiled eggs, please?"
+    "Hi, good afternoon! I have a reservation under Natlada."
    ],
    [
-    "Uncle",
-    "Sure! What drink would you like with that?"
-   ],
-   [
-    "Nadda",
-    "A hot Kopi-C siew dai, please — less sweet."
-   ],
-   [
-    "Uncle",
-    "Okay, one Kopi-C less sweet. Having here or takeaway?"
+    "Reception",
+    "Welcome to Singapore! May I see your passport, please?"
    ],
    [
     "Nadda",
-    "Having here, please. Do you accept contactless card or PayNow?"
+    "Here you go. Is it possible to get a quiet room on a higher floor?"
    ],
    [
-    "Uncle",
-    "Cash or PayNow here, miss — that'll be six dollars fifty."
+    "Reception",
+    "Let me check — yes, we have a lovely room on the 12th floor ready for you now."
+   ],
+   [
+    "Nadda",
+    "That's wonderful, thank you! Also, is there a good hawker centre within walking distance?"
+   ],
+   [
+    "Reception",
+    "Yes, just five minutes down the street — their chicken rice is a local favourite!"
    ]
   ],
   "vocab": [
    [
-    "Kopi-C siew dai",
-    "กาแฟใส่นมข้นจืด หวานน้อย (สูตรจำง่ายเวลาสั่งร้านโกปี๊ที่สิงคโปร์)"
+    "I have a reservation under [Name]",
+    "ฉันจองห้องพักไว้ในชื่อ... (ประโยคมาตรฐานที่ใช้ได้ทั้งโรงแรมและร้านอาหาร)"
    ],
    [
-    "soft-boiled eggs",
-    "ไข่ลวก (มักเสิร์ฟคู่ซีอิ๊วขาวกับพริกไทยขาวในชุดอาหารเช้า)"
+    "a quiet room on a higher floor",
+    "ห้องที่เงียบหน่อยบนชั้นสูงๆ (ขอเพิ่มอย่างสุภาพเวลาเช็กอินได้เสมอ)"
    ],
    [
-    "Having here or takeaway?",
-    "ทานที่นี่หรือกลับบ้าน? (ที่สิงคโปร์บางร้านเรียกกลับบ้านว่า 'dabao')"
+    "within walking distance",
+    "อยู่ในระยะที่เดินไปได้ (ใช้ถามทางหรือหาร้านอร่อยใกล้ที่พักได้สะดวกมาก)"
    ],
    [
-    "contactless card",
-    "บัตรแตะจ่าย (Visa/Mastercard แตะจ่ายได้เกือบทุกที่ แต่ร้านเล็กๆ ใน hawker ยังนิยมเงินสดหรือ PayNow)"
+    "local favourite",
+    "ร้านหรือเมนูโปรดของคนท้องถิ่น (ฟังดูเป็นธรรมชาติและช่วยให้ได้ร้านเด็ดไม่ซ้ำทัวร์)"
    ]
   ],
-  "tip": "จำรหัสสั้นๆ สำหรับร้านกาแฟสิงคโปร์ครับ: 'O' = ไม่ใส่นม (กาแฟดำ), 'C' = นมข้นจืด, 'Kosong' = ไม่ใส่น้ำตาล, 'Siew Dai' = หวานน้อย — สั่งคล่องเหมือนคนท้องถิ่นเลยครับ!"
+  "tip": "ทริกเล็กๆ สำหรับสิงคโปร์ครับ: ขึ้นรถไฟฟ้า MRT และรถเมล์สามารถแตะบัตรเครดิต/เดบิต Contactless (Visa/Mastercard) ผ่านระบบ SimplyGo ได้เลย ไม่ต้องเสียเวลาต่อคิวซื้อบัตรแยกครับ"
  },
  "know": [
   {
-   "title": "Why does Bangkok see high tides around late December?",
-   "body": "ช่วงปลายธันวาคมตรงกับจังหวะน้ำเกิด (Spring Tide) ที่ดวงจันทร์และดวงอาทิตย์เรียงตัวดึงดูดน้ำทะเลแรงกว่าปกติ ผนวกกับลมมรสุมที่พัดดันมวลน้ำเข้าอ่าวไทย ทำให้น้ำทะเลหนุนสูงขึ้นตามแม่น้ำเจ้าพระยา โดยเฉพาะช่วงเช้าและค่ำครับ"
+   "title": "Why is tonight's full moon a 'Super Full Moon'?",
+   "body": "วงโคจรของดวงจันทร์รอบโลกเป็นวงรี ไม่ได้เป็นวงกลมเป๊ะ เมื่อวันเพ็ญตรงกับจังหวะที่ดวงจันทร์โคจรเข้าใกล้โลกมากที่สุด (Perigee) เราจึงมองเห็นดวงจันทร์มีขนาดใหญ่กว่าปกติราว 7.8% และสว่างขึ้นกว่าคืนเพ็ญทั่วไปครับ"
   },
   {
-   "title": "Quick Singapore kopitiam cheat sheet",
-   "body": "ร้านกาแฟดั้งเดิม (Kopitiam) ในสิงคโปร์ใช้ศัพท์สั้นๆ จากภาษาฮกเกี้ยนและมาเลย์: Kopi = กาแฟใส่นมข้นหวาน, Kopi-O = กาแฟดำใส่น้ำตาล, Kopi-C = กาแฟใส่นมข้นจืด, Peng = ใส่น้ำแข็ง, Kosong = ไม่หวานเลย และ Siew Dai = หวานน้อยครับ"
+   "title": "Singapore pre-flight checklist in 60 seconds",
+   "body": "ก่อนบินไปสิงคโปร์ 26 ธ.ค. นี้ เช็ก 3 อย่างง่ายๆ ครับ: (1) กรอก SG Arrival Card ออนไลน์ฟรีผ่านแอป MyICA หรือเว็บ ICA ภายใน 3 วันก่อนถึง (2) เตรียมปลั๊กแปลงไฟหัว 3 ขาเหลี่ยม (Type G) และ (3) เปิดแตะจ่าย Contactless สำหรับขึ้น MRT/รถเมล์ได้เลยครับ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1947",
-   "text": "Scientists at Bell Laboratories in New Jersey demonstrated the first working transistor, sparking the modern electronics and computing era."
+   "year": "1968",
+   "text": "Apollo 8 astronauts became the first humans to orbit the Moon, capturing the iconic 'Earthrise' photograph and sending a Christmas Eve broadcast back to Earth."
   },
   {
-   "year": "1954",
-   "text": "Dr. Joseph Murray performed the world's first successful human kidney transplant between identical twins in Boston."
+   "year": "1914",
+   "text": "During World War I, informal Christmas Eve truces broke out along parts of the Western Front as soldiers sang carols and exchanged greetings across no man's land."
   }
  ],
  "three_things": [
-  "ปภ. เตือนน้ำทะเลหนุนสูง กทม.–6 จว. 23 ธ.ค.–1 ม.ค. + กทม. เสี่ยงฝุ่น PM2.5 สะสมพุธ–ศุกร์ พกหน้ากากเผื่อไว้ครับ",
-  "IG ยันใส่ 'link in bio' ไม่ลด Reach (แต่โพสต์ขายเยอะเกินไปอาจลด) ส่วน LinkedIn แนบลิงก์ในโพสต์ลด Impressions เฉลี่ย 28%",
-  "Practise for Singapore: 'Could I have a kaya toast set and a hot Kopi-C siew dai, having here please?'"
+  "คืนคริสต์มาสอีฟนี้มีซูเปอร์ฟูลมูนใหญ่สุดของปี (+7.8%) ส่วนกลางวันฝุ่น PM2.5 กทม. ขึ้นแตะ 30.2 มคก./ลบ.ม. พกหน้ากากเผื่อไว้ครับ",
+  "Meta เล็งใช้แชต Muse AI ช่วยยิงแอด + เพิ่มการเชื่อม Conversion ระยะยาว ขณะที่ Google ยอมรับว่า AI Overviews ดึงคลิกเว็บลดลง",
+  "นับถอยหลัง 2 วันสู่สิงคโปร์: วันนี้กรอก SG Arrival Card ออนไลน์ฟรีได้แล้ว และลองซ้อมประโยคเช็กอินโรงแรมในมุมภาษาอังกฤษครับ"
  ],
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "weather": {
-  "max": 33,
+  "max": 34,
   "min": 22,
   "rain": 0,
   "uv": 7,
   "cond": "Overcast",
-  "humidity": 86,
+  "humidity": 84,
   "source": "Open-Meteo",
-  "fetched": "06:29"
+  "fetched": "06:21"
  },
  "wordsearch": {
   "grid": [
-   "MUYSMOGACD",
-   "VRLSNYDIHT",
-   "OROVASSJUI",
-   "KBDCTPHDDD",
-   "VETRKIYSEE",
-   "FSOIAEKNBS",
-   "BHKOVNTKFN",
-   "SUOIIWLDCD",
-   "MWJLVOGVUR",
-   "KOPITRAINR"
+   "MUGFELYMLF",
+   "MOONUMHJGH",
+   "KCTRUCEYCR",
+   "XGVJRPVLSA",
+   "HMVCTCHRCT",
+   "OBAMABVEYE",
+   "TBASLCGLVL",
+   "EEANDOMUSE",
+   "LKSAMUVPUF",
+   "UUWSGAMETC"
   ],
   "words": [
    {
-    "word": "ROCKET",
+    "word": "TRUCE",
     "cells": [
-     [
-      1,
-      1
-     ],
      [
       2,
       2
      ],
      [
-      3,
+      2,
       3
      ],
      [
-      4,
+      2,
       4
      ],
      [
-      5,
+      2,
       5
      ],
      [
-      6,
+      2,
       6
      ]
     ]
    },
    {
-    "word": "SHORTS",
+    "word": "HOTEL",
     "cells": [
      [
-      7,
+      4,
+      0
+     ],
+     [
+      5,
       0
      ],
      [
       6,
-      1
+      0
      ],
      [
-      5,
-      2
+      7,
+      0
      ],
-     [
-      4,
-      3
-     ],
-     [
-      3,
-      4
-     ],
-     [
-      2,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "TIDES",
-    "cells": [
-     [
-      1,
-      9
-     ],
-     [
-      2,
-      9
-     ],
-     [
-      3,
-      9
-     ],
-     [
-      4,
-      9
-     ],
-     [
-      5,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "TRAIN",
-    "cells": [
-     [
-      9,
-      4
-     ],
-     [
-      9,
-      5
-     ],
-     [
-      9,
-      6
-     ],
-     [
-      9,
-      7
-     ],
-     [
-      9,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "LINKS",
-    "cells": [
      [
       8,
-      3
-     ],
-     [
-      7,
-      4
-     ],
-     [
-      6,
-      5
-     ],
-     [
-      5,
-      6
-     ],
-     [
-      4,
-      7
+      0
      ]
     ]
    },
    {
-    "word": "KOPI",
+    "word": "MOON",
     "cells": [
      [
-      9,
+      1,
       0
      ],
      [
-      9,
+      1,
       1
      ],
      [
-      9,
+      1,
       2
      ],
      [
-      9,
+      1,
       3
      ]
     ]
    },
    {
-    "word": "CHUD",
+    "word": "XMAS",
     "cells": [
      [
-      0,
-      8
-     ],
-     [
-      1,
-      8
-     ],
-     [
-      2,
-      8
-     ],
-     [
       3,
-      8
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      3
      ]
     ]
    },
@@ -382,20 +299,83 @@
     "word": "SMOG",
     "cells": [
      [
-      0,
+      9,
       3
      ],
      [
-      0,
+      8,
       4
      ],
      [
-      0,
+      7,
       5
      ],
      [
-      0,
+      6,
       6
+     ]
+    ]
+   },
+   {
+    "word": "RATE",
+    "cells": [
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "MUSE",
+    "cells": [
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "GAME",
+    "cells": [
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
      ]
     ]
    }
@@ -404,102 +384,102 @@
  "sudoku": {
   "puzzle": [
    [
-    0,
     6,
-    0,
-    2,
-    5,
-    3
-   ],
-   [
-    0,
-    5,
-    3,
-    0,
-    6,
-    1
-   ],
-   [
-    0,
-    2,
-    5,
+    4,
     0,
     0,
+    1,
     0
    ],
    [
-    3,
     0,
-    6,
-    0,
-    0,
-    0
-   ],
-   [
-    6,
     1,
     0,
-    5,
-    3,
-    4
+    0,
+    0,
+    2
    ],
    [
-    5,
-    3,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    6,
     4,
     0,
     0,
     0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    3,
+    0,
+    5,
+    6
    ]
   ],
   "solution": [
    [
-    4,
     6,
-    1,
-    2,
-    5,
-    3
-   ],
-   [
-    2,
-    5,
-    3,
     4,
-    6,
-    1
-   ],
-   [
-    1,
     2,
-    5,
     3,
-    4,
-    6
-   ],
-   [
-    3,
-    4,
-    6,
     1,
-    2,
     5
    ],
    [
-    6,
-    1,
-    2,
-    5,
     3,
+    1,
+    5,
+    6,
+    4,
+    2
+   ],
+   [
+    2,
+    3,
+    1,
+    5,
+    6,
     4
    ],
    [
     5,
-    3,
-    4,
     6,
+    4,
+    2,
+    3,
+    1
+   ],
+   [
     1,
-    2
+    5,
+    6,
+    4,
+    2,
+    3
+   ],
+   [
+    4,
+    2,
+    3,
+    1,
+    5,
+    6
    ]
   ]
  }
