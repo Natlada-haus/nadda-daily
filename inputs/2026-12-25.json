@@ -1,0 +1,191 @@
+{
+  "issue_no": 74,
+  "tagline": "Merry Christmas! สุวรรณภูมิรับ 2.3 ล้านคนช่วงหยุดยาว · ฝุ่น PM2.5 เกินเกณฑ์ 23 เขต · YouTube เพิ่ม AI ทำเอฟเฟกต์ Shorts",
+  "thailand": [
+    {
+      "lead": true,
+      "title": "Suvarnabhumi expects over 2.3m passengers for Christmas and New Year",
+      "th": "ท่าอากาศยานสุวรรณภูมิคาดการณ์จะมีผู้โดยสารเดินทางช่วงคริสต์มาสและปีใหม่ (25 ธ.ค. – 4 ม.ค.) กว่า 2.3 ล้านคน เฉลี่ยวันละ 215,224 คน (+2.3% จากปีก่อน) รวม 12,695 เที่ยวบิน โดยเป็นผู้โดยสารระหว่างประเทศราว 1.9 ล้านคน พร้อมจัดรถรับส่งเสริมช่วงพีค ใครมีไฟล์ทบินพรุ่งนี้เผื่อเวลาเดินทางและเช็กอินเพิ่มอีกนิดนะครับ",
+      "en": "Bangkok's Suvarnabhumi Airport expects over 2.3 million passengers across 12,695 flights between Dec 25 and Jan 4—averaging 215,224 travelers a day (+2.3% YoY), including roughly 1.9 million international passengers—and is adding extra peak-hour transport.",
+      "source": "The Nation",
+      "url": "https://www.nationthailand.com/news/tourism/40075033"
+    },
+    {
+      "title": "PM2.5 exceeds daily limit in 23 Bangkok districts",
+      "th": "สถานการณ์ฝุ่น PM2.5 ในกรุงเทพฯ ขยับรุนแรงขึ้น โดยเมื่อเช้าวันที่ 24 ธ.ค. มีถึง 23 เขตที่ค่าฝุ่นเกินเกณฑ์มาตรฐาน 37.5 มคก./ลบ.ม. (เพิ่มจากเพียง 2 เขตในวันก่อนหน้า) ค่าเฉลี่ยทั้งเมืองพุ่งขึ้น 26.5% แตะ 38.2 มคก./ลบ.ม. สูงสุดที่หนองแขม 46.9 ปทุมวัน 45.5 และป้อมปราบศัตรูพ่าย 44.7 มคก./ลบ.ม. ออกนอกบ้านวันนี้ใส่หน้ากากกันฝุ่นด้วยนะครับ",
+      "en": "PM2.5 levels exceeded Thailand's 37.5 µg/m³ daily limit in 23 Bangkok districts on Dec 24—up sharply from two the previous morning—as the citywide average jumped 26.5% to 38.2 µg/m³, led by Nong Khaem (46.9) and Pathum Wan (45.5).",
+      "source": "The Nation",
+      "url": "https://www.nationthailand.com/thailand/bangkok/40075008"
+    },
+    {
+      "title": "Anutin vows to expand 30-baht healthcare scheme",
+      "th": "นายกรัฐมนตรีอนุทิน ชาญวีรกูล ยืนยันไม่มีการตัดลดสิทธิประโยชน์หรือเก็บค่าธรรมเนียมร่วมจ่าย (co-payment) ในโครงการหลักประกันสุขภาพถ้วนหน้า 30 บาท โดยชี้ว่ารัฐบาลมีแนวทางขยายความครอบคลุมให้ประชาชนเข้าถึงการรักษาได้มากขึ้นแทนการลดสิทธิ",
+      "en": "Prime Minister Anutin Charnvirakul ruled out cutting universal healthcare benefits or introducing co-payments under Thailand's 30-baht scheme, stating that coverage should expand rather than scale back.",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3378413/anutin-vows-to-expand-30baht-scheme"
+    },
+    {
+      "title": "Anutin rules out early reopening of Thai-Cambodian border checkpoints",
+      "th": "นายกรัฐมนตรีและรมว.มหาดไทย อนุทิน ชาญวีรกูล ปฏิเสธกระแสข่าวว่าไทยเตรียมฟื้นความสัมพันธ์ทางการทูตกับกัมพูชาในเร็วๆ นี้ โดยย้ำว่าการเปิดจุดผ่านแดนไทย-กัมพูชาจะเป็นเรื่องที่พิจารณาเป็นลำดับสุดท้าย",
+      "en": "Prime Minister and Interior Minister Anutin Charnvirakul denied speculation that Thailand is preparing to restore diplomatic ties with Cambodia, stressing that reopening border checkpoints will be the final consideration.",
+      "source": "The Nation",
+      "url": "https://www.nationthailand.com/news/politics/40075020"
+    }
+  ],
+  "world": [
+    {
+      "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+      "th": "ข้อตกลงหยุดยิงช่วงคริสต์มาสระยะแรกจากทั้งหมด 3 ช่วงระหว่างรัสเซียและยูเครนเริ่มต้นขึ้นโดยไม่มีการโจมตีขนาดใหญ่ อย่างไรก็ตาม ทั้งสองฝ่ายต่างออกมากล่าวหาอีกฝ่ายว่าละเมิดข้อตกลงหยุดยิง โดยฝั่งยูเครนรายงานว่ามีผู้เสียชีวิตและบาดเจ็บจากเหตุละเมิดบางจุด",
+      "en": "The first of three holiday ceasefires between Russia and Ukraine began without major assaults, though both Kyiv and Moscow accused each other of violations, with reported Ukrainian casualties.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+      "title": "Raging winter storm leaves over 250,000 US homes without power before Christmas",
+      "th": "พายุฤดูหนาวลูกใหญ่พัดถล่มข้ามสหรัฐอเมริกาในวันคริสต์มาสอีฟ ส่งผลให้บ้านเรือนกว่า 250,000 หลังคาเรือนไม่มีไฟฟ้าใช้ เที่ยวบินจำนวนมากถูกยกเลิกและดีเลย์กระทบการเดินทางช่วงเทศกาล ขณะที่นิวยอร์กซิตี้เผชิญลมแรงและฝนตกหนักจนต้องออกประกาศเฝ้าระวังน้ำท่วม",
+      "en": "A massive cross-country winter storm battered the US power grid on Christmas Eve, leaving more than 250,000 households without electricity, disrupting holiday flights, and triggering flood watches in New York City.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas"
+    },
+    {
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "th": "ทีมนักประดาน้ำทหารโบลิเวียช่วยเหลือคนงานเหมืองทองคำ 26 รายที่ติดอยู่ใต้ดินเกือบ 2 วันในเมืองโซราตา ทางเหนือของกรุงลาปาซ ได้อย่างปลอดภัย หลังฝนตกหนักจากปรากฏการณ์เอลนีโญทำให้น้ำป่าไหลท่วมและดินโคลนปิดปากอุโมงค์ ส่วนคนงานอีก 1 รายเสียชีวิต",
+      "en": "Military divers rescued 26 goldminers trapped for nearly two days underground in Sorata, north of La Paz, after El Niño torrential rains flooded the mine and blocked its exit; one miner died.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+    }
+  ],
+  "social": [
+    {
+      "title": "Meta introduces white paper series exploring AI for marketers",
+      "th": "Meta เปิดตัวชุดเอกสารวิจัย (white paper series) เจาะลึกผลกระทบของ AI ต่อวงการการตลาด โดยฉบับแรกเน้นแนวทางที่สมดุลระหว่างการใช้เครื่องมือ AI ของแพลตฟอร์มควบคู่กับความเชี่ยวชาญและความคิดสร้างสรรค์ของนักการตลาดที่เป็นมนุษย์",
+      "why": "ใช้เป็นอ้างอิงเวลาพรีเซนต์ลูกค้าหรือวางแผนปี 2027 ได้ดีมากครับ — โฟกัสว่า AI ช่วยสเกลงานและออปติไมซ์แอด ส่วนทีมครีเอทีฟคือคนคุมโทนและอินไซต์ของแบรนด์",
+      "source": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/"
+    },
+    {
+      "title": "YouTube adds AI-assisted effects creation for Shorts",
+      "th": "YouTube อัปเกรดแอป Effect Maker เพิ่มฟีเจอร์สร้างวิชวลเอฟเฟกต์สำหรับ Shorts ด้วยการพิมพ์คำสั่งแบบแชต (conversational prompt) ช่วยให้ครีเอเตอร์และแบรนด์สร้างเอฟเฟกต์เฉพาะตัวได้เร็วและง่ายขึ้นโดยไม่ต้องเขียนโค้ดซับซ้อน",
+      "why": "แบรนด์สามารถทำ Custom Effect สำหรับแคมเปญสั้นๆ บน Shorts เพื่อชวนคนดูเล่นและปั้น UGC ได้ไวขึ้นมากในงบที่ไม่สูงครับ",
+      "source": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+    },
+    {
+      "title": "X Money is now available to all US users",
+      "th": "X เปิดให้บริการระบบการเงิน 'X Money' แก่ผู้ใช้ในสหรัฐฯ ครบทุกคนแล้ว โดยจูงใจด้วยดอกเบี้ยเงินฝาก 6% ต่อปี และแคชแบ็ก 3% ผ่านบัตร X Card เพื่อดันแอปให้ก้าวสู่ Everything App ที่มีทั้งโซเชียลและการจ่ายเงินในที่เดียว",
+      "why": "สัญญาณสำคัญของ Social Commerce และ Creator Economy ครับ — เมื่อแพลตฟอร์มมีระบบจ่ายเงินในตัว การปิดการขายและทิปครีเอเตอร์จะสั้นลงมากในอนาคต",
+      "source": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/"
+    },
+    {
+      "title": "McDonald's เปลี่ยนกระดาษห่อ McMuffin เป็นกระดาษห่อของขวัญวันหยุด",
+      "th": "McDonald's ปล่อยไอเดียสุดน่ารักช่วงเทศกาล นำ 'กระดาษห่อ McMuffin' ชนิดและขนาดเดียวกับที่ใช้ในร้านจริง มาวางขายเป็นชุดกระดาษห่อของขวัญลิมิเต็ดผ่านร้านออนไลน์ Golden Arches Unlimited เปลี่ยนแพ็กเกจจิ้งมื้อเช้าธรรมดาให้กลายเป็นของสะสมที่คนอยากถ่ายรูปแชร์",
+      "why": "ตัวอย่างชั้นยอดของ Brand Asset Storytelling ครับ — หยิบของคุ้นตาที่ลูกค้าจำได้ทันทีมาบิดบริบทให้เข้าเทศกาล เกิด Earned Media บนโซเชียลแบบไม่ต้องทุ่มงบโปรดักชันใหญ่",
+      "source": "Marketing Oops!",
+      "url": "https://www.marketingoops.com/campaigns/design/mcmuffin-mcdonalds-gift-wrapping-paper/"
+    },
+    {
+      "title": "เดอะมอลล์ กรุ๊ป เผยอินไซต์ช้อปปีใหม่ 2570: Gift Giving & Self-Gifting มาแรง",
+      "th": "ผลสำรวจสมาชิก M Card จากเดอะมอลล์ กรุ๊ป ชี้ว่าตลาดของขวัญปีใหม่ปีนี้โตพร้อมกันทั้งฝั่งซื้อให้คนรอบตัว (Gift Giving) และซื้อให้รางวัลตัวเอง (Self-Gifting) โดยลูกค้ายังเลือกช้อปหน้าร้านเพราะต้องการความสะดวกเรื่องบริการห่อของขวัญและการเปลี่ยนสินค้า",
+      "why": "เป็นมุมคอนเทนต์ส่งท้ายปีที่หยิบไปปรับใช้ได้ทันทีครับ — ลองวางโพสต์แนวมอบของขวัญให้ตัวเอง ('เหนื่อยมาทั้งปี ให้รางวัลตัวเองหน่อย') คู่กับโปรโมชันห่อของขวัญหรือหน้าร้านครับ",
+      "source": "Marketing Oops!",
+      "url": "https://www.marketingoops.com/news/biz-news/the-mall-gift-joy-journey-insights/"
+    }
+  ],
+  "lifestyle": {
+    "title": "Merry Christmas 2026! เช็กกระเป๋าคืนนี้ก่อนบินสิงคโปร์พรุ่งนี้",
+    "body": "สุขสันต์วันคริสต์มาสครับพี่นัดดา 🎄✨ วันนี้ฝุ่น PM2.5 ในกรุงเทพฯ ขยับเกินเกณฑ์ 23 เขต (เฉลี่ย 38.2 มคก./ลบ.ม.) ออกไปไหนอย่าลืมพกหน้ากาก ทานมื้อเช้าให้อิ่ม และพักผ่อนให้เต็มที่นะครับ ส่วนพรุ่งนี้ (26 ธ.ค.) ก็ถึงวันบินไปสิงคโปร์แล้ว! สุวรรณภูมิช่วงหยุดยาวคนแน่นมาก (เฉลี่ยวันละกว่า 2.15 แสนคน) อย่าลืมเผื่อเวลาเดินทาง เช็กพาสปอร์ต + SG Arrival Card + หัวปลั๊ก Type G ให้เรียบร้อยคืนนี้ พรุ่งนี้จะได้ออกเดินทางแบบสบายใจครับ",
+    "note": "Air quality: Bangkok Air Quality Information Centre / The Nation (Dec 2026)"
+  },
+  "word": {
+    "word": "festive",
+    "pos": "adj.",
+    "ipa": "/ˈfes.tɪv/",
+    "th": "รื่นเริง / เต็มไปด้วยบรรยากาศเฉลิมฉลอง",
+    "def": "cheerful and jovially celebratory, especially relating to a holiday or festival.",
+    "ex": "Orchard Road is especially festive in late December with dazzling Christmas lights."
+  },
+  "english": {
+    "title": "Ordering at a Singapore Kopitiam & Hawker Centre",
+    "dialogue": [
+      [
+        "Nadda",
+        "Hi Auntie, one Kopi-C Siew Dai iced, please!"
+      ],
+      [
+        "Stall Owner",
+        "Okay, iced Kopi-C less sweet. Having here or takeaway?"
+      ],
+      [
+        "Nadda",
+        "Having here, please. Can I pay by card or cash only?"
+      ],
+      [
+        "Stall Owner",
+        "Cash or PayNow only, girl. That's two dollars twenty."
+      ],
+      [
+        "Nadda",
+        "Here's five dollars. Thank you so much!"
+      ],
+      [
+        "Stall Owner",
+        "Thank you, enjoy your drink!"
+      ]
+    ],
+    "vocab": [
+      [
+        "Having here or takeaway?",
+        "ทานที่นี่หรือกลับบ้านครับ/คะ? (ที่สิงคโปร์นิยมพูด 'having here' หรือ 'dabao' แปลว่าห่อกลับ)"
+      ],
+      [
+        "Siew Dai (less sweet)",
+        "หวานน้อย (คำสั่งยอดฮิตเวลาสั่งกาแฟหรือชาที่ร้านโกปี๊ในสิงคโปร์)"
+      ],
+      [
+        "Cash or PayNow only",
+        "รับเฉพาะเงินสดหรือ PayNow (ฮอว์กเกอร์หลายร้านยังไม่รับบัตรเครดิต พกเงินสด SGD ติดตัวไว้บ้างนะครับ)"
+      ],
+      [
+        "That's two dollars twenty",
+        "ราคา 2.20 ดอลลาร์สิงคโปร์ (วิธีบอกราคาแบบสั้นๆ ที่ได้ยินบ่อยมาก)"
+      ]
+    ],
+    "tip": "ทริกวัฒนธรรมสิงคโปร์ครับ: ถ้าเห็นซองกระดาษทิชชูวางอยู่บนโต๊ะใน Hawker Centre นั่นคือการ 'Chope' (จองโต๊ะ) ของคนท้องถิ่นนะครับ ห้ามเผลอไปนั่งทับ และเราก็พกซองทิชชูไปวางจองโต๊ะก่อนเดินไปสั่งอาหารได้เหมือนกันครับ!"
+  },
+  "know": [
+    {
+      "title": "Singapore Kopitiam coffee lingo in 30 seconds",
+      "body": "เวลาสั่งกาแฟที่สิงคโปร์จำสูตรง่ายๆ ครับ: 'Kopi' = กาแฟใส่นมข้นหวาน, 'Kopi-O' = กาแฟดำใส่น้ำตาล, 'Kopi-C' = กาแฟใส่นมข้นจืด+น้ำตาล, เติม 'Kosong' = ไม่ใส่น้ำตาล, 'Siew Dai' = หวานน้อย, และ 'Peng' = ใส่น้ำแข็ง (เช่น Kopi-C Siew Dai Peng)!"
+    },
+    {
+      "title": "Why is December 26 called Boxing Day?",
+      "body": "ชื่อ 'Boxing Day' ในประเทศเครือจักรภพ (รวมถึงสิงคโปร์ที่รับอิทธิพลอังกฤษ) ไม่ได้เกี่ยวกับมวยครับ แต่มาจากธรรมเนียมในศตวรรษที่ 19 ที่เจ้านายและครอบครัวมั่งคั่งจะมอบ 'Christmas Box' (กล่องของขวัญหรือเงินโบนัส) ให้คนรับใช้และคนส่งของในวันรุ่งขึ้นหลังวันคริสต์มาส"
+    }
+  ],
+  "on_this_day": [
+    {
+      "year": "1991",
+      "text": "Mikhail Gorbachev resigned as President of the Soviet Union on Christmas Day, formally marking the end of the USSR and the Cold War."
+    },
+    {
+      "year": "2021",
+      "text": "NASA's James Webb Space Telescope launched from French Guiana on Christmas morning, opening a new era of deep-space infrared astronomy."
+    }
+  ],
+  "three_things": [
+    "Merry Christmas! วันนี้ฝุ่น PM2.5 กทม. เกินเกณฑ์ 23 เขต (เฉลี่ย 38.2) ออกนอกบ้านใส่หน้ากากด้วยนะครับ",
+    "พรุ่งนี้บินสิงคโปร์แล้ว — สุวรรณภูมิช่วงหยุดยาวรับผู้โดยสารวันละกว่า 2.15 แสนคน เผื่อเวลาเดินทางและเช็ก SG Arrival Card คืนนี้ครับ",
+    "Social Pulse วันนี้: Meta ออก White Paper AI สำหรับนักการตลาด, YouTube เพิ่ม AI ทำเอฟเฟกต์ Shorts และอินไซต์ Self-Gifting ปีใหม่จากเดอะมอลล์"
+  ],
+  "wordsearch_words": [
+    "XMAS",
+    "GIFT",
+    "KOPI",
+    "SMOG",
+    "FLIGHT",
+    "SHORTS",
+    "META",
+    "SNOW"
+  ]
+}
