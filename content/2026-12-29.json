@@ -1,0 +1,529 @@
+{
+ "issue_no": 78,
+ "tagline": "กลับบ้านแล้ว! ไทย-กัมพูชาเตรียมคุยระดับ รมว.กลาโหม · ฝุ่น PM2.5 อาจยาว 5 เดือน · TikTok Next 2027 มาแล้ว & IG บอกเหตุผลป้าย AI",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Thailand, Cambodia to hold defence talks following trilateral meeting in China",
+   "th": "ไทย จีน และกัมพูชา สรุปการประชุมสามฝ่ายที่เมืองกุ้ยหลิน โดยตกลงให้รัฐมนตรีกลาโหมไทยและกัมพูชาหารือกันเพื่อเสริมความร่วมมือด้านความมั่นคงชายแดนและความปลอดภัยของประชาชน ตามแนวทางแถลงการณ์ร่วมที่ลงนามเมื่อปีที่แล้ว",
+   "en": "Thailand, China and Cambodia concluded trilateral talks in Guilin, agreeing that the Thai and Cambodian defence ministers will meet to strengthen cooperation on border security and public safety.",
+   "source": "Khaosod English",
+   "url": "https://www.khaosodenglish.com/news/2026/12/28/thailand-cambodia-to-hold-defence-talks-following-trilateral-meeting-in-china/"
+  },
+  {
+   "title": "Haze season could last five months from January",
+   "th": "มีรายงานว่าไทยอาจเจอฝุ่น PM2.5 ยาวถึง 5 เดือนตั้งแต่มกราคม 2027 เพราะภัยแล้งทำให้ช่วงเผาเศษวัสดุการเกษตรยาวขึ้น กรมควบคุมมลพิษจึงแจ้งเตือนจังหวัดต่างๆ เร็วขึ้น และความเสี่ยงอาจลากยาวถึงพฤษภาคม",
+   "en": "Thailand could face PM2.5 haze for five months from January 2027 as drought prolongs crop burning; the Pollution Control Department is alerting provinces earlier.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
+  },
+  {
+   "title": "Tourist arrivals set to fall 5.2 million short of 2026 target",
+   "th": "ไทยมีแนวโน้มปิดปี 2026 ด้วยจำนวนนักท่องเที่ยวต่างชาติต่ำกว่าเป้าราว 5.2 ล้านคน จากสงครามตะวันออกกลาง ราคาน้ำมันที่สูงขึ้น และดีมานด์จากจีนที่อ่อนลง ขณะที่สุวรรณภูมิรับผู้โดยสารขาเข้าราว 100,000 คนต่อวันในช่วงพีค",
+   "en": "Thailand is on course to end 2026 about 5.2 million international visitors below target, blamed on the Middle East war, higher oil prices and weaker Chinese demand.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
+  },
+  {
+   "title": "Thailand prepares for New Year travel; EFTA trade deal starts 1 January",
+   "th": "รัฐบาลสั่งตรวจความปลอดภัยสถานบันเทิงและที่พักทั่วประเทศ คาดรถกว่า 11 ล้านคันใช้ถนนสายหลักช่วงหยุดยาว ส่วนพัทยาจัดเคานต์ดาวน์ฟรี 29–31 ธ.ค. และ FTA ไทย-EFTA (4 ประเทศยุโรป) มีผล 1 ม.ค. ลดหรือยกเว้นภาษีนำเข้าหลายรายการ",
+   "en": "Nationwide safety checks are under way for the New Year break, with over 11 million vehicles expected on main roads; Thailand's FTA with EFTA takes effect on 1 January 2027.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
+  }
+ ],
+ "world": [
+  {
+   "title": "US strikes military targets in Havana",
+   "th": "สหรัฐฯ โจมตีเป้าหมายทางทหารในกรุงฮาวานา คิวบา เมื่อเช้าวันจันทร์ (28 ธ.ค.) โดยประธานาธิบดีทรัมป์อ้างว่าทำลายโครงการโดรนและขีปนาวุธของคิวบา รัสเซีย อิหร่าน และคิวบาประณาม และมีการชุมนุมต่อต้านในยุโรป",
+   "en": "The US struck military targets in Havana on 28 December; President Trump said the attack destroyed Cuba's drone and missile programme. Russia, Iran and Cuba condemned the strikes.",
+   "source": "The Early Bulletin",
+   "url": "https://earlybulletin.com/"
+  },
+  {
+   "title": "China submits draft AI bill to top legislature",
+   "th": "จีนยื่นร่างกฎหมายปัญญาประดิษฐ์ (AI) ให้สภาสูงสุดพิจารณาเป็นครั้งแรก ตามรายงานของซินหัว",
+   "en": "China has submitted a draft artificial intelligence law to its top legislature for a first review, Xinhua reported.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+  },
+  {
+   "title": "Finland confirms downed missile was a Russian Kh-101",
+   "th": "ตำรวจฟินแลนด์ยืนยันว่าวัตถุที่ถูกยิงตกเหนือฟินแลนด์เมื่อ 23 ธ.ค. คือขีปนาวุธร่อน Kh-101 ของรัสเซีย ขณะที่ปูตินยอมรับ 'ความรับผิดชอบ' ต่อเหตุการณ์นี้",
+   "en": "Finnish police confirmed the object shot down over Finland on 23 December was a Russian Kh-101 cruise missile; Putin has admitted 'responsibility'.",
+   "source": "The Early Bulletin / Bangkok Post",
+   "url": "https://earlybulletin.com/"
+  }
+ ],
+ "social": [
+  {
+   "title": "TikTok Next 2027: 'Discovery Sets the Direction'",
+   "th": "TikTok ปล่อยรายงานเทรนด์ประจำปี TikTok Next 2027 แบ่งเป็น 3 พลัง: Watch It (คลิปเดียวกลายเป็นเรื่องที่คนอยากติดตาม ผ่านตัวละครประจำหรือเบื้องหลังครีเอเตอร์), Love It (คอนเทนต์สายสบายใจ/comfort) และ Want It (แบรนด์ต้องเข้าใจโทน จังหวะ และบริบท)",
+   "why": "เอาไปวางแผนคอนเทนต์ต้นปีได้ทันที เช่น ทำ Duckling Sort เป็นซีรีส์ตัวละครประจำ หรือเล่า Catherine Farm แบบอบอุ่นสบายใจ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
+  },
+  {
+   "title": "Year on TikTok 2026: top global trend '2026 is the new 2016'",
+   "th": "สรุปปีของ TikTok: เทรนด์อันดับ 1 ระดับโลกคือ '2026 is the new 2016' (ย้อนวัยกลับยุค 2016), เพลงแห่งปีคือ 'hate that i made you love me' ของ Ariana Grande และศิลปินอันดับ 1 ระดับโลกคือ CORTIS",
+   "why": "มุกนอสตัลเจียยังขายได้ — ทำโพสต์ต้อนรับปีใหม่แบบ 'then vs now' ให้แบรนด์ได้ง่ายๆ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
+  },
+  {
+   "title": "Instagram explains why posts get an 'AI info' label",
+   "th": "Adam Mosseri อธิบาย (22 ธ.ค.) ว่าบางแอปฝังข้อมูลการใช้ AI ไว้ในไฟล์ ทำให้โพสต์ติดป้าย AI แม้ไม่ได้ตั้งใจใช้ ตอนนี้ครีเอเตอร์เช็กได้ระหว่างอัปโหลดว่าโพสต์จะติดป้ายไหมและมาจากไหน (ใน Instagram และ Edits)",
+   "why": "ก่อนโพสต์งานลูกค้า ให้เช็กป้าย AI ในหน้าอัปโหลดก่อน จะได้ไม่โดนป้ายที่ไม่คาดคิด",
+   "source": "BuzzInContent",
+   "url": "https://www.buzzincontent.com/news/instagram-will-show-creators-why-a-post-gets-an-ai-label-says-adam-mosseri-12938942"
+  },
+  {
+   "title": "Instagram's Edits app adds Edits Cloud (10GB free) and Edits Plus",
+   "th": "แอป Edits ของ Instagram เพิ่ม Edits Cloud ให้พื้นที่คลาวด์ฟรี 10GB เปิดโปรเจกต์ต่อข้ามมือถือได้ (ทยอยเปิดให้ครีเอเตอร์) และมีแพ็กเกจ Edits Plus",
+   "why": "ตัดรีลบนมือถือหลายเครื่องได้สะดวกขึ้น ไม่ต้องกลัวเมมเต็มตอนทำคลิปยาวๆ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
+  },
+  {
+   "title": "X lets Premium Business set separate light/dark-mode profile images",
+   "th": "สมาชิก X Premium Business ตั้งรูปโปรไฟล์และรูปปกแยกกันสำหรับโหมดสว่างและโหมดมืดได้แล้ว",
+   "why": "ถ้าลูกค้าใช้ X แบบธุรกิจ ทำโลโก้ 2 เวอร์ชันให้ดูคมทั้งพื้นขาวและพื้นดำ",
+   "source": "MP Social",
+   "url": "https://mpsocial.com/t/social-media-news-december-26-2026/164200"
+  }
+ ],
+ "lifestyle": {
+  "title": "กลับบ้านแล้ว — ค่อยๆ เข้าโหมดทำงานแบบสบายๆ",
+  "body": "อรุณสวัสดิ์วันอังคารครับพี่นัดดา ☀️ ยินดีต้อนรับกลับจากสิงคโปร์นะครับ วันนี้ค่อยๆ ปรับตัวเข้าโหมดทำงาน เริ่มจากเคลียร์งานด่วนสั้นๆ ก่อน ดื่มน้ำเยอะๆ และเดินยืดเส้นเบาๆ หลังเดินทาง ช่วงนี้อากาศยังเย็นและฝุ่นเริ่มมา ถ้าออกข้างนอกพกหน้ากากไว้ด้วยนะครับ",
+  "note": "Haze outlook: Thai News Reports (28 Dec 2026)"
+ },
+ "word": {
+  "word": "catch up",
+  "pos": "phr. v.",
+  "ipa": "/kætʃ ʌp/",
+  "th": "ตามงานให้ทัน / อัปเดตเรื่องที่พลาดไป",
+  "def": "to do work or learn news that you missed because you were away.",
+  "ex": "I need a quiet morning to catch up on emails after my trip."
+ },
+ "english": {
+  "title": "Back at Work After a Trip",
+  "dialogue": [
+   [
+    "Friend",
+    "Welcome back! How was Singapore?"
+   ],
+   [
+    "Nadda",
+    "It was lovely, thanks! A bit tiring, but totally worth it."
+   ],
+   [
+    "Friend",
+    "Did I miss anything good? I mean, did you bring snacks?"
+   ],
+   [
+    "Nadda",
+    "Ha, of course! I'll bring them in tomorrow. Today I'm just trying to catch up."
+   ],
+   [
+    "Friend",
+    "Fair enough. Let me know if you need a hand."
+   ],
+   [
+    "Nadda",
+    "Thanks, I appreciate it!"
+   ]
+  ],
+  "vocab": [
+   [
+    "catch up (on something)",
+    "ตามเรื่อง/งานที่พลาดไป"
+   ],
+   [
+    "totally worth it",
+    "คุ้มสุดๆ"
+   ],
+   [
+    "fair enough",
+    "ก็สมเหตุสมผล / โอเคเข้าใจ"
+   ],
+   [
+    "give someone a hand",
+    "ช่วยใครสักหน่อย"
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "PM2.5 คืออะไร",
+   "body": "PM2.5 คือฝุ่นละอองที่มีขนาดไม่เกิน 2.5 ไมโครเมตร เล็กกว่าเส้นผมหลายสิบเท่า จึงเข้าไปลึกถึงปอดได้ หน้ากากที่กรองได้ดีคือแบบ N95 หรือ KF94 ที่ใส่แนบหน้า ส่วนหน้ากากผ้าธรรมดากันได้น้อยครับ"
+  },
+  {
+   "title": "EFTA คือใคร",
+   "body": "EFTA (European Free Trade Association) คือกลุ่มการค้าเสรียุโรป 4 ประเทศ ได้แก่ สวิตเซอร์แลนด์ นอร์เวย์ ไอซ์แลนด์ และลิกเตนสไตน์ ซึ่งไม่ได้เป็นสมาชิกสหภาพยุโรป (EU) ครับ"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1911",
+   "text": "Sun Yat-sen was elected provisional president of the new Republic of China."
+  },
+  {
+   "year": "1996",
+   "text": "Guatemala's government and rebels signed peace accords ending a 36-year civil war."
+  }
+ ],
+ "three_things": [
+  "ไทย-กัมพูชาเตรียมคุยระดับ รมว.กลาโหมหลังประชุมสามฝ่ายที่จีน, ฝุ่น PM2.5 อาจยาว 5 เดือนตั้งแต่ ม.ค. และนักท่องเที่ยวปีนี้ต่ำกว่าเป้า 5.2 ล้านคน",
+  "ข่าวโลก: สหรัฐฯ โจมตีเป้าหมายทหารในฮาวานา, จีนยื่นร่างกฎหมาย AI และฟินแลนด์ยืนยันขีปนาวุธที่ตกเป็นของรัสเซีย",
+  "Social Pulse: TikTok Next 2027 + สรุปปี TikTok, IG บอกเหตุผลป้าย AI, Edits Cloud ฟรี 10GB และ X ตั้งรูปโปรไฟล์แยกโหมดมืด/สว่าง"
+ ],
+ "date": "2026-12-29",
+ "weather": {
+  "max": 31,
+  "min": 20,
+  "rain": 0,
+  "uv": 6,
+  "cond": "Overcast",
+  "humidity": 77,
+  "source": "Open-Meteo",
+  "fetched": "06:27"
+ },
+ "wordsearch": {
+  "grid": [
+   "FTCOFCLOUD",
+   "DYAHAROLVB",
+   "TPTOGRCVFO",
+   "RLCLYCRCOR",
+   "EAHIOWRFOD",
+   "NBUDBHMFJE",
+   "DEPAJAPKHR",
+   "YLNYJZDPYK",
+   "KHCIVEYRRP",
+   "CILTIKTOKV"
+  ],
+  "words": [
+   {
+    "word": "HOLIDAY",
+    "cells": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "CATCHUP",
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "TIKTOK",
+    "cells": [
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "BORDER",
+    "cells": [
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "CLOUD",
+    "cells": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "TREND",
+    "cells": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "LABEL",
+    "cells": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   {
+    "word": "HAZE",
+    "cells": [
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    0,
+    0,
+    6,
+    0,
+    3,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    2,
+    0,
+    1,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    4
+   ],
+   [
+    0,
+    4,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    5,
+    3,
+    0,
+    4,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    4,
+    1,
+    6,
+    5,
+    3,
+    2
+   ],
+   [
+    5,
+    3,
+    2,
+    4,
+    1,
+    6
+   ],
+   [
+    3,
+    2,
+    4,
+    1,
+    6,
+    5
+   ],
+   [
+    1,
+    6,
+    5,
+    3,
+    2,
+    4
+   ],
+   [
+    2,
+    4,
+    1,
+    6,
+    5,
+    3
+   ],
+   [
+    6,
+    5,
+    3,
+    2,
+    4,
+    1
+   ]
+  ]
+ }
+}

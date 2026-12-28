@@ -1,411 +1,233 @@
 {
- "issue_no": 77,
- "tagline": "วันสุดท้ายที่สิงคโปร์! ไทยทบทวนค่าเหยียบแผ่นดิน 450 บาท · ลมหนาวยังแรง 68 จังหวัด · IG ยัน 'link in bio' ไม่ลดรีช & Threads ดันรีชโพสต์ลิงก์",
+ "issue_no": 78,
+ "tagline": "กลับบ้านแล้ว! ไทย-กัมพูชาเตรียมคุยระดับ รมว.กลาโหม · ฝุ่น PM2.5 อาจยาว 5 เดือน · TikTok Next 2027 มาแล้ว & IG บอกเหตุผลป้าย AI",
  "thailand": [
   {
    "lead": true,
-   "title": "Thailand to review 450-baht tourist entry fee for land and sea arrivals",
-   "th": "รัฐบาลเตรียมเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450 บาทแบบค่อยเป็นค่อยไปตั้งแต่ปีหน้า สำหรับผู้เดินทางเข้าทางสนามบิน ท่าเรือ และด่านทางบก แต่ตอนนี้กำลังทบทวนเฉพาะกรณีเข้าทางบกและทางทะเล หลังภาคเอกชนกังวลผลกระทบต่อเศรษฐกิจชายแดน ส่วนทางอากาศอาจรวมค่าธรรมเนียมไว้ในราคาตั๋วเครื่องบิน",
-   "en": "Thailand plans to phase in a 450-baht fee for foreign visitors from next year, but is now reviewing it for land and sea arrivals after the private sector raised concerns about border economies; for air arrivals it may be included in airfares.",
+   "title": "Thailand, Cambodia to hold defence talks following trilateral meeting in China",
+   "th": "ไทย จีน และกัมพูชา สรุปการประชุมสามฝ่ายที่เมืองกุ้ยหลิน โดยตกลงให้รัฐมนตรีกลาโหมไทยและกัมพูชาหารือกันเพื่อเสริมความร่วมมือด้านความมั่นคงชายแดนและความปลอดภัยของประชาชน ตามแนวทางแถลงการณ์ร่วมที่ลงนามเมื่อปีที่แล้ว",
+   "en": "Thailand, China and Cambodia concluded trilateral talks in Guilin, agreeing that the Thai and Cambodian defence ministers will meet to strengthen cooperation on border security and public safety.",
    "source": "Khaosod English",
-   "url": "https://www.khaosodenglish.com/tourism/2026/12/27/thailand-to-review-450-baht-tourist-entry-fee-for-land-and-sea-arrivals/"
+   "url": "https://www.khaosodenglish.com/news/2026/12/28/thailand-cambodia-to-hold-defence-talks-following-trilateral-meeting-in-china/"
   },
   {
-   "title": "Sihasak vows to keep talking as Thailand works to mend ties with Cambodia",
-   "th": "รองนายกฯ และ รมว.ต่างประเทศ สีหศักดิ์ พวงเกตุแก้ว ยืนยันจะเดินหน้าเจรจาทางการทูตเพื่อปกป้องผลประโยชน์ของไทยต่อไป โดยยอมรับว่าต้องใช้เวลา ความอดทน และความยับยั้งชั่งใจ ขณะที่นายกฯ อนุทิน ระบุว่ายังไม่เห็นการเปิดด่านชายแดนในเร็วๆ นี้ และต้องฟังเสียงประชาชนชายแดนก่อน",
-   "en": "Foreign Minister Sihasak Phuangketkeow says he will keep up diplomatic efforts with Cambodia, which will take time and patience; PM Anutin sees no early reopening of border crossings.",
-   "source": "Khaosod English / Thai News Reports",
-   "url": "https://www.khaosodenglish.com/politics/2026/12/27/sihasak-vows-to-keep-talking-as-thailand-works-to-mend-ties-with-cambodia/"
-  },
-  {
-   "title": "Thai, Chinese and Myanmar police arrest 478 scam suspects",
-   "th": "ตำรวจไทย จีน และเมียนมา ร่วมกันจับกุมผู้ต้องสงสัย 478 รายจากปฏิบัติการปราบแก๊งคอลเซ็นเตอร์ในเมียวดี และช่วยเหลือผู้สูญหายได้หลายราย",
-   "en": "Police from Thailand, China and Myanmar arrested 478 suspects in a joint push against scam compounds in Myawaddy, and rescued several missing people.",
+   "title": "Haze season could last five months from January",
+   "th": "มีรายงานว่าไทยอาจเจอฝุ่น PM2.5 ยาวถึง 5 เดือนตั้งแต่มกราคม 2027 เพราะภัยแล้งทำให้ช่วงเผาเศษวัสดุการเกษตรยาวขึ้น กรมควบคุมมลพิษจึงแจ้งเตือนจังหวัดต่างๆ เร็วขึ้น และความเสี่ยงอาจลากยาวถึงพฤษภาคม",
+   "en": "Thailand could face PM2.5 haze for five months from January 2027 as drought prolongs crop burning; the Pollution Control Department is alerting provinces earlier.",
    "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-27"
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
   },
   {
-   "title": "Cold and rough-sea alert continues for 68 provinces and Bangkok",
-   "th": "ปภ. ยังเตือน กทม. และ 68 จังหวัดรับมืออากาศหนาวลงสูงสุด 8°C ในภาคเหนือ อีสาน และภาคกลาง ส่วนอ่าวไทยคลื่นสูงเกิน 4 เมตรในจุดที่มีฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง ทั้งนี้ คลื่นแรงซัดเข้าตากใบ จ.นราธิวาส ทำให้น้ำท่วมบ้านเรือนราว 50 หลัง ใครมีญาติหรือเพื่อนอยู่ริมทะเลภาคใต้ ส่งข้อความถามไถ่และเป็นกำลังใจกันได้นะครับ",
-   "en": "Thailand's disaster agency keeps 68 provinces and Bangkok on alert for temperature drops of up to 8°C and Gulf waves above 4 metres; powerful waves flooded about 50 homes in Tak Bai, Narathiwat.",
-   "source": "Thai News Reports / Khaosod English",
-   "url": "https://www.khaosodenglish.com/news/2026/12/27/powerful-waves-hit-tak-bai-flooding-50-narathiwat-homes-as-residents-flee/"
+   "title": "Tourist arrivals set to fall 5.2 million short of 2026 target",
+   "th": "ไทยมีแนวโน้มปิดปี 2026 ด้วยจำนวนนักท่องเที่ยวต่างชาติต่ำกว่าเป้าราว 5.2 ล้านคน จากสงครามตะวันออกกลาง ราคาน้ำมันที่สูงขึ้น และดีมานด์จากจีนที่อ่อนลง ขณะที่สุวรรณภูมิรับผู้โดยสารขาเข้าราว 100,000 คนต่อวันในช่วงพีค",
+   "en": "Thailand is on course to end 2026 about 5.2 million international visitors below target, blamed on the Middle East war, higher oil prices and weaker Chinese demand.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
+  },
+  {
+   "title": "Thailand prepares for New Year travel; EFTA trade deal starts 1 January",
+   "th": "รัฐบาลสั่งตรวจความปลอดภัยสถานบันเทิงและที่พักทั่วประเทศ คาดรถกว่า 11 ล้านคันใช้ถนนสายหลักช่วงหยุดยาว ส่วนพัทยาจัดเคานต์ดาวน์ฟรี 29–31 ธ.ค. และ FTA ไทย-EFTA (4 ประเทศยุโรป) มีผล 1 ม.ค. ลดหรือยกเว้นภาษีนำเข้าหลายรายการ",
+   "en": "Nationwide safety checks are under way for the New Year break, with over 11 million vehicles expected on main roads; Thailand's FTA with EFTA takes effect on 1 January 2027.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-28"
   }
  ],
  "world": [
   {
-   "title": "Serbia's student-backed candidate Saičić wins presidential vote",
-   "th": "ผลเบื้องต้นการเลือกตั้งประธานาธิบดีเซอร์เบียชี้ว่า Radomir Saičić ผู้สมัครจากขบวนการนำโดยนักศึกษา ชนะได้คะแนนเกิน 80% ในการเลือกตั้งที่พรรคฝ่ายค้านหลักบอยคอต",
-   "en": "Preliminary results show Radomir Saičić, candidate of Serbia's student-led movement, winning more than 80% of the vote in a presidential election boycotted by the main opposition party.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+   "title": "US strikes military targets in Havana",
+   "th": "สหรัฐฯ โจมตีเป้าหมายทางทหารในกรุงฮาวานา คิวบา เมื่อเช้าวันจันทร์ (28 ธ.ค.) โดยประธานาธิบดีทรัมป์อ้างว่าทำลายโครงการโดรนและขีปนาวุธของคิวบา รัสเซีย อิหร่าน และคิวบาประณาม และมีการชุมนุมต่อต้านในยุโรป",
+   "en": "The US struck military targets in Havana on 28 December; President Trump said the attack destroyed Cuba's drone and missile programme. Russia, Iran and Cuba condemned the strikes.",
+   "source": "The Early Bulletin",
+   "url": "https://earlybulletin.com/"
   },
   {
-   "title": "Russian strikes kill at least 12 in Ukraine; Moldova and Poland report drone crashes",
-   "th": "การโจมตีของรัสเซียทั่วยูเครนทำให้มีผู้เสียชีวิตอย่างน้อย 12 คน ขณะที่มอลโดวาและโปแลนด์ซึ่งเป็นประเทศเพื่อนบ้านรายงานว่ามีโดรนตกในดินแดนของตน",
-   "en": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory.",
-   "source": "France 24",
-   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+   "title": "China submits draft AI bill to top legislature",
+   "th": "จีนยื่นร่างกฎหมายปัญญาประดิษฐ์ (AI) ให้สภาสูงสุดพิจารณาเป็นครั้งแรก ตามรายงานของซินหัว",
+   "en": "China has submitted a draft artificial intelligence law to its top legislature for a first review, Xinhua reported.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
   },
   {
-   "title": "Srinagar gets nearly 30 cm of snow in a day, the most in over 10 years",
-   "th": "ศรีนคร แคชเมียร์ หิมะตกเกือบ 30 ซม. ในวันเดียว มากที่สุดในรอบกว่า 10 ปี ไฟฟ้าดับหลายพื้นที่ และเที่ยวบินเข้า-ออกสนามบินศรีนครถูกยกเลิกทั้งหมด",
-   "en": "Srinagar received nearly 30 cm of snow in a single day, the highest in over a decade, cutting power in many areas and cancelling all flights at Srinagar airport.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece"
+   "title": "Finland confirms downed missile was a Russian Kh-101",
+   "th": "ตำรวจฟินแลนด์ยืนยันว่าวัตถุที่ถูกยิงตกเหนือฟินแลนด์เมื่อ 23 ธ.ค. คือขีปนาวุธร่อน Kh-101 ของรัสเซีย ขณะที่ปูตินยอมรับ 'ความรับผิดชอบ' ต่อเหตุการณ์นี้",
+   "en": "Finnish police confirmed the object shot down over Finland on 23 December was a Russian Kh-101 cruise missile; Putin has admitted 'responsibility'.",
+   "source": "The Early Bulletin / Bangkok Post",
+   "url": "https://earlybulletin.com/"
   }
  ],
  "social": [
   {
-   "title": "Instagram's Mosseri: saying 'link in bio' won't hurt reach",
-   "th": "Adam Mosseri ย้ำอีกครั้งว่าการใช้คำอย่าง 'link in bio', 'sale' หรือ 'algorithm' ไม่ได้ทำให้รีชลดลง และ IG ไม่มีลิสต์คำต้องห้ามลับ แต่คอนเทนต์ที่ขายของหนักเกินไปอาจไปได้ไม่ไกล",
-   "why": "ใส่ CTA 'ลิงก์ในไบโอ' ได้สบายใจ แต่ควรบาลานซ์โพสต์ขายกับโพสต์ที่ให้คุณค่า เพื่อให้รีชของแบรนด์ (เช่น Catherine Farm) ไม่ตก",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+   "title": "TikTok Next 2027: 'Discovery Sets the Direction'",
+   "th": "TikTok ปล่อยรายงานเทรนด์ประจำปี TikTok Next 2027 แบ่งเป็น 3 พลัง: Watch It (คลิปเดียวกลายเป็นเรื่องที่คนอยากติดตาม ผ่านตัวละครประจำหรือเบื้องหลังครีเอเตอร์), Love It (คอนเทนต์สายสบายใจ/comfort) และ Want It (แบรนด์ต้องเข้าใจโทน จังหวะ และบริบท)",
+   "why": "เอาไปวางแผนคอนเทนต์ต้นปีได้ทันที เช่น ทำ Duckling Sort เป็นซีรีส์ตัวละครประจำ หรือเล่า Catherine Farm แบบอบอุ่นสบายใจ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
   },
   {
-   "title": "Threads boosts reach of quality link posts and adds link-click Insights",
-   "th": "Threads ปรับระบบจัดอันดับให้คำนึงถึงโอกาสที่ผู้ใช้จะเปิดลิงก์ตั้งแต่ช่วงคัดกรองโพสต์ต้นๆ กรองลิงก์คุณภาพต่ำ/หลอกลวงได้ดีขึ้น และ Insights โชว์จำนวนคลิกลิงก์ของโพสต์ ไบโอ และลิงก์แนะนำแล้ว",
-   "why": "Threads กลายเป็นช่องทางพาคนเข้าเว็บ/ลิงก์สินค้าได้จริงขึ้น และวัดคลิกได้ ใช้ทดลองกับคอนเทนต์ที่มีลิงก์แล้วเอาตัวเลขไปใส่รีพอร์ตได้",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/"
+   "title": "Year on TikTok 2026: top global trend '2026 is the new 2016'",
+   "th": "สรุปปีของ TikTok: เทรนด์อันดับ 1 ระดับโลกคือ '2026 is the new 2016' (ย้อนวัยกลับยุค 2016), เพลงแห่งปีคือ 'hate that i made you love me' ของ Ariana Grande และศิลปินอันดับ 1 ระดับโลกคือ CORTIS",
+   "why": "มุกนอสตัลเจียยังขายได้ — ทำโพสต์ต้อนรับปีใหม่แบบ 'then vs now' ให้แบรนด์ได้ง่ายๆ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
   },
   {
-   "title": "YouTube adds AI-assisted effect creation for Shorts",
-   "th": "แอป Effect Maker ของ YouTube เพิ่มปุ่ม 'build AI effect' ให้ครีเอเตอร์สร้างเอฟเฟกต์ภาพสำหรับ Shorts ได้ด้วยการพิมพ์บอกแบบสนทนา โดยใช้โมเดล Nano Banana 2 ของ Google",
-   "why": "แบรนด์สร้างเอฟเฟกต์ Shorts ของตัวเองได้ง่ายขึ้นโดยไม่ต้องมีทีม AR เป็นไอเดียแคมเปญให้คนเอาเอฟเฟกต์แบรนด์ไปเล่นต่อ",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+   "title": "Instagram explains why posts get an 'AI info' label",
+   "th": "Adam Mosseri อธิบาย (22 ธ.ค.) ว่าบางแอปฝังข้อมูลการใช้ AI ไว้ในไฟล์ ทำให้โพสต์ติดป้าย AI แม้ไม่ได้ตั้งใจใช้ ตอนนี้ครีเอเตอร์เช็กได้ระหว่างอัปโหลดว่าโพสต์จะติดป้ายไหมและมาจากไหน (ใน Instagram และ Edits)",
+   "why": "ก่อนโพสต์งานลูกค้า ให้เช็กป้าย AI ในหน้าอัปโหลดก่อน จะได้ไม่โดนป้ายที่ไม่คาดคิด",
+   "source": "BuzzInContent",
+   "url": "https://www.buzzincontent.com/news/instagram-will-show-creators-why-a-post-gets-an-ai-label-says-adam-mosseri-12938942"
   },
   {
-   "title": "X hides post view counts in the main feed",
-   "th": "X เลิกแสดงยอดวิวบนโพสต์ในหน้าฟีดหลักทั้งเว็บและมือถือ ยอดวิวยังเห็นได้เมื่อกดเปิดโพสต์ และ X ยังไม่ประกาศเหตุผลอย่างเป็นทางการ",
-   "why": "ตัวเลขวิวบนฟีดไม่ใช่สัญญาณดึงดูดคนดูอีกต่อไป เวลารายงานผลบน X ควรเน้น engagement และข้อมูลจาก analytics มากกว่ายอดวิวที่เห็นหน้าฟีด",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/x-removes-post-view-counts-in-the-main-feed/886128/"
+   "title": "Instagram's Edits app adds Edits Cloud (10GB free) and Edits Plus",
+   "th": "แอป Edits ของ Instagram เพิ่ม Edits Cloud ให้พื้นที่คลาวด์ฟรี 10GB เปิดโปรเจกต์ต่อข้ามมือถือได้ (ทยอยเปิดให้ครีเอเตอร์) และมีแพ็กเกจ Edits Plus",
+   "why": "ตัดรีลบนมือถือหลายเครื่องได้สะดวกขึ้น ไม่ต้องกลัวเมมเต็มตอนทำคลิปยาวๆ",
+   "source": "Open Influence",
+   "url": "https://openinfluence.com/social-platforms-bid-farewell-to-2026-welcome-2027-with-a-host-of-updates/"
   },
   {
-   "title": "TikTok 2026 Recap and Autocut are live until 6 January",
-   "th": "TikTok เปิดฟีเจอร์ 2026 Recap สร้างคลิปสรุปจากโพสต์สาธารณะทั้งปี (ถึง 6 ม.ค.) พร้อม Autocut ที่รวมรูป/วิดีโอเป็นคลิปตามเทมเพลตอัตโนมัติ และพื้นหลังโปรไฟล์ธีมเทศกาล",
-   "why": "ช่วงสิ้นปีเป็นจังหวะดีทำคอนเทนต์ 'สรุปปีของแบรนด์' ด้วย Recap/Autocut ได้เร็ว ใช้ปิดปีให้ Duckling Sort หรือ Catherine Farm ได้เลย",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
-  },
-  {
-   "title": "YouTube shared links can show your channel to recipients by default",
-   "th": "YouTube ตั้งค่าเริ่มต้นให้คนที่เปิดลิงก์ที่เราแชร์ เห็นช่องของเราและตอบกลับหาเราใน YouTube ได้ โดยปิดได้ที่การตั้งค่าความเป็นส่วนตัว 'channel visibility for shared links'",
-   "why": "ถ้าแชร์ลิงก์ YouTube จากบัญชีส่วนตัวให้ลูกค้าหรือทีม ควรเช็กการตั้งค่านี้ก่อน เพื่อแยกตัวตนส่วนตัวกับงานให้ชัด",
-   "source": "FYP Report (via YouTube Help)",
-   "url": "https://fypreport.com/platforms/"
+   "title": "X lets Premium Business set separate light/dark-mode profile images",
+   "th": "สมาชิก X Premium Business ตั้งรูปโปรไฟล์และรูปปกแยกกันสำหรับโหมดสว่างและโหมดมืดได้แล้ว",
+   "why": "ถ้าลูกค้าใช้ X แบบธุรกิจ ทำโลโก้ 2 เวอร์ชันให้ดูคมทั้งพื้นขาวและพื้นดำ",
+   "source": "MP Social",
+   "url": "https://mpsocial.com/t/social-media-news-december-26-2026/164200"
   }
  ],
  "lifestyle": {
-  "title": "วันสุดท้ายที่สิงคโปร์ — เก็บความทรงจำ แล้วกลับบ้านอย่างสบายใจ",
-  "body": "อรุณสวัสดิ์วันจันทร์ครับพี่นัดดา ☀️🇸🇬 วันนี้เป็นวันสุดท้ายของทริปสิงคโปร์แล้ว ขอให้มีเวลาเดินเล่นเก็บภาพสวยๆ และของฝากที่ถูกใจ แพ็กกระเป๋าแบบไม่ต้องรีบ เผื่อเวลาไปสนามบินสักหน่อย และอย่าลืมดื่มน้ำเยอะๆ ระหว่างเดินทางนะครับ กลับถึงไทยช่วงนี้อากาศยังเย็นกว่าปกติ เตรียมเสื้อแขนยาวไว้ใกล้มือได้เลยครับ",
-  "note": "Cold weather alert: Thai News Reports (27 Dec 2026)"
+  "title": "กลับบ้านแล้ว — ค่อยๆ เข้าโหมดทำงานแบบสบายๆ",
+  "body": "อรุณสวัสดิ์วันอังคารครับพี่นัดดา ☀️ ยินดีต้อนรับกลับจากสิงคโปร์นะครับ วันนี้ค่อยๆ ปรับตัวเข้าโหมดทำงาน เริ่มจากเคลียร์งานด่วนสั้นๆ ก่อน ดื่มน้ำเยอะๆ และเดินยืดเส้นเบาๆ หลังเดินทาง ช่วงนี้อากาศยังเย็นและฝุ่นเริ่มมา ถ้าออกข้างนอกพกหน้ากากไว้ด้วยนะครับ",
+  "note": "Haze outlook: Thai News Reports (28 Dec 2026)"
  },
  "word": {
-  "word": "souvenir",
-  "pos": "n.",
-  "ipa": "/ˌsuː.vəˈnɪər/",
-  "th": "ของที่ระลึก / ของฝาก",
-  "def": "a thing that is kept as a reminder of a person, place, or event.",
-  "ex": "I bought a little Merlion keychain as a souvenir of my trip to Singapore."
+  "word": "catch up",
+  "pos": "phr. v.",
+  "ipa": "/kætʃ ʌp/",
+  "th": "ตามงานให้ทัน / อัปเดตเรื่องที่พลาดไป",
+  "def": "to do work or learn news that you missed because you were away.",
+  "ex": "I need a quiet morning to catch up on emails after my trip."
  },
  "english": {
-  "title": "Checking In for Your Flight Home",
+  "title": "Back at Work After a Trip",
   "dialogue": [
    [
-    "Staff",
-    "Good morning! May I see your passport, please?"
+    "Friend",
+    "Welcome back! How was Singapore?"
    ],
    [
     "Nadda",
-    "Sure, here you go. I'm flying to Bangkok this afternoon."
+    "It was lovely, thanks! A bit tiring, but totally worth it."
    ],
    [
-    "Staff",
-    "Thank you. Do you have any bags to check in?"
-   ],
-   [
-    "Nadda",
-    "Just one suitcase. Could I have a window seat, if there's one available?"
-   ],
-   [
-    "Staff",
-    "Of course. Here's your boarding pass—boarding starts at gate C12 forty minutes before departure."
+    "Friend",
+    "Did I miss anything good? I mean, did you bring snacks?"
    ],
    [
     "Nadda",
-    "Perfect, thank you so much!"
+    "Ha, of course! I'll bring them in tomorrow. Today I'm just trying to catch up."
+   ],
+   [
+    "Friend",
+    "Fair enough. Let me know if you need a hand."
+   ],
+   [
+    "Nadda",
+    "Thanks, I appreciate it!"
    ]
   ],
   "vocab": [
    [
-    "check in a bag",
-    "โหลดกระเป๋าใต้เครื่อง"
+    "catch up (on something)",
+    "ตามเรื่อง/งานที่พลาดไป"
    ],
    [
-    "window seat / aisle seat",
-    "ที่นั่งริมหน้าต่าง / ที่นั่งริมทางเดิน"
+    "totally worth it",
+    "คุ้มสุดๆ"
    ],
    [
-    "boarding pass",
-    "บัตรขึ้นเครื่อง"
+    "fair enough",
+    "ก็สมเหตุสมผล / โอเคเข้าใจ"
    ],
    [
-    "if there's one available",
-    "ถ้ามีว่างนะคะ (ขอแบบสุภาพ ไม่กดดัน)"
+    "give someone a hand",
+    "ช่วยใครสักหน่อย"
    ]
-  ],
-  "tip": "ประโยค 'Could I have ..., if there's one available?' ใช้ขออะไรก็ได้แบบสุภาพมาก ทั้งที่นั่ง ห้องพัก หรือโต๊ะในร้านอาหารครับ"
+  ]
  },
  "know": [
   {
-   "title": "ทำไมควรไปสนามบินก่อนเวลา",
-   "body": "สายการบินส่วนใหญ่แนะนำให้ถึงสนามบินก่อนเวลาเครื่องออกประมาณ 2–3 ชั่วโมงสำหรับเที่ยวบินระหว่างประเทศ เพราะต้องเผื่อเวลาเช็กอิน โหลดกระเป๋า ผ่าน ตม. และตรวจความปลอดภัย ช่วงปลายปีคนเดินทางเยอะ เผื่อเวลาไว้อีกนิดจะสบายใจกว่าครับ"
+   "title": "PM2.5 คืออะไร",
+   "body": "PM2.5 คือฝุ่นละอองที่มีขนาดไม่เกิน 2.5 ไมโครเมตร เล็กกว่าเส้นผมหลายสิบเท่า จึงเข้าไปลึกถึงปอดได้ หน้ากากที่กรองได้ดีคือแบบ N95 หรือ KF94 ที่ใส่แนบหน้า ส่วนหน้ากากผ้าธรรมดากันได้น้อยครับ"
   },
   {
-   "title": "Why 'link in bio' became a habit",
-   "body": "Instagram ไม่ให้ใส่ลิงก์กดได้ในแคปชันโพสต์ ครีเอเตอร์และแบรนด์จึงใช้วลี 'link in bio' พาคนไปที่ลิงก์บนโปรไฟล์แทน จนกลายเป็นภาษากลางของโซเชียล และล่าสุดหัวหน้า IG ก็ยืนยันว่าใช้ได้ไม่โดนลดรีชครับ"
+   "title": "EFTA คือใคร",
+   "body": "EFTA (European Free Trade Association) คือกลุ่มการค้าเสรียุโรป 4 ประเทศ ได้แก่ สวิตเซอร์แลนด์ นอร์เวย์ ไอซ์แลนด์ และลิกเตนสไตน์ ซึ่งไม่ได้เป็นสมาชิกสหภาพยุโรป (EU) ครับ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1895",
-   "text": "The Lumière brothers held the first public screening of films for a paying audience at the Grand Café in Paris."
+   "year": "1911",
+   "text": "Sun Yat-sen was elected provisional president of the new Republic of China."
   },
   {
-   "year": "1973",
-   "text": "U.S. President Richard Nixon signed the Endangered Species Act into law."
+   "year": "1996",
+   "text": "Guatemala's government and rebels signed peace accords ending a 36-year civil war."
   }
  ],
  "three_things": [
-  "ไทยทบทวนแผนเก็บค่าธรรมเนียมนักท่องเที่ยว 450 บาทสำหรับการเข้าทางบกและทางทะเล ส่วนลมหนาวและคลื่นสูงยังเตือน 68 จังหวัดและ กทม.",
-  "ข่าวโลก: ผู้สมัครฝั่งนักศึกษาชนะเลือกตั้งประธานาธิบดีเซอร์เบีย, รัสเซียโจมตียูเครนเสียชีวิตอย่างน้อย 12 ราย และหิมะตกหนักสุดในรอบ 10 ปีที่แคชเมียร์",
-  "Social Pulse: IG ยัน 'link in bio' ไม่ลดรีช, Threads ดันรีชโพสต์ลิงก์ + โชว์คลิก, YouTube สร้างเอฟเฟกต์ Shorts ด้วย AI, X ซ่อนยอดวิวในฟีด และ TikTok Recap ถึง 6 ม.ค."
+  "ไทย-กัมพูชาเตรียมคุยระดับ รมว.กลาโหมหลังประชุมสามฝ่ายที่จีน, ฝุ่น PM2.5 อาจยาว 5 เดือนตั้งแต่ ม.ค. และนักท่องเที่ยวปีนี้ต่ำกว่าเป้า 5.2 ล้านคน",
+  "ข่าวโลก: สหรัฐฯ โจมตีเป้าหมายทหารในฮาวานา, จีนยื่นร่างกฎหมาย AI และฟินแลนด์ยืนยันขีปนาวุธที่ตกเป็นของรัสเซีย",
+  "Social Pulse: TikTok Next 2027 + สรุปปี TikTok, IG บอกเหตุผลป้าย AI, Edits Cloud ฟรี 10GB และ X ตั้งรูปโปรไฟล์แยกโหมดมืด/สว่าง"
  ],
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "weather": {
-  "max": 30,
-  "min": 21,
+  "max": 31,
+  "min": 20,
   "rain": 0,
-  "uv": 7,
+  "uv": 6,
   "cond": "Overcast",
-  "humidity": 65,
+  "humidity": 77,
   "source": "Open-Meteo",
-  "fetched": "06:21"
+  "fetched": "06:27"
  },
  "wordsearch": {
   "grid": [
-   "DWVVLKVITS",
-   "YAJSJDEEHI",
-   "RBEHSNTTRG",
-   "SCHVOFRREA",
-   "LEWVULEWAS",
-   "GIFWVICIDH",
-   "RCNYEGANSO",
-   "TOOKNHPDBR",
-   "SLFRITVOLT",
-   "MDWVRGUWIS"
+   "FTCOFCLOUD",
+   "DYAHAROLVB",
+   "TPTOGRCVFO",
+   "RLCLYCRCOR",
+   "EAHIOWRFOD",
+   "NBUDBHMFJE",
+   "DEPAJAPKHR",
+   "YLNYJZDPYK",
+   "KHCIVEYRRP",
+   "CILTIKTOKV"
   ],
   "words": [
    {
-    "word": "SOUVENIR",
+    "word": "HOLIDAY",
     "cells": [
-     [
-      2,
-      4
-     ],
-     [
-      3,
-      4
-     ],
-     [
-      4,
-      4
-     ],
-     [
-      5,
-      4
-     ],
-     [
-      6,
-      4
-     ],
-     [
-      7,
-      4
-     ],
-     [
-      8,
-      4
-     ],
-     [
-      9,
-      4
-     ]
-    ]
-   },
-   {
-    "word": "THREADS",
-    "cells": [
-     [
-      0,
-      8
-     ],
      [
       1,
-      8
+      3
      ],
      [
       2,
-      8
+      3
      ],
      [
       3,
-      8
+      3
      ],
      [
       4,
-      8
+      3
      ],
      [
       5,
-      8
+      3
      ],
      [
       6,
-      8
-     ]
-    ]
-   },
-   {
-    "word": "FLIGHT",
-    "cells": [
-     [
-      3,
-      5
-     ],
-     [
-      4,
-      5
-     ],
-     [
-      5,
-      5
-     ],
-     [
-      6,
-      5
-     ],
-     [
-      7,
-      5
-     ],
-     [
-      8,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "WINDOW",
-    "cells": [
-     [
-      4,
-      7
-     ],
-     [
-      5,
-      7
-     ],
-     [
-      6,
-      7
-     ],
-     [
-      7,
-      7
-     ],
-     [
-      8,
-      7
-     ],
-     [
-      9,
-      7
-     ]
-    ]
-   },
-   {
-    "word": "SHORTS",
-    "cells": [
-     [
-      4,
-      9
-     ],
-     [
-      5,
-      9
-     ],
-     [
-      6,
-      9
-     ],
-     [
-      7,
-      9
-     ],
-     [
-      8,
-      9
-     ],
-     [
-      9,
-      9
-     ]
-    ]
-   },
-   {
-    "word": "RECAP",
-    "cells": [
-     [
-      3,
-      6
-     ],
-     [
-      4,
-      6
-     ],
-     [
-      5,
-      6
-     ],
-     [
-      6,
-      6
-     ],
-     [
-      7,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "LINK",
-    "cells": [
-     [
-      4,
-      0
-     ],
-     [
-      5,
-      1
-     ],
-     [
-      6,
-      2
+      3
      ],
      [
       7,
@@ -414,8 +236,161 @@
     ]
    },
    {
-    "word": "COLD",
+    "word": "CATCHUP",
     "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "TIKTOK",
+    "cells": [
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "BORDER",
+    "cells": [
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "CLOUD",
+    "cells": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "TREND",
+    "cells": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "LABEL",
+    "cells": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
      [
       6,
       1
@@ -423,14 +398,27 @@
      [
       7,
       1
+     ]
+    ]
+   },
+   {
+    "word": "HAZE",
+    "cells": [
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
      ],
      [
       8,
-      1
-     ],
-     [
-      9,
-      1
+      5
      ]
     ]
    }
@@ -439,102 +427,102 @@
  "sudoku": {
   "puzzle": [
    [
-    2,
     0,
     0,
-    1,
+    6,
+    0,
     3,
     0
    ],
    [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    2,
+    0,
     1,
+    6,
+    0
+   ],
+   [
     0,
     0,
     0,
     0,
+    2,
     4
    ],
    [
-    3,
-    5,
     0,
+    4,
+    1,
     0,
     0,
     0
    ],
    [
     6,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    2,
-    0,
-    0,
-    0,
-    3
-   ],
-   [
-    0,
-    0,
-    3,
     5,
+    3,
     0,
+    4,
     0
    ]
   ],
   "solution": [
    [
-    2,
-    6,
     4,
     1,
-    3,
-    5
-   ],
-   [
-    1,
-    3,
-    5,
-    2,
     6,
-    4
-   ],
-   [
-    3,
     5,
-    2,
-    6,
-    4,
-    1
-   ],
-   [
-    6,
-    4,
-    1,
     3,
-    5,
     2
    ],
    [
     5,
+    3,
     2,
-    6,
     4,
     1,
+    6
+   ],
+   [
+    3,
+    2,
+    4,
+    1,
+    6,
+    5
+   ],
+   [
+    1,
+    6,
+    5,
+    3,
+    2,
+    4
+   ],
+   [
+    2,
+    4,
+    1,
+    6,
+    5,
     3
    ],
    [
-    4,
-    1,
-    3,
+    6,
     5,
+    3,
     2,
-    6
+    4,
+    1
    ]
   ]
  }
