@@ -1,0 +1,211 @@
+{
+ "issue_no": 80,
+ "tagline": "เช็กความปลอดภัยเดินทางปีใหม่ · BNPL กติกาใหม่เริ่ม 1 ม.ค. · ส่งออกไทยโต 21.3% · Meta เปิด Instagram Plus",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "New Year travel begins with bus safety checks",
+   "th": "กรมการขนส่งทางบกตรวจรถโดยสาร 213 จุด พบรถบกพร่อง 18 คัน มีการสั่งเฝ้าระวังอัคคีภัยและอุบัติเหตุทั่วประเทศช่วงปีใหม่ ธนาคารหยุด 31 ธ.ค.–3 ม.ค. และหวยออกวันที่ 2 ม.ค. ส่วนรถบัสสองชั้นไปเกาะสมุยพลิกคว่ำที่สุราษฎร์ธานี นักท่องเที่ยวบาดเจ็บ 11 คน",
+   "en": "The Department of Land Transport is inspecting buses at 213 points and found 18 defective vehicles; banks close 31 Dec–3 Jan and the lottery draw is on 2 January.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
+  },
+  {
+   "title": "New Buy Now, Pay Later rules start 1 January",
+   "th": "ธปท. ออกกติกาใหม่สำหรับบริการ BNPL (ซื้อก่อนจ่ายทีหลัง) เพดานดอกเบี้ยและค่าธรรมเนียมไม่เกิน 20% ต่อปี วงเงินเริ่มต้น 20,000 บาท และคุ้มครองผู้บริโภคมากขึ้น",
+   "en": "The Bank of Thailand's BNPL rules cap interest and fees at 20% a year with a 20,000-baht initial limit, from 1 January.",
+   "source": "Thai Enquirer",
+   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
+  },
+  {
+   "title": "Exports up 21.3% in first 11 months",
+   "th": "รมว.พาณิชย์ สุภาจี สุธรรมพันธุ์ เผยส่งออกไทย 11 เดือนแรกปี 2026 โต 21.3% โดยเดือนพฤศจิกายนโตเกือบ 30%",
+   "en": "Thai exports grew 21.3% in the first 11 months of 2026, with November up nearly 30%.",
+   "source": "Thai Enquirer",
+   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
+  },
+  {
+   "title": "Cabinet sets 2027 inflation target at 1–3%",
+   "th": "ครม. อนุมัติกรอบเป้าหมายเงินเฟ้อทั่วไปปี 2027 ที่ 1–3% มีผล 1 ม.ค. รมว.คลังตั้งเป้าเศรษฐกิจโตเกิน 3% ขณะที่ผลผลิตอุตสาหกรรมเดือน พ.ย. โตเร็วที่สุดของปี",
+   "en": "The cabinet approved a 1–3% headline inflation target for 2027; November industrial output grew at its fastest pace this year.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
+  },
+  {
+   "title": "State-backed online marketplace opens to sellers",
+   "th": "ตลาดออนไลน์ที่รัฐหนุนเปิดให้ร้านค้าลงทะเบียนตั้งแต่ 30 ธ.ค. เริ่มขายจริงพฤษภาคม 2027 เก็บค่าคอมมิชชัน 5% เทียบกับ 15–16% ของแพลตฟอร์มต่างชาติ",
+   "en": "A government-backed marketplace opened seller registration on 30 December, charging a 5% commission; sales begin May 2027.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
+  }
+ ],
+ "world": [
+  {
+   "title": "Kyiv and Moscow swap POWs ahead of New Year truce",
+   "th": "ยูเครนและรัสเซียแลกเปลี่ยนเชลยศึก ขณะที่การโจมตีทางอากาศทำให้เคียฟส่วนใหญ่ไฟดับ ก่อนการหยุดยิงช่วงปีใหม่จะเริ่ม",
+   "en": "Ukraine and Russia swapped prisoners of war as strikes left most of Kyiv without power hours before a holiday ceasefire.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/"
+  },
+  {
+   "title": "Houthis say they attacked four Saudi sites",
+   "th": "กลุ่มฮูตีในเยเมนอ้างโจมตี 4 จุดในซาอุดีอาระเบีย รวมถึงท่าเรือ 2 แห่ง หลังมีรายงานเรือบรรทุกน้ำมันถูกวัตถุไม่ทราบชนิดยิงใส่ที่โรงกลั่น Aramco ริมทะเลแดง",
+   "en": "Yemen's Houthis said they attacked four Saudi sites after a tanker was struck at an Aramco refinery on the Red Sea.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/"
+  },
+  {
+   "title": "Bangladesh launches nationwide security crackdown",
+   "th": "บังกลาเทศเปิดปฏิบัติการความมั่นคงทั่วประเทศ หลังความพยายามกลับประเทศของอดีตนายกฯ ชีค ฮาสินา จากอินเดียล้มเหลวและเกิดความรุนแรง",
+   "en": "Bangladesh launched a nationwide security operation after Sheikh Hasina's failed return from India sparked deadly violence.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/"
+  },
+  {
+   "title": "Global shares slip ahead of Fed minutes",
+   "th": "หุ้นทั่วโลกและวอลล์สตรีทอ่อนตัวก่อนรายงานการประชุมเฟด ดอลลาร์แข็งใกล้จุดสูงสุดในรอบ 22 เดือน",
+   "en": "Global and Wall Street shares slipped ahead of Federal Reserve minutes, with the dollar near a 22-month high.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+  }
+ ],
+ "social": [
+  {
+   "title": "Meta launches Instagram Plus and Facebook Plus ($3.99/month)",
+   "th": "Meta เปิดสมาชิกแบบจ่ายเงิน Instagram Plus / Facebook Plus เดือนละ 3.99 ดอลลาร์ (WhatsApp Plus 2.99) แยกจาก Meta Verified มีฟีเจอร์ดูยอดรีวอทช์ Story, ลิสต์ผู้ชมหลายกลุ่ม, Story เกิน 24 ชม. และ spotlight Story สัปดาห์ละครั้งเพื่อเพิ่มการเข้าถึง ทยอยเปิดทั่วโลก",
+   "why": "ฟีเจอร์ spotlight Story และ insight เพิ่ม อาจเปลี่ยนวิธีวัดผล Story ของแบรนด์ ควรติดตามว่าเปิดในไทยเมื่อไร",
+   "source": "91mobiles",
+   "url": "https://www.91mobiles.com/hub/instagram-plus-facebook-plus-subscriptions-roll-out/"
+  },
+  {
+   "title": "Edits adds free cloud storage and a paid Edits Plus",
+   "th": "แอป Edits ของ Instagram เปิด Edits Cloud พื้นที่ฟรี 10GB ต่อบัญชี และ Edits Plus 4.99 ดอลลาร์/เดือน (ตอนนี้เฉพาะสหรัฐฯ) เพิ่มฟอนต์กว่า 200 แบบ และเอฟเฟกต์ AI",
+   "why": "ทำ Reels หลายเครื่องได้ง่ายขึ้น เก็บโปรเจกต์ไว้บนคลาวด์ฟรี เหมาะกับงานคอนเทนต์ส่วนตัวอย่าง Duckling Sort",
+   "source": "Social Samosa",
+   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-edits-expands-ai-video-tools-creator-analytics-cloud-storage-12960727"
+  },
+  {
+   "title": "Instagram shows creators when and why a post gets an AI label",
+   "th": "Adam Mosseri เผยว่าตอนอัปโหลดและหลังโพสต์ ครีเอเตอร์จะเห็นแล้วว่าโพสต์จะถูกติดป้าย AI หรือไม่ และป้ายมาจากไหน",
+   "why": "ภาพที่ใช้ AI ช่วยทำ จะรู้ก่อนโพสต์ว่าโดนติดป้ายไหม ช่วยวางแผนกับลูกค้าที่ไม่อยากให้มีป้าย",
+   "source": "FYP Report",
+   "url": "https://fypreport.com/platforms/"
+  },
+  {
+   "title": "Threads: link opens now matter more for feed ranking",
+   "th": "Threads บอกว่าการที่คนเปิดลิงก์จริงมีผลต่อการแนะนำโพสต์ในฟีดมากขึ้น และ Insights แสดงจำนวนคลิกลิงก์ในโพสต์ ไบโอ และลิงก์เด่นแล้ว",
+   "why": "Threads กลายเป็นช่องที่วัดคลิกลิงก์ได้จริง น่าลองใช้ส่งคนไปเว็บหรือเกมของเรา",
+   "source": "FYP Report",
+   "url": "https://fypreport.com/platforms/"
+  },
+  {
+   "title": "Mosseri: no secret banned-word list like \"link in bio\"",
+   "th": "หัวหน้า Instagram ยืนยันว่าไม่มีลิสต์คำต้องห้ามลับๆ อย่าง \"link in bio\" ที่ทำให้การเข้าถึงลดลง",
+   "why": "เขียนแคปชันชวนคลิกลิงก์ในไบโอได้ตามปกติ ไม่ต้องเลี่ยงคำแปลกๆ",
+   "source": "FYP Report",
+   "url": "https://fypreport.com/platforms/"
+  },
+  {
+   "title": "Viral now: \"New year, new era\" 2027 short-form formats",
+   "th": "Virlo พบเทรนด์ \"New year, new era\" ที่คนใช้ฟอร์แมตวิดีโอสั้นปล่อยทีเซอร์เทรนด์ปี 2027 ติดอันดับบน TikTok/Instagram วันที่ 30 ธ.ค.",
+   "why": "ใช้ฟอร์แมตนี้ทำโพสต์ส่งท้ายปีให้แบรนด์ได้ทันที เช่น \"เป็ดน้อยยุคใหม่ 2027\"",
+   "source": "Virlo",
+   "url": "https://virlo.ai/trending/2026-12-30"
+  }
+ ],
+ "lifestyle": {
+  "title": "วันสุดท้ายของปี เที่ยวแบบปลอดภัย",
+  "body": "อรุณสวัสดิ์วันพฤหัสครับพี่นัดดา ✨ วันนี้วันสุดท้ายของปี 2026 แล้ว! ธนาคารหยุดถึง 3 ม.ค. ใครจะไปเคาท์ดาวน์ เช่นที่วัดอรุณ เซ็นทรัลเวิลด์ หรือไอคอนสยาม เผื่อเวลาเดินทาง พกน้ำ กินข้าวให้อิ่มก่อนออกไป และฝุ่น PM2.5 ยังสูงในหลายจังหวัด ใส่หน้ากากด้วยนะครับ",
+  "note": "Bank holidays: Thai News Reports (30 Dec 2026); countdowns: TAT Newsroom; PM2.5: thai.news"
+ },
+ "word": {
+  "word": "countdown",
+  "pos": "noun",
+  "ipa": "/ˈkaʊnt.daʊn/",
+  "th": "การนับถอยหลัง",
+  "def": "the act of counting backwards to zero before an event, like the start of a new year.",
+  "ex": "We watched the countdown and the fireworks by the river."
+ },
+ "english": {
+  "title": "New Year's Eve Plans",
+  "dialogue": [
+   [
+    "Friend",
+    "Any plans for tonight?"
+   ],
+   [
+    "Nadda",
+    "I'm going to watch the countdown with my family."
+   ],
+   [
+    "Friend",
+    "Nice! Are you heading out or staying in?"
+   ],
+   [
+    "Nadda",
+    "Staying in. The crowds are huge, and I'd rather be cozy."
+   ],
+   [
+    "Friend",
+    "Fair enough. Happy New Year in advance!"
+   ],
+   [
+    "Nadda",
+    "Thanks! Same to you, here's to a great 2027!"
+   ]
+  ],
+  "vocab": [
+   [
+    "countdown",
+    "การนับถอยหลัง"
+   ],
+   [
+    "stay in",
+    "อยู่บ้าน ไม่ออกไปไหน"
+   ],
+   [
+    "in advance",
+    "ล่วงหน้า"
+   ],
+   [
+    "here's to ...",
+    "ขอดื่มให้กับ... / ขอให้..."
+   ]
+  ]
+ },
+ "know": [
+  {
+   "title": "BNPL คืออะไร",
+   "body": "BNPL (Buy Now, Pay Later) คือการซื้อของแล้วแบ่งจ่ายทีหลังผ่านแอป ตั้งแต่ 1 ม.ค. ธปท. คุมเพดานดอกเบี้ยรวมค่าธรรมเนียมไม่เกิน 20% ต่อปีครับ"
+  },
+  {
+   "title": "ทำไมปีใหม่ถึงนับถอยหลัง",
+   "body": "การนับถอยหลังช่วยให้คนจำนวนมากรู้จังหวะพร้อมกัน จึงเป็นธรรมเนียมเคาท์ดาวน์ที่ทุกคนส่งเสียงพร้อมกันตอนเที่ยงคืนครับ"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1879",
+   "text": "Thomas Edison gave the first public demonstration of his incandescent light bulb at Menlo Park."
+  },
+  {
+   "year": "1999",
+   "text": "The United States handed control of the Panama Canal to Panama."
+  }
+ ],
+ "three_things": [
+  "ปีใหม่เริ่มเดินทาง: ตรวจรถบัส 213 จุด ธนาคารหยุด 31 ธ.ค.–3 ม.ค., กติกา BNPL ใหม่เริ่ม 1 ม.ค. และส่งออกไทย 11 เดือนโต 21.3%",
+  "ข่าวโลก: ยูเครน-รัสเซียแลกเชลยก่อนหยุดยิงปีใหม่, ฮูตีอ้างโจมตีซาอุฯ และหุ้นโลกอ่อนตัวก่อนรายงานเฟด",
+  "Social Pulse: Meta เปิด Instagram Plus, Edits Cloud ฟรี 10GB, ป้าย AI โปร่งใสขึ้น, Threads นับคลิกลิงก์ และเทรนด์ New year new era"
+ ],
+ "wordsearch_words": [
+  "COUNTDOWN",
+  "BUS",
+  "PLUS",
+  "EXPORT",
+  "CLOUD",
+  "TRUCE",
+  "LINK",
+  "PARTY"
+ ]
+}

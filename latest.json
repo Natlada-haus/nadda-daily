@@ -1,237 +1,303 @@
 {
- "issue_no": 79,
- "tagline": "ศาลฎีกาสั่ง 25 สว. หยุดปฏิบัติหน้าที่ · น้ำมัน ปตท. ลด 1 บาทช่วงปีใหม่ · UN ถกปมสหรัฐฯ โจมตีคิวบา · YouTube ปรับลิงก์แชร์ & สรุปปี X",
+ "issue_no": 80,
+ "tagline": "เช็กความปลอดภัยเดินทางปีใหม่ · BNPL กติกาใหม่เริ่ม 1 ม.ค. · ส่งออกไทยโต 21.3% · Meta เปิด Instagram Plus",
  "thailand": [
   {
    "lead": true,
-   "title": "Supreme Court suspends 25 senators over 2024 Senate selection case",
-   "th": "ศาลฎีการับคำร้องของ กกต. ที่กล่าวหาบุคคล 77 คนว่าฮั้วและซื้อเสียงในการเลือก สว. ปี 2024 และสั่งให้ สว. ที่อยู่ในตำแหน่งซึ่งถูกกล่าวหาหยุดปฏิบัติหน้าที่ โดยนัดพิจารณาคดีครั้งแรก 18 มกราคม 2027",
-   "en": "The Supreme Court accepted the Election Commission's petition against 77 people over alleged collusion in the 2024 Senate selection and ordered the sitting senators among them to suspend their duties; a case conference is set for 18 January 2027.",
+   "title": "New Year travel begins with bus safety checks",
+   "th": "กรมการขนส่งทางบกตรวจรถโดยสาร 213 จุด พบรถบกพร่อง 18 คัน มีการสั่งเฝ้าระวังอัคคีภัยและอุบัติเหตุทั่วประเทศช่วงปีใหม่ ธนาคารหยุด 31 ธ.ค.–3 ม.ค. และหวยออกวันที่ 2 ม.ค. ส่วนรถบัสสองชั้นไปเกาะสมุยพลิกคว่ำที่สุราษฎร์ธานี นักท่องเที่ยวบาดเจ็บ 11 คน",
+   "en": "The Department of Land Transport is inspecting buses at 213 points and found 18 defective vehicles; banks close 31 Dec–3 Jan and the lottery draw is on 2 January.",
    "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-29"
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
   },
   {
-   "title": "PTT cuts fuel prices by 1 baht per litre for New Year",
-   "th": "ปตท. ลดราคาน้ำมัน 1 บาทต่อลิตร ตั้งแต่ 30 ธ.ค. ถึง 3 ม.ค. เป็นมาตรการช่วยช่วงปีใหม่ ขณะที่เงินเฟ้อทั่วไปเดือนพฤศจิกายนอยู่ที่ 3.13% จากราคาน้ำมันและอาหารที่สูงขึ้น",
-   "en": "PTT will cut fuel prices by 1 baht per litre from 30 December to 3 January; headline inflation was 3.13% in November.",
-   "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-29"
+   "title": "New Buy Now, Pay Later rules start 1 January",
+   "th": "ธปท. ออกกติกาใหม่สำหรับบริการ BNPL (ซื้อก่อนจ่ายทีหลัง) เพดานดอกเบี้ยและค่าธรรมเนียมไม่เกิน 20% ต่อปี วงเงินเริ่มต้น 20,000 บาท และคุ้มครองผู้บริโภคมากขึ้น",
+   "en": "The Bank of Thailand's BNPL rules cap interest and fees at 20% a year with a 20,000-baht initial limit, from 1 January.",
+   "source": "Thai Enquirer",
+   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
   },
   {
-   "title": "Mekong-Lancang summit ends with nine documents; Thailand hands co-chair to Vietnam",
-   "th": "การประชุมสุดยอดแม่โขง-ล้านช้างที่กุ้ยหลินรับรองเอกสาร 9 ฉบับ ไทยส่งต่อตำแหน่งประธานร่วมให้เวียดนาม และนายกฯ อนุทินหารือประธานาธิบดีเมียนมาเรื่องมลพิษในแม่น้ำ ฝุ่นควัน และอาชญากรรมข้ามชาติ",
-   "en": "Leaders adopted nine documents at the Mekong-Lancang summit in Guilin; Thailand passed the co-chair to Vietnam, and PM Anutin discussed river pollution and haze with Myanmar's president.",
-   "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-29"
+   "title": "Exports up 21.3% in first 11 months",
+   "th": "รมว.พาณิชย์ สุภาจี สุธรรมพันธุ์ เผยส่งออกไทย 11 เดือนแรกปี 2026 โต 21.3% โดยเดือนพฤศจิกายนโตเกือบ 30%",
+   "en": "Thai exports grew 21.3% in the first 11 months of 2026, with November up nearly 30%.",
+   "source": "Thai Enquirer",
+   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
   },
   {
-   "title": "International arrivals pass 31 million",
-   "th": "ไทยมีนักท่องเที่ยวต่างชาติ 31.08 ล้านคน ณ วันที่ 26 ธ.ค. โดยเป็นชาวจีน 4.75 ล้านคน และมาเลเซียนำในสัปดาห์คริสต์มาส คาดทั้งปีอยู่ที่ราว 31.5 ล้านคน ลดลง 4%",
-   "en": "Thailand had 31.08 million international arrivals by 26 December; full-year arrivals are forecast at 31.5 million, down 4%.",
+   "title": "Cabinet sets 2027 inflation target at 1–3%",
+   "th": "ครม. อนุมัติกรอบเป้าหมายเงินเฟ้อทั่วไปปี 2027 ที่ 1–3% มีผล 1 ม.ค. รมว.คลังตั้งเป้าเศรษฐกิจโตเกิน 3% ขณะที่ผลผลิตอุตสาหกรรมเดือน พ.ย. โตเร็วที่สุดของปี",
+   "en": "The cabinet approved a 1–3% headline inflation target for 2027; November industrial output grew at its fastest pace this year.",
    "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-29"
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
   },
   {
-   "title": "SET closes up 16.89 points on tax-saving fund buying",
-   "th": "ดัชนี SET ปิดวันที่ 29 ธ.ค. ที่ 1,485.83 จุด เพิ่มขึ้น 16.89 จุด (+1.15%) มูลค่าซื้อขาย 53,357 ล้านบาท รับแรงซื้อจากเม็ดเงินกองทุนลดหย่อนภาษีและ window dressing ช่วงปลายปี",
-   "en": "The SET index closed at 1,485.83 on 29 December, up 16.89 points (+1.15%), helped by year-end tax-saving fund buying.",
-   "source": "TNN",
-   "url": "https://www.tnnthailand.com/wealth/256220/"
+   "title": "State-backed online marketplace opens to sellers",
+   "th": "ตลาดออนไลน์ที่รัฐหนุนเปิดให้ร้านค้าลงทะเบียนตั้งแต่ 30 ธ.ค. เริ่มขายจริงพฤษภาคม 2027 เก็บค่าคอมมิชชัน 5% เทียบกับ 15–16% ของแพลตฟอร์มต่างชาติ",
+   "en": "A government-backed marketplace opened seller registration on 30 December, charging a 5% commission; sales begin May 2027.",
+   "source": "Thai News Reports",
+   "url": "https://www.thainewsreports.com/daily/2026-12-30"
   }
  ],
  "world": [
   {
-   "title": "UN Security Council meets on US strikes on Cuba",
-   "th": "เลขาธิการ UN อันโตนิโอ กูเตอร์เรส เรียกร้องให้ทุกฝ่ายอดกลั้น หลังสหรัฐฯ โจมตีคิวบาเมื่อวันจันทร์ และคณะมนตรีความมั่นคงเรียกประชุมฉุกเฉิน ผู้นำหลายประเทศประณาม ขณะที่คิวบาปฏิเสธว่าไม่มีโครงการขีปนาวุธหรือโดรนตามที่สหรัฐฯ อ้าง",
-   "en": "UN chief António Guterres urged restraint as the Security Council held an emergency meeting on Monday's US strikes on Cuba; Cuba denies having the missile and drone capabilities the US cited.",
-   "source": "AP (via Northern Virginia Daily)",
-   "url": "https://www.nvdaily.com/associated_press_national/ap-news-summary-at-1-16-p-m-est/article_515509fd-e37d-5c19-99c9-44aa5e3edd4e.html"
+   "title": "Kyiv and Moscow swap POWs ahead of New Year truce",
+   "th": "ยูเครนและรัสเซียแลกเปลี่ยนเชลยศึก ขณะที่การโจมตีทางอากาศทำให้เคียฟส่วนใหญ่ไฟดับ ก่อนการหยุดยิงช่วงปีใหม่จะเริ่ม",
+   "en": "Ukraine and Russia swapped prisoners of war as strikes left most of Kyiv without power hours before a holiday ceasefire.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/"
   },
   {
-   "title": "Russia, Ukraine to exchange 1,400 prisoners of war on 30–31 December",
-   "th": "รัสเซียและยูเครนเตรียมแลกเปลี่ยนเชลยศึกรวม 1,400 คนในวันที่ 30–31 ธันวาคม",
-   "en": "Russia and Ukraine are set to exchange 1,400 prisoners of war on 30–31 December.",
+   "title": "Houthis say they attacked four Saudi sites",
+   "th": "กลุ่มฮูตีในเยเมนอ้างโจมตี 4 จุดในซาอุดีอาระเบีย รวมถึงท่าเรือ 2 แห่ง หลังมีรายงานเรือบรรทุกน้ำมันถูกวัตถุไม่ทราบชนิดยิงใส่ที่โรงกลั่น Aramco ริมทะเลแดง",
+   "en": "Yemen's Houthis said they attacked four Saudi sites after a tanker was struck at an Aramco refinery on the Red Sea.",
    "source": "Reuters",
-   "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+   "url": "https://www.reuters.com/world/"
   },
   {
-   "title": "Asia shares rise as Cuba refrains from retaliation",
-   "th": "ตลาดหุ้นเอเชียปรับขึ้น หลังคิวบายังไม่ตอบโต้การโจมตีของสหรัฐฯ",
-   "en": "Asian shares rose as Cuba refrained from retaliating against the US strikes.",
+   "title": "Bangladesh launches nationwide security crackdown",
+   "th": "บังกลาเทศเปิดปฏิบัติการความมั่นคงทั่วประเทศ หลังความพยายามกลับประเทศของอดีตนายกฯ ชีค ฮาสินา จากอินเดียล้มเหลวและเกิดความรุนแรง",
+   "en": "Bangladesh launched a nationwide security operation after Sheikh Hasina's failed return from India sparked deadly violence.",
    "source": "Reuters",
-   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+   "url": "https://www.reuters.com/world/"
   },
   {
-   "title": "Wall Street eases as AI worries and rising yields spur caution",
-   "th": "ตลาดหุ้นสหรัฐฯ อ่อนตัวลง นักลงทุนระมัดระวังจากความกังวลเรื่องหุ้น AI และอัตราผลตอบแทนพันธบัตรที่สูงขึ้น",
-   "en": "Wall Street eased as worries about AI stocks and rising bond yields made investors cautious.",
+   "title": "Global shares slip ahead of Fed minutes",
+   "th": "หุ้นทั่วโลกและวอลล์สตรีทอ่อนตัวก่อนรายงานการประชุมเฟด ดอลลาร์แข็งใกล้จุดสูงสุดในรอบ 22 เดือน",
+   "en": "Global and Wall Street shares slipped ahead of Federal Reserve minutes, with the dollar near a 22-month high.",
    "source": "Reuters",
-   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
   }
  ],
  "social": [
   {
-   "title": "YouTube: shared links can show your channel to the person who opens them",
-   "th": "YouTube ตั้งค่าเริ่มต้นให้คนที่เปิดลิงก์ที่เราแชร์ ตอบกลับหาเราได้โดยตรงบน YouTube (เห็นช่องของเรา) ปิดได้ที่การตั้งค่าความเป็นส่วนตัว \"channel visibility for shared links\"",
-   "why": "ถ้าแชร์ลิงก์งานลูกค้าจากบัญชีส่วนตัว ควรเช็กตั้งค่านี้ก่อน กันช่องส่วนตัวโผล่ให้ลูกค้าเห็น",
-   "source": "FYP Report / YouTube Help",
-   "url": "https://fypreport.com/platforms/"
+   "title": "Meta launches Instagram Plus and Facebook Plus ($3.99/month)",
+   "th": "Meta เปิดสมาชิกแบบจ่ายเงิน Instagram Plus / Facebook Plus เดือนละ 3.99 ดอลลาร์ (WhatsApp Plus 2.99) แยกจาก Meta Verified มีฟีเจอร์ดูยอดรีวอทช์ Story, ลิสต์ผู้ชมหลายกลุ่ม, Story เกิน 24 ชม. และ spotlight Story สัปดาห์ละครั้งเพื่อเพิ่มการเข้าถึง ทยอยเปิดทั่วโลก",
+   "why": "ฟีเจอร์ spotlight Story และ insight เพิ่ม อาจเปลี่ยนวิธีวัดผล Story ของแบรนด์ ควรติดตามว่าเปิดในไทยเมื่อไร",
+   "source": "91mobiles",
+   "url": "https://www.91mobiles.com/hub/instagram-plus-facebook-plus-subscriptions-roll-out/"
   },
   {
-   "title": "YouTube's 2026 recap: Gemini editing, Shorts series, shopping and CTV ads",
-   "th": "Storyboard18 สรุปปี 2026 ของ YouTube: เครื่องมือตัดต่อด้วย Gemini, การค้นหาแบบสนทนา, Shorts แบบซีรีส์, ปรับ YouTube Partner Programme, เชื่อมการช็อปปิ้ง และโฆษณาบนทีวี (connected TV)",
-   "why": "ใช้วางแผนปีหน้า: ทำ Shorts เป็นซีรีส์ต่อเนื่อง และเสนอแบรนด์ลูกค้าให้มองโฆษณา CTV",
-   "source": "Storyboard18",
-   "url": "https://www.storyboard18.com/digital/youtube-expands-ai-tools-and-shopping-features-in-strategic-2026-shift-ws-l-117726.htm"
-  },
-  {
-   "title": "X in 2026: Grok-powered algorithm, new creator payouts, AI ad tools",
-   "th": "Social Samosa สรุปปี 2026 ของ X: อัปเดตอัลกอริทึมที่ขับเคลื่อนด้วย Grok, เปลี่ยนระบบแบ่งรายได้ครีเอเตอร์, เพิ่มเครื่องมือโฆษณา AI, ขยายบริการการเงิน และฟีเจอร์แชตใหม่",
-   "why": "ถ้าลูกค้ายังใช้ X ควรทบทวนกลยุทธ์ใหม่ เพราะทั้งฟีดและเครื่องมือโฆษณาเปลี่ยนไปเยอะ",
+   "title": "Edits adds free cloud storage and a paid Edits Plus",
+   "th": "แอป Edits ของ Instagram เปิด Edits Cloud พื้นที่ฟรี 10GB ต่อบัญชี และ Edits Plus 4.99 ดอลลาร์/เดือน (ตอนนี้เฉพาะสหรัฐฯ) เพิ่มฟอนต์กว่า 200 แบบ และเอฟเฟกต์ AI",
+   "why": "ทำ Reels หลายเครื่องได้ง่ายขึ้น เก็บโปรเจกต์ไว้บนคลาวด์ฟรี เหมาะกับงานคอนเทนต์ส่วนตัวอย่าง Duckling Sort",
    "source": "Social Samosa",
-   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-x-expands-ai-advertising-algorithms-creator-payouts-129"
+   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-edits-expands-ai-video-tools-creator-analytics-cloud-storage-12960727"
   },
   {
-   "title": "Thai social media pushes back on senator's 'single tax' idea",
-   "th": "สว.เดชา นุตาลัย เสนอเก็บภาษีเพิ่มกับคนโสดอายุ 25 ปีขึ้นไป และคู่ที่ไม่มีลูก เพื่อกระตุ้นอัตราการเกิด ไอเดียนี้ถูกวิจารณ์อย่างกว้างขวางบนโซเชียลมีเดีย",
-   "why": "เป็นประเด็นอ่อนไหว แบรนด์ไม่ควรเล่นมุกล้อ ถ้าจะแตะควรใช้มุมบวก เช่น ให้กำลังใจคนโสดหรือฉลองการใช้ชีวิตตามแบบของตัวเอง",
-   "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-29"
-  },
-  {
-   "title": "LinkedIn posts with links got fewer impressions, Buffer study finds",
-   "th": "งานวิจัยของ Buffer พบว่าโพสต์ LinkedIn ที่มีการ์ดพรีวิวลิงก์ได้ impressions น้อยลง 28% และโพสต์ที่ใส่ URL ในข้อความน้อยลง 16% เมื่อเทียบกับโพสต์ไม่มีลิงก์ของบัญชีเดียวกัน",
-   "why": "ตอนโปรโมตพอร์ตบน LinkedIn ให้เล่าเรื่องในโพสต์ก่อน แล้วค่อยวางลิงก์ในคอมเมนต์หรือโปรไฟล์",
-   "source": "FYP Report / Buffer",
+   "title": "Instagram shows creators when and why a post gets an AI label",
+   "th": "Adam Mosseri เผยว่าตอนอัปโหลดและหลังโพสต์ ครีเอเตอร์จะเห็นแล้วว่าโพสต์จะถูกติดป้าย AI หรือไม่ และป้ายมาจากไหน",
+   "why": "ภาพที่ใช้ AI ช่วยทำ จะรู้ก่อนโพสต์ว่าโดนติดป้ายไหม ช่วยวางแผนกับลูกค้าที่ไม่อยากให้มีป้าย",
+   "source": "FYP Report",
    "url": "https://fypreport.com/platforms/"
   },
   {
-   "title": "Median TikTok LIVE earned about $15 in gifts, TikMonitor estimates",
-   "th": "TikMonitor ประเมินว่า LIVE ระดับกลางบน TikTok ได้ของขวัญราว 15.37 ดอลลาร์ และ LIVE ท็อป 1% ได้ 47% ของเงินของขวัญทั้งหมด (ข้อมูลจาก 7,482 ครีเอเตอร์ ไม่ใช่ทั้งแพลตฟอร์ม)",
-   "why": "ถ้าคิดจะใช้ LIVE ให้แบรนด์ ควรวัดผลจากยอดขายหรือคนติดตาม ไม่ใช่หวังรายได้จากของขวัญ",
-   "source": "FYP Report / TikMonitor",
+   "title": "Threads: link opens now matter more for feed ranking",
+   "th": "Threads บอกว่าการที่คนเปิดลิงก์จริงมีผลต่อการแนะนำโพสต์ในฟีดมากขึ้น และ Insights แสดงจำนวนคลิกลิงก์ในโพสต์ ไบโอ และลิงก์เด่นแล้ว",
+   "why": "Threads กลายเป็นช่องที่วัดคลิกลิงก์ได้จริง น่าลองใช้ส่งคนไปเว็บหรือเกมของเรา",
+   "source": "FYP Report",
    "url": "https://fypreport.com/platforms/"
+  },
+  {
+   "title": "Mosseri: no secret banned-word list like \"link in bio\"",
+   "th": "หัวหน้า Instagram ยืนยันว่าไม่มีลิสต์คำต้องห้ามลับๆ อย่าง \"link in bio\" ที่ทำให้การเข้าถึงลดลง",
+   "why": "เขียนแคปชันชวนคลิกลิงก์ในไบโอได้ตามปกติ ไม่ต้องเลี่ยงคำแปลกๆ",
+   "source": "FYP Report",
+   "url": "https://fypreport.com/platforms/"
+  },
+  {
+   "title": "Viral now: \"New year, new era\" 2027 short-form formats",
+   "th": "Virlo พบเทรนด์ \"New year, new era\" ที่คนใช้ฟอร์แมตวิดีโอสั้นปล่อยทีเซอร์เทรนด์ปี 2027 ติดอันดับบน TikTok/Instagram วันที่ 30 ธ.ค.",
+   "why": "ใช้ฟอร์แมตนี้ทำโพสต์ส่งท้ายปีให้แบรนด์ได้ทันที เช่น \"เป็ดน้อยยุคใหม่ 2027\"",
+   "source": "Virlo",
+   "url": "https://virlo.ai/trending/2026-12-30"
   }
  ],
  "lifestyle": {
-  "title": "เตรียมตัวส่งท้ายปี แบบสบายๆ",
-  "body": "อรุณสวัสดิ์วันพุธครับพี่นัดดา ☀️ อีกวันเดียวก็ถึงวันสิ้นปีแล้ว ใครจะเดินทางช่วงปีใหม่ วันนี้ ปตท. เริ่มลดราคาน้ำมัน 1 บาทต่อลิตรไปถึง 3 ม.ค. ลองเติมน้ำมันช่วงนี้ได้ครับ อย่าลืมดื่มน้ำเยอะๆ กินข้าวก่อนออกกำลังกาย และใช้เวลาสั้นๆ เขียนเป้าหมายปีใหม่ไว้สักสามข้อนะครับ",
-  "note": "Fuel cut: Thai News Reports (29 Dec 2026)"
+  "title": "วันสุดท้ายของปี เที่ยวแบบปลอดภัย",
+  "body": "อรุณสวัสดิ์วันพฤหัสครับพี่นัดดา ✨ วันนี้วันสุดท้ายของปี 2026 แล้ว! ธนาคารหยุดถึง 3 ม.ค. ใครจะไปเคาท์ดาวน์ เช่นที่วัดอรุณ เซ็นทรัลเวิลด์ หรือไอคอนสยาม เผื่อเวลาเดินทาง พกน้ำ กินข้าวให้อิ่มก่อนออกไป และฝุ่น PM2.5 ยังสูงในหลายจังหวัด ใส่หน้ากากด้วยนะครับ",
+  "note": "Bank holidays: Thai News Reports (30 Dec 2026); countdowns: TAT Newsroom; PM2.5: thai.news"
  },
  "word": {
-  "word": "resolution",
-  "pos": "n.",
-  "ipa": "/ˌrez.əˈluː.ʃən/",
-  "th": "สิ่งที่ตั้งใจจะทำ (เช่น ปณิธานปีใหม่)",
-  "def": "a promise to yourself to do something or to stop doing something.",
-  "ex": "My New Year's resolution is to walk for 30 minutes every day."
+  "word": "countdown",
+  "pos": "noun",
+  "ipa": "/ˈkaʊnt.daʊn/",
+  "th": "การนับถอยหลัง",
+  "def": "the act of counting backwards to zero before an event, like the start of a new year.",
+  "ex": "We watched the countdown and the fireworks by the river."
  },
  "english": {
-  "title": "New Year's Resolutions",
+  "title": "New Year's Eve Plans",
   "dialogue": [
    [
     "Friend",
-    "So, any New Year's resolutions?"
+    "Any plans for tonight?"
    ],
    [
     "Nadda",
-    "A few! I want to look after my health and learn some Chinese."
+    "I'm going to watch the countdown with my family."
    ],
    [
     "Friend",
-    "Nice. Are you going to stick to them this time?"
+    "Nice! Are you heading out or staying in?"
    ],
    [
     "Nadda",
-    "Ha, I'll try! I'm keeping them small and realistic."
+    "Staying in. The crowds are huge, and I'd rather be cozy."
    ],
    [
     "Friend",
-    "Smart. Small steps add up."
+    "Fair enough. Happy New Year in advance!"
    ],
    [
     "Nadda",
-    "Exactly. Want to be my walking buddy?"
+    "Thanks! Same to you, here's to a great 2027!"
    ]
   ],
   "vocab": [
    [
-    "New Year's resolution",
-    "ปณิธานปีใหม่"
+    "countdown",
+    "การนับถอยหลัง"
    ],
    [
-    "stick to (something)",
-    "ทำตามอย่างต่อเนื่อง"
+    "stay in",
+    "อยู่บ้าน ไม่ออกไปไหน"
    ],
    [
-    "realistic",
-    "ทำได้จริง / สมเหตุสมผล"
+    "in advance",
+    "ล่วงหน้า"
    ],
    [
-    "add up",
-    "ค่อยๆ สะสมจนเห็นผล"
+    "here's to ...",
+    "ขอดื่มให้กับ... / ขอให้..."
    ]
   ]
  },
  "know": [
   {
-   "title": "ทำไม LIVE ถึงไม่ใช่แค่เรื่องของขวัญ",
-   "body": "บน TikTok รายได้จากของขวัญกระจุกอยู่กับ LIVE กลุ่มเล็กๆ ที่อยู่บนสุด แบรนด์ส่วนใหญ่จึงใช้ LIVE เพื่อขายของ ตอบคำถาม และสร้างความใกล้ชิดกับลูกค้ามากกว่าครับ"
+   "title": "BNPL คืออะไร",
+   "body": "BNPL (Buy Now, Pay Later) คือการซื้อของแล้วแบ่งจ่ายทีหลังผ่านแอป ตั้งแต่ 1 ม.ค. ธปท. คุมเพดานดอกเบี้ยรวมค่าธรรมเนียมไม่เกิน 20% ต่อปีครับ"
   },
   {
-   "title": "Window dressing คืออะไร",
-   "body": "Window dressing คือการที่กองทุนซื้อหุ้นช่วงปลายไตรมาสหรือปลายปี เพื่อให้พอร์ตดูดีตอนรายงานผล ช่วงสิ้นปีจึงมักเห็นตลาดหุ้นคึกคักขึ้นครับ"
+   "title": "ทำไมปีใหม่ถึงนับถอยหลัง",
+   "body": "การนับถอยหลังช่วยให้คนจำนวนมากรู้จังหวะพร้อมกัน จึงเป็นธรรมเนียมเคาท์ดาวน์ที่ทุกคนส่งเสียงพร้อมกันตอนเที่ยงคืนครับ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1922",
-   "text": "The Union of Soviet Socialist Republics (USSR) was formally established."
+   "year": "1879",
+   "text": "Thomas Edison gave the first public demonstration of his incandescent light bulb at Menlo Park."
   },
   {
-   "year": "1924",
-   "text": "Astronomer Edwin Hubble announced that other galaxies exist beyond the Milky Way."
+   "year": "1999",
+   "text": "The United States handed control of the Panama Canal to Panama."
   }
  ],
  "three_things": [
-  "ศาลฎีกาสั่ง 25 สว. หยุดปฏิบัติหน้าที่ในคดีฮั้วเลือก สว., ปตท. ลดน้ำมัน 1 บาทช่วง 30 ธ.ค.–3 ม.ค. และนักท่องเที่ยวต่างชาติทะลุ 31 ล้านคน",
-  "ข่าวโลก: UN ประชุมฉุกเฉินเรื่องสหรัฐฯ โจมตีคิวบา, รัสเซีย-ยูเครนแลกเชลย 1,400 คน และหุ้นเอเชียปรับขึ้น",
-  "Social Pulse: YouTube ปรับลิงก์แชร์ + สรุปปี, สรุปปี X, ดราม่าภาษีคนโสด, ลิงก์บน LinkedIn ลดการมองเห็น และรายได้ TikTok LIVE"
+  "ปีใหม่เริ่มเดินทาง: ตรวจรถบัส 213 จุด ธนาคารหยุด 31 ธ.ค.–3 ม.ค., กติกา BNPL ใหม่เริ่ม 1 ม.ค. และส่งออกไทย 11 เดือนโต 21.3%",
+  "ข่าวโลก: ยูเครน-รัสเซียแลกเชลยก่อนหยุดยิงปีใหม่, ฮูตีอ้างโจมตีซาอุฯ และหุ้นโลกอ่อนตัวก่อนรายงานเฟด",
+  "Social Pulse: Meta เปิด Instagram Plus, Edits Cloud ฟรี 10GB, ป้าย AI โปร่งใสขึ้น, Threads นับคลิกลิงก์ และเทรนด์ New year new era"
  ],
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "weather": {
-  "max": 33,
-  "min": 21,
+  "max": 34,
+  "min": 24,
   "rain": 0,
   "uv": 7,
-  "cond": "Partly cloudy",
-  "humidity": 79,
+  "cond": "Overcast",
+  "humidity": 69,
   "source": "Open-Meteo",
   "fetched": "06:26"
  },
  "wordsearch": {
   "grid": [
-   "ANASCOJMGY",
-   "YSTICAGJOH",
-   "EHBTSMNDAB",
-   "AOIDBENILK",
-   "RRGWGDNMSL",
-   "STRAVELAJE",
-   "RSAKLMULTC",
-   "FMNENBGIGE",
-   "NIUUTMJVCS",
-   "LFAONJFESA"
+   "FMRLWTJFSC",
+   "GWCITRWVBD",
+   "RLONAUBRUV",
+   "AOUKTCAOSY",
+   "VTNEOELBKE",
+   "SOTXNCTCLY",
+   "ASDPPARTYI",
+   "PCOOLIIMWD",
+   "EHWRUSTNIA",
+   "PBNTSNCUKA"
   ],
   "words": [
    {
-    "word": "SENATE",
+    "word": "COUNTDOWN",
     "cells": [
      [
+      1,
+      2
+     ],
+     [
       2,
-      4
+      2
      ],
      [
       3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      9,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "EXPORT",
+    "cells": [
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "word": "CLOUD",
+    "cells": [
+     [
+      5,
       5
      ],
      [
@@ -239,141 +305,87 @@
       6
      ],
      [
-      5,
+      3,
       7
      ],
      [
-      6,
+      2,
       8
      ],
      [
-      7,
+      1,
       9
      ]
     ]
    },
    {
-    "word": "SHORTS",
-    "cells": [
-     [
-      1,
-      1
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      1
-     ],
-     [
-      4,
-      1
-     ],
-     [
-      5,
-      1
-     ],
-     [
-      6,
-      1
-     ]
-    ]
-   },
-   {
-    "word": "TRAVEL",
-    "cells": [
-     [
-      5,
-      1
-     ],
-     [
-      5,
-      2
-     ],
-     [
-      5,
-      3
-     ],
-     [
-      5,
-      4
-     ],
-     [
-      5,
-      5
-     ],
-     [
-      5,
-      6
-     ]
-    ]
-   },
-   {
-    "word": "GOALS",
+    "word": "TRUCE",
     "cells": [
      [
       0,
-      8
+      5
      ],
      [
       1,
-      8
+      5
      ],
      [
       2,
-      8
+      5
      ],
      [
       3,
-      8
+      5
      ],
      [
       4,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "PARTY",
+    "cells": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
       8
      ]
     ]
    },
    {
-    "word": "FUEL",
+    "word": "PLUS",
     "cells": [
-     [
-      9,
-      1
-     ],
-     [
-      8,
-      2
-     ],
-     [
-      7,
-      3
-     ],
      [
       6,
       4
-     ]
-    ]
-   },
-   {
-    "word": "LIVE",
-    "cells": [
-     [
-      6,
-      7
      ],
      [
       7,
-      7
+      4
      ],
      [
       8,
-      7
+      4
      ],
      [
       9,
-      7
+      4
      ]
     ]
    },
@@ -381,41 +393,37 @@
     "word": "LINK",
     "cells": [
      [
-      9,
-      0
+      0,
+      3
      ],
      [
-      8,
-      1
+      1,
+      3
      ],
      [
-      7,
-      2
+      2,
+      3
      ],
      [
-      6,
+      3,
       3
      ]
     ]
    },
    {
-    "word": "YEAR",
+    "word": "BUS",
     "cells": [
      [
       1,
-      0
+      8
      ],
      [
       2,
-      0
+      8
      ],
      [
       3,
-      0
-     ],
-     [
-      4,
-      0
+      8
      ]
     ]
    }
@@ -424,23 +432,15 @@
  "sudoku": {
   "puzzle": [
    [
+    2,
     0,
     0,
-    3,
-    0,
-    0,
-    6
-   ],
-   [
-    0,
-    1,
     6,
     0,
-    5,
-    3
+    0
    ],
    [
-    3,
+    6,
     0,
     1,
     0,
@@ -448,20 +448,28 @@
     0
    ],
    [
-    6,
-    2,
-    5,
+    0,
+    0,
     3,
-    4,
-    1
+    0,
+    2,
+    5
    ],
    [
+    0,
+    2,
     5,
     0,
     0,
-    1,
-    6,
-    2
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    4,
+    6
    ],
    [
     0,
@@ -476,50 +484,50 @@
    [
     2,
     5,
-    3,
     4,
-    1,
-    6
+    6,
+    3,
+    1
    ],
    [
-    4,
-    1,
     6,
+    3,
+    1,
     2,
     5,
-    3
+    4
    ],
    [
-    3,
     4,
-    1,
     6,
+    3,
+    1,
     2,
     5
    ],
    [
-    6,
+    1,
     2,
     5,
-    3,
     4,
-    1
+    6,
+    3
+   ],
+   [
+    3,
+    1,
+    2,
+    5,
+    4,
+    6
    ],
    [
     5,
-    3,
     4,
-    1,
     6,
+    3,
+    1,
     2
-   ],
-   [
-    1,
-    6,
-    2,
-    5,
-    3,
-    4
    ]
   ]
  }
