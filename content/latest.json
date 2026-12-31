@@ -1,429 +1,435 @@
 {
- "issue_no": 80,
- "tagline": "เช็กความปลอดภัยเดินทางปีใหม่ · BNPL กติกาใหม่เริ่ม 1 ม.ค. · ส่งออกไทยโต 21.3% · Meta เปิด Instagram Plus",
+ "issue_no": 81,
+ "tagline": "สวัสดีปีใหม่ 2027 · พระราชดำรัสปีใหม่ · นายกฯ สั่งคุมข่าวปลอม-ภาพ AI · ผู้หญิงคนแรกนำ UN · TikTok/Threads Recap",
  "thailand": [
   {
    "lead": true,
-   "title": "New Year travel begins with bus safety checks",
-   "th": "กรมการขนส่งทางบกตรวจรถโดยสาร 213 จุด พบรถบกพร่อง 18 คัน มีการสั่งเฝ้าระวังอัคคีภัยและอุบัติเหตุทั่วประเทศช่วงปีใหม่ ธนาคารหยุด 31 ธ.ค.–3 ม.ค. และหวยออกวันที่ 2 ม.ค. ส่วนรถบัสสองชั้นไปเกาะสมุยพลิกคว่ำที่สุราษฎร์ธานี นักท่องเที่ยวบาดเจ็บ 11 คน",
-   "en": "The Department of Land Transport is inspecting buses at 213 points and found 18 defective vehicles; banks close 31 Dec–3 Jan and the lottery draw is on 2 January.",
+   "title": "King's New Year message calls for unity and compassion",
+   "th": "พระบาทสมเด็จพระเจ้าอยู่หัวพระราชทานพระราชดำรัสเนื่องในวันขึ้นปีใหม่ 2027 ทรงขอให้คนไทยร่วมมือกันบนพื้นฐานความเข้าใจและความเมตตา เพื่อฝ่าฟันอุปสรรคและนำประเทศสู่ความสงบสุขและความเจริญ",
+   "en": "In his 2027 New Year message, His Majesty the King urged Thais to cooperate with mutual understanding and compassion to lead the country towards peace and prosperity.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3380219/kings-new-year-message-urges-cooperation-for-national-prosperity"
+  },
+  {
+   "title": "PM orders fast response to New Year fake news and AI images",
+   "th": "นายกฯ อนุทิน ชาญวีรกูล สั่งหน่วยงานรัฐเร่งชี้แจงข้อเท็จจริงและดำเนินคดีกับผู้เผยแพร่ข่าวปลอมหรือภาพที่สร้างด้วย AI ที่สร้างความสับสนช่วงปีใหม่ หลังมีภาพปลอมด่านตรวจหน้าทางด่วนและรถ EV เสียบนทางด่วนแชร์กันในโซเชียล",
+   "en": "PM Anutin Charnvirakul ordered agencies to quickly counter and prosecute fake news and AI-generated images that disrupt the public during the New Year holiday.",
+   "source": "thai.news",
+   "url": "https://thai.news/news/thailand/thailand-pm-orders-crackdown-new-year-fake-news-ai-images"
+  },
+  {
+   "title": "Road crashes kill 60 in first two days of New Year campaign",
+   "th": "ช่วง 7 วันอันตราย 2 วันแรก (29–30 ธ.ค.) เกิดอุบัติเหตุ 341 ครั้ง เสียชีวิต 60 ราย บาดเจ็บ 333 ราย สาเหตุหลักคือขับเร็วเกือบ 42% และมอเตอร์ไซค์เกี่ยวข้องกว่า 70%",
+   "en": "341 crashes killed 60 people and injured 333 on 29–30 December; speeding caused nearly 42% of crashes and motorcycles were involved in over 70%.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40075280"
+  },
+  {
+   "title": "US–Iran row over grounded Phuket flights",
+   "th": "รมว.คลังสหรัฐฯ ระบุว่าสหรัฐฯ ประสานกับไทยให้ระงับเที่ยวบิน Mahan Air จากภูเก็ต ขณะที่ทูตอิหร่านกล่าวหาว่าไทยถอนการอนุมัติเบื้องต้นและจะเรียกค่าชดเชยให้ผู้โดยสาร ทางการไทยอ้างความเสี่ยงด้านความปลอดภัยและมาตรการคว่ำบาตร",
+   "en": "The US says it worked with Thai officials to ground Mahan Air flights from Phuket; Iran says it will seek compensation for stranded passengers.",
    "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-30"
+   "url": "https://www.thainewsreports.com/daily/2026-12-31"
   },
   {
-   "title": "New Buy Now, Pay Later rules start 1 January",
-   "th": "ธปท. ออกกติกาใหม่สำหรับบริการ BNPL (ซื้อก่อนจ่ายทีหลัง) เพดานดอกเบี้ยและค่าธรรมเนียมไม่เกิน 20% ต่อปี วงเงินเริ่มต้น 20,000 บาท และคุ้มครองผู้บริโภคมากขึ้น",
-   "en": "The Bank of Thailand's BNPL rules cap interest and fees at 20% a year with a 20,000-baht initial limit, from 1 January.",
-   "source": "Thai Enquirer",
-   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
-  },
-  {
-   "title": "Exports up 21.3% in first 11 months",
-   "th": "รมว.พาณิชย์ สุภาจี สุธรรมพันธุ์ เผยส่งออกไทย 11 เดือนแรกปี 2026 โต 21.3% โดยเดือนพฤศจิกายนโตเกือบ 30%",
-   "en": "Thai exports grew 21.3% in the first 11 months of 2026, with November up nearly 30%.",
-   "source": "Thai Enquirer",
-   "url": "https://x.com/ThaiEnquirer/status/2138085588431716620"
-  },
-  {
-   "title": "Cabinet sets 2027 inflation target at 1–3%",
-   "th": "ครม. อนุมัติกรอบเป้าหมายเงินเฟ้อทั่วไปปี 2027 ที่ 1–3% มีผล 1 ม.ค. รมว.คลังตั้งเป้าเศรษฐกิจโตเกิน 3% ขณะที่ผลผลิตอุตสาหกรรมเดือน พ.ย. โตเร็วที่สุดของปี",
-   "en": "The cabinet approved a 1–3% headline inflation target for 2027; November industrial output grew at its fastest pace this year.",
+   "title": "Haze lingers through New Year's Day, relief from 2 January",
+   "th": "ฝุ่น PM2.5 ยังปกคลุมกรุงเทพฯ และภาคเหนือตอนบนถึงวันปีใหม่ ระดับสีแดงในกรุงเทพฯ และ 17 จังหวัด คาดลมแรงขึ้นช่วยให้ดีขึ้นตั้งแต่ 2 ม.ค.",
+   "en": "PM2.5 haze is expected over Bangkok and upper Thailand through New Year's Day, with stronger winds bringing relief from 2 January.",
    "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-30"
-  },
-  {
-   "title": "State-backed online marketplace opens to sellers",
-   "th": "ตลาดออนไลน์ที่รัฐหนุนเปิดให้ร้านค้าลงทะเบียนตั้งแต่ 30 ธ.ค. เริ่มขายจริงพฤษภาคม 2027 เก็บค่าคอมมิชชัน 5% เทียบกับ 15–16% ของแพลตฟอร์มต่างชาติ",
-   "en": "A government-backed marketplace opened seller registration on 30 December, charging a 5% commission; sales begin May 2027.",
-   "source": "Thai News Reports",
-   "url": "https://www.thainewsreports.com/daily/2026-12-30"
+   "url": "https://www.thainewsreports.com/daily/2026-12-31"
   }
  ],
  "world": [
   {
-   "title": "Kyiv and Moscow swap POWs ahead of New Year truce",
-   "th": "ยูเครนและรัสเซียแลกเปลี่ยนเชลยศึก ขณะที่การโจมตีทางอากาศทำให้เคียฟส่วนใหญ่ไฟดับ ก่อนการหยุดยิงช่วงปีใหม่จะเริ่ม",
-   "en": "Ukraine and Russia swapped prisoners of war as strikes left most of Kyiv without power hours before a holiday ceasefire.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/"
+   "title": "World welcomes 2027 as Ukraine holiday pause holds",
+   "th": "ทั่วโลกต้อนรับปี 2027 ด้วยพลุและความหวังถึงสันติภาพ โดยเกาะในแปซิฟิก โอ๊คแลนด์ และซิดนีย์เข้าสู่ปีใหม่ก่อนใคร ส่วนการหยุดยิง 48 ชั่วโมงในยูเครนที่เริ่มเย็น 30 ธ.ค. ดูเหมือนยังคงอยู่",
+   "en": "The world rang in 2027 with fireworks and hopes for peace, while a 48-hour pause in fighting in Ukraine appeared to be holding.",
+   "source": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/world-sees-in-2027-with-hopes-and-reflection"
   },
   {
-   "title": "Houthis say they attacked four Saudi sites",
-   "th": "กลุ่มฮูตีในเยเมนอ้างโจมตี 4 จุดในซาอุดีอาระเบีย รวมถึงท่าเรือ 2 แห่ง หลังมีรายงานเรือบรรทุกน้ำมันถูกวัตถุไม่ทราบชนิดยิงใส่ที่โรงกลั่น Aramco ริมทะเลแดง",
-   "en": "Yemen's Houthis said they attacked four Saudi sites after a tanker was struck at an Aramco refinery on the Red Sea.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/"
+   "title": "Catherine Pollard becomes first woman to lead the UN",
+   "th": "แคทเธอรีน พอลลาร์ด เจ้าหน้าที่อาวุโสชาวกายอานา ได้รับแต่งตั้งจากสมัชชาใหญ่เป็นเลขาธิการสหประชาชาติรักษาการ 2 เดือน นับเป็นผู้หญิงคนแรกที่นำ UN",
+   "en": "The General Assembly appointed Catherine Pollard as caretaker Secretary-General for two months, the first woman to lead the United Nations.",
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/12/1169065"
   },
   {
-   "title": "Bangladesh launches nationwide security crackdown",
-   "th": "บังกลาเทศเปิดปฏิบัติการความมั่นคงทั่วประเทศ หลังความพยายามกลับประเทศของอดีตนายกฯ ชีค ฮาสินา จากอินเดียล้มเหลวและเกิดความรุนแรง",
-   "en": "Bangladesh launched a nationwide security operation after Sheikh Hasina's failed return from India sparked deadly violence.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/"
-  },
-  {
-   "title": "Global shares slip ahead of Fed minutes",
-   "th": "หุ้นทั่วโลกและวอลล์สตรีทอ่อนตัวก่อนรายงานการประชุมเฟด ดอลลาร์แข็งใกล้จุดสูงสุดในรอบ 22 เดือน",
-   "en": "Global and Wall Street shares slipped ahead of Federal Reserve minutes, with the dollar near a 22-month high.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+   "title": "EU ban on Russian LNG takes effect",
+   "th": "ตั้งแต่ 1 ม.ค. 2027 สหภาพยุโรปห้ามนำเข้าก๊าซธรรมชาติเหลว (LNG) จากรัสเซีย รวมถึงสัญญาระยะยาวที่เคยได้รับยกเว้น",
+   "en": "From 1 January 2027 the EU no longer allows Russian LNG imports, including cargoes under long-term contracts.",
+   "source": "Atlas Big",
+   "url": "https://www.atlasbig.com/energy/russian-lng-imports-eu"
   }
  ],
  "social": [
   {
-   "title": "Meta launches Instagram Plus and Facebook Plus ($3.99/month)",
-   "th": "Meta เปิดสมาชิกแบบจ่ายเงิน Instagram Plus / Facebook Plus เดือนละ 3.99 ดอลลาร์ (WhatsApp Plus 2.99) แยกจาก Meta Verified มีฟีเจอร์ดูยอดรีวอทช์ Story, ลิสต์ผู้ชมหลายกลุ่ม, Story เกิน 24 ชม. และ spotlight Story สัปดาห์ละครั้งเพื่อเพิ่มการเข้าถึง ทยอยเปิดทั่วโลก",
-   "why": "ฟีเจอร์ spotlight Story และ insight เพิ่ม อาจเปลี่ยนวิธีวัดผล Story ของแบรนด์ ควรติดตามว่าเปิดในไทยเมื่อไร",
-   "source": "91mobiles",
-   "url": "https://www.91mobiles.com/hub/instagram-plus-facebook-plus-subscriptions-roll-out/"
+   "title": "Thailand cracks down on AI fake images over New Year",
+   "th": "นายกฯ สั่งดำเนินคดีผู้แชร์ภาพ AI ปลอมที่ทำให้คนสับสนช่วงปีใหม่ หลังภาพด่านตรวจและรถ EV เสียบนทางด่วนไวรัล",
+   "why": "ถ้าใช้ภาพ AI ในโพสต์แบรนด์ ต้องติดป้ายให้ชัดและไม่ทำให้ดูเหมือนข่าวจริง โดยเฉพาะเรื่องจราจร/ความปลอดภัย",
+   "source": "thai.news",
+   "url": "https://thai.news/news/thailand/thailand-pm-orders-crackdown-new-year-fake-news-ai-images"
   },
   {
-   "title": "Edits adds free cloud storage and a paid Edits Plus",
-   "th": "แอป Edits ของ Instagram เปิด Edits Cloud พื้นที่ฟรี 10GB ต่อบัญชี และ Edits Plus 4.99 ดอลลาร์/เดือน (ตอนนี้เฉพาะสหรัฐฯ) เพิ่มฟอนต์กว่า 200 แบบ และเอฟเฟกต์ AI",
-   "why": "ทำ Reels หลายเครื่องได้ง่ายขึ้น เก็บโปรเจกต์ไว้บนคลาวด์ฟรี เหมาะกับงานคอนเทนต์ส่วนตัวอย่าง Duckling Sort",
-   "source": "Social Samosa",
-   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-edits-expands-ai-video-tools-creator-analytics-cloud-storage-12960727"
+   "title": "Threads launches user-ranked year-end recaps",
+   "th": "Threads เปิดเครื่องมือ Recap ให้ผู้ใช้จัดอันดับหนัง เพลง หนังสือ ซีรีส์ปี 2026 เองแล้วโพสต์ลงฟีด มีตัวเลือก custom จัดอันดับอะไรก็ได้ (เช่นมีม)",
+   "why": "แบรนด์เล่นต่อได้ง่าย เช่นจัดอันดับเมนู/สินค้าฮิตของปี เป็นคอนเทนต์ปีใหม่ที่ทำเร็วและชวนคนคอมเมนต์",
+   "source": "Net Influencer",
+   "url": "https://www.netinfluencer.com/threads-launches-year-end-recap-tool-built-on-user-ranked-lists/"
   },
   {
-   "title": "Instagram shows creators when and why a post gets an AI label",
-   "th": "Adam Mosseri เผยว่าตอนอัปโหลดและหลังโพสต์ ครีเอเตอร์จะเห็นแล้วว่าโพสต์จะถูกติดป้าย AI หรือไม่ และป้ายมาจากไหน",
-   "why": "ภาพที่ใช้ AI ช่วยทำ จะรู้ก่อนโพสต์ว่าโดนติดป้ายไหม ช่วยวางแผนกับลูกค้าที่ไม่อยากให้มีป้าย",
-   "source": "FYP Report",
-   "url": "https://fypreport.com/platforms/"
+   "title": "TikTok 2026 Recap is live until 6 January",
+   "th": "TikTok เปิด 'Recap Your 2026' ทั่วโลกถึง 6 ม.ค. 2027 รวมโพสต์สาธารณะของเราทั้งปี (เลือกให้ใช้รูปในเครื่องได้) กดจากปุ่ม + ในกล้อง",
+   "why": "ยังทันทำ Recap ของแบรนด์อย่าง Duckling Sort หรือ Catherine Farm ก่อน 6 ม.ค. เป็นโพสต์สรุปปีแบบง่าย",
+   "source": "ActualApp",
+   "url": "https://www.actualapp.com/en/tiktok-en/tiktok-recap-2026"
   },
   {
-   "title": "Threads: link opens now matter more for feed ranking",
-   "th": "Threads บอกว่าการที่คนเปิดลิงก์จริงมีผลต่อการแนะนำโพสต์ในฟีดมากขึ้น และ Insights แสดงจำนวนคลิกลิงก์ในโพสต์ ไบโอ และลิงก์เด่นแล้ว",
-   "why": "Threads กลายเป็นช่องที่วัดคลิกลิงก์ได้จริง น่าลองใช้ส่งคนไปเว็บหรือเกมของเรา",
-   "source": "FYP Report",
-   "url": "https://fypreport.com/platforms/"
+   "title": "Thai X trends on New Year's Eve: countdown events lead",
+   "th": "เทรนด์ X ไทยคืนข้ามปี นำโดย Happy New Year (4.3M) และ HNY 2027 ตามด้วยแฮชแท็กอีเวนต์เคาท์ดาวน์อย่าง #TENxOneBangkok และ #PattayaCountdown2027",
+   "why": "แฮชแท็กอีเวนต์เคาท์ดาวน์ติดเทรนด์ได้จริง เป็นตัวอย่างการผูกศิลปินกับสถานที่ที่ใช้กับแคมเปญลูกค้าได้",
+   "source": "trends24.in",
+   "url": "https://trends24.in/thailand/"
   },
   {
-   "title": "Mosseri: no secret banned-word list like \"link in bio\"",
-   "th": "หัวหน้า Instagram ยืนยันว่าไม่มีลิสต์คำต้องห้ามลับๆ อย่าง \"link in bio\" ที่ทำให้การเข้าถึงลดลง",
-   "why": "เขียนแคปชันชวนคลิกลิงก์ในไบโอได้ตามปกติ ไม่ต้องเลี่ยงคำแปลกๆ",
-   "source": "FYP Report",
-   "url": "https://fypreport.com/platforms/"
-  },
-  {
-   "title": "Viral now: \"New year, new era\" 2027 short-form formats",
-   "th": "Virlo พบเทรนด์ \"New year, new era\" ที่คนใช้ฟอร์แมตวิดีโอสั้นปล่อยทีเซอร์เทรนด์ปี 2027 ติดอันดับบน TikTok/Instagram วันที่ 30 ธ.ค.",
-   "why": "ใช้ฟอร์แมตนี้ทำโพสต์ส่งท้ายปีให้แบรนด์ได้ทันที เช่น \"เป็ดน้อยยุคใหม่ 2027\"",
-   "source": "Virlo",
-   "url": "https://virlo.ai/trending/2026-12-30"
+   "title": "Instagram's late-2026 updates: Edits on desktop, Amazon links in Reels",
+   "th": "สรุปฟีเจอร์ Instagram ปลายปี 2026: Edits ใช้บนเดสก์ท็อปได้ และใส่ลิงก์สินค้า Amazon ใน Reels/โพสต์ได้ ส่วนวิดีโอยาวถึง 90 นาทีและฟีเจอร์อื่นยังอยู่ในช่วงทดสอบบางประเทศ",
+   "why": "ตัดต่อ Reels บนคอมได้สะดวกขึ้น และเทรนด์ shoppable Reels น่าจับตาว่าจะมาไทยผ่าน Shopee/Lazada หรือไม่",
+   "source": "postd.ai",
+   "url": "https://postd.ai/blog/news/instagram-new-features-december-2026"
   }
  ],
  "lifestyle": {
-  "title": "วันสุดท้ายของปี เที่ยวแบบปลอดภัย",
-  "body": "อรุณสวัสดิ์วันพฤหัสครับพี่นัดดา ✨ วันนี้วันสุดท้ายของปี 2026 แล้ว! ธนาคารหยุดถึง 3 ม.ค. ใครจะไปเคาท์ดาวน์ เช่นที่วัดอรุณ เซ็นทรัลเวิลด์ หรือไอคอนสยาม เผื่อเวลาเดินทาง พกน้ำ กินข้าวให้อิ่มก่อนออกไป และฝุ่น PM2.5 ยังสูงในหลายจังหวัด ใส่หน้ากากด้วยนะครับ",
-  "note": "Bank holidays: Thai News Reports (30 Dec 2026); countdowns: TAT Newsroom; PM2.5: thai.news"
+  "title": "เริ่มปีใหม่แบบเบาๆ",
+  "body": "สวัสดีปีใหม่ 2027 ครับพี่นัท ✨ วันนี้ฝุ่น PM2.5 ยังสูงถึงวันปีใหม่ ถ้าออกไปทำบุญหรือเที่ยว ใส่หน้ากากด้วยนะครับ ลมจะช่วยให้ดีขึ้นตั้งแต่ 2 ม.ค. ถ้าเดินทาง ช่วงนี้อุบัติเหตุสูง ขับช้าๆ ไม่รีบครับ เริ่มปีด้วยเดินเล่นเบาๆ ยืดเส้น และกินข้าวให้อิ่มก่อนออกกำลังกายนะครับ",
+  "note": "Haze: Thai News Reports (31 Dec 2026); road safety: Nation Thailand"
  },
  "word": {
-  "word": "countdown",
+  "word": "resolution",
   "pos": "noun",
-  "ipa": "/ˈkaʊnt.daʊn/",
-  "th": "การนับถอยหลัง",
-  "def": "the act of counting backwards to zero before an event, like the start of a new year.",
-  "ex": "We watched the countdown and the fireworks by the river."
+  "ipa": "/ˌrez.əˈluː.ʃən/",
+  "th": "ปณิธาน / สิ่งที่ตั้งใจจะทำ",
+  "def": "a promise to yourself to do or stop doing something, often made at the start of a new year.",
+  "ex": "My New Year's resolution is to walk every morning."
  },
  "english": {
-  "title": "New Year's Eve Plans",
+  "title": "New Year's Resolutions",
   "dialogue": [
    [
     "Friend",
-    "Any plans for tonight?"
+    "Happy New Year! Did you make any resolutions?"
    ],
    [
     "Nadda",
-    "I'm going to watch the countdown with my family."
+    "A few. I want to take better care of my health."
    ],
    [
     "Friend",
-    "Nice! Are you heading out or staying in?"
+    "Good one. What's the plan?"
    ],
    [
     "Nadda",
-    "Staying in. The crowds are huge, and I'd rather be cozy."
+    "Gentle yoga, more walking, and getting enough sleep."
    ],
    [
     "Friend",
-    "Fair enough. Happy New Year in advance!"
+    "Small steps add up. Anything for work?"
    ],
    [
     "Nadda",
-    "Thanks! Same to you, here's to a great 2027!"
+    "I'd like to keep learning and build my portfolio. Wish me luck!"
    ]
   ],
   "vocab": [
    [
-    "countdown",
-    "การนับถอยหลัง"
+    "resolution",
+    "ปณิธานปีใหม่"
    ],
    [
-    "stay in",
-    "อยู่บ้าน ไม่ออกไปไหน"
+    "take care of",
+    "ดูแล"
    ],
    [
-    "in advance",
-    "ล่วงหน้า"
+    "add up",
+    "รวมกันแล้วได้ผล"
    ],
    [
-    "here's to ...",
-    "ขอดื่มให้กับ... / ขอให้..."
+    "wish me luck",
+    "อวยพรให้โชคดีหน่อยนะ"
    ]
   ]
  },
  "know": [
   {
-   "title": "BNPL คืออะไร",
-   "body": "BNPL (Buy Now, Pay Later) คือการซื้อของแล้วแบ่งจ่ายทีหลังผ่านแอป ตั้งแต่ 1 ม.ค. ธปท. คุมเพดานดอกเบี้ยรวมค่าธรรมเนียมไม่เกิน 20% ต่อปีครับ"
+   "title": "เลขาธิการ UN รักษาการคืออะไร",
+   "body": "เมื่อยังไม่ได้ตัวเลขาธิการคนใหม่ สมัชชาใหญ่แต่งตั้งผู้รักษาการชั่วคราวได้ ครั้งนี้แคทเธอรีน พอลลาร์ด รับหน้าที่ 2 เดือน และเป็นผู้หญิงคนแรกที่นำ UN ครับ"
   },
   {
-   "title": "ทำไมปีใหม่ถึงนับถอยหลัง",
-   "body": "การนับถอยหลังช่วยให้คนจำนวนมากรู้จังหวะพร้อมกัน จึงเป็นธรรมเนียมเคาท์ดาวน์ที่ทุกคนส่งเสียงพร้อมกันตอนเที่ยงคืนครับ"
+   "title": "ทำไมคนชอบตั้งปณิธานปีใหม่",
+   "body": "ต้นปีให้ความรู้สึกเหมือนเริ่มต้นใหม่ (fresh start) ทำให้คนมีแรงจูงใจตั้งเป้าหมาย เคล็ดลับคือเริ่มจากเป้าเล็กๆ ที่ทำได้ทุกวันครับ"
   }
  ],
  "on_this_day": [
   {
-   "year": "1879",
-   "text": "Thomas Edison gave the first public demonstration of his incandescent light bulb at Menlo Park."
+   "year": "1999",
+   "text": "The euro was introduced as an accounting currency in 11 EU countries."
   },
   {
-   "year": "1999",
-   "text": "The United States handed control of the Panama Canal to Panama."
+   "year": "1801",
+   "text": "The Act of Union created the United Kingdom of Great Britain and Ireland."
   }
  ],
  "three_things": [
-  "ปีใหม่เริ่มเดินทาง: ตรวจรถบัส 213 จุด ธนาคารหยุด 31 ธ.ค.–3 ม.ค., กติกา BNPL ใหม่เริ่ม 1 ม.ค. และส่งออกไทย 11 เดือนโต 21.3%",
-  "ข่าวโลก: ยูเครน-รัสเซียแลกเชลยก่อนหยุดยิงปีใหม่, ฮูตีอ้างโจมตีซาอุฯ และหุ้นโลกอ่อนตัวก่อนรายงานเฟด",
-  "Social Pulse: Meta เปิด Instagram Plus, Edits Cloud ฟรี 10GB, ป้าย AI โปร่งใสขึ้น, Threads นับคลิกลิงก์ และเทรนด์ New year new era"
+  "ปีใหม่ไทย: พระราชดำรัสปีใหม่ขอให้ร่วมมือกัน, นายกฯ สั่งคุมข่าวปลอม/ภาพ AI และ 7 วันอันตราย 2 วันแรกเสียชีวิต 60 ราย",
+  "ข่าวโลก: โลกต้อนรับปี 2027 ขณะหยุดยิงยูเครนยังคงอยู่, ผู้หญิงคนแรกนำ UN และ EU ห้าม LNG รัสเซีย",
+  "Social Pulse: ระวังภาพ AI ปลอม, Threads Ranked Recap, TikTok Recap ถึง 6 ม.ค. และเทรนด์เคาท์ดาวน์บน X"
  ],
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "weather": {
-  "max": 34,
-  "min": 24,
+  "max": 36,
+  "min": 25,
   "rain": 0,
   "uv": 7,
   "cond": "Overcast",
-  "humidity": 69,
+  "humidity": 72,
   "source": "Open-Meteo",
-  "fetched": "06:26"
+  "fetched": "06:23"
  },
  "wordsearch": {
   "grid": [
-   "FMRLWTJFSC",
-   "GWCITRWVBD",
-   "RLONAUBRUV",
-   "AOUKTCAOSY",
-   "VTNEOELBKE",
-   "SOTXNCTCLY",
-   "ASDPPARTYI",
-   "PCOOLIIMWD",
-   "EHWRUSTNIA",
-   "PBNTSNCUKA"
+   "RNHHAZELFR",
+   "EGUKOHUUIS",
+   "SANCPBDCRS",
+   "OCIUETGKEG",
+   "LETHAMBPWF",
+   "UMYUCHISOI",
+   "TRYUERJSRA",
+   "IWISHBHSKN",
+   "OWLJNGYASU",
+   "NEIJDRECAP"
   ],
   "words": [
    {
-    "word": "COUNTDOWN",
+    "word": "RESOLUTION",
     "cells": [
      [
+      0,
+      0
+     ],
+     [
       1,
-      2
+      0
      ],
      [
       2,
-      2
+      0
      ],
      [
       3,
-      2
+      0
      ],
      [
       4,
-      2
+      0
      ],
      [
       5,
-      2
+      0
      ],
      [
       6,
-      2
+      0
      ],
      [
       7,
-      2
+      0
      ],
      [
       8,
-      2
+      0
      ],
      [
       9,
-      2
+      0
      ]
     ]
    },
    {
-    "word": "EXPORT",
+    "word": "FIREWORKS",
     "cells": [
      [
-      4,
-      3
+      0,
+      8
      ],
      [
-      5,
-      3
-     ],
-     [
-      6,
-      3
-     ],
-     [
-      7,
-      3
-     ],
-     [
-      8,
-      3
-     ],
-     [
-      9,
-      3
-     ]
-    ]
-   },
-   {
-    "word": "CLOUD",
-    "cells": [
-     [
-      5,
-      5
-     ],
-     [
-      4,
-      6
-     ],
-     [
-      3,
-      7
+      1,
+      8
      ],
      [
       2,
       8
      ],
      [
-      1,
+      3,
+      8
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "RECAP",
+    "cells": [
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      9,
       9
      ]
     ]
    },
    {
-    "word": "TRUCE",
+    "word": "PEACE",
     "cells": [
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "UNITY",
+    "cells": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ]
+    ]
+   },
+   {
+    "word": "HAZE",
+    "cells": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
      [
       0,
       5
      ],
      [
-      1,
-      5
-     ],
-     [
-      2,
-      5
-     ],
-     [
-      3,
-      5
-     ],
-     [
-      4,
-      5
-     ]
-    ]
-   },
-   {
-    "word": "PARTY",
-    "cells": [
-     [
-      6,
-      4
-     ],
-     [
-      6,
-      5
-     ],
-     [
-      6,
+      0,
       6
-     ],
-     [
-      6,
-      7
-     ],
-     [
-      6,
-      8
      ]
     ]
    },
    {
-    "word": "PLUS",
+    "word": "WISH",
     "cells": [
      [
-      6,
-      4
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
      ],
      [
       7,
       4
-     ],
-     [
-      8,
-      4
-     ],
-     [
-      9,
-      4
      ]
     ]
    },
    {
-    "word": "LINK",
+    "word": "LUCK",
     "cells": [
      [
       0,
-      3
+      7
      ],
      [
       1,
-      3
+      7
      ],
      [
       2,
-      3
+      7
      ],
      [
       3,
-      3
-     ]
-    ]
-   },
-   {
-    "word": "BUS",
-    "cells": [
-     [
-      1,
-      8
-     ],
-     [
-      2,
-      8
-     ],
-     [
-      3,
-      8
+      7
      ]
     ]
    }
@@ -432,102 +438,102 @@
  "sudoku": {
   "puzzle": [
    [
-    2,
-    0,
-    0,
-    6,
-    0,
-    0
-   ],
-   [
-    6,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   [
     0,
     0,
     3,
-    0,
-    2,
-    5
+    4,
+    5,
+    0
    ],
    [
     0,
-    2,
     5,
-    0,
+    2,
+    1,
     0,
     0
    ],
    [
     0,
     0,
+    6,
+    3,
     0,
-    0,
+    5
+   ],
+   [
+    3,
     4,
-    6
+    0,
+    2,
+    1,
+    0
    ],
    [
     0,
     0,
+    4,
+    5,
+    0,
+    0
+   ],
+   [
+    0,
+    2,
     0,
     0,
-    0,
+    3,
     0
    ]
   ],
   "solution": [
    [
-    2,
-    5,
-    4,
-    6,
-    3,
-    1
-   ],
-   [
-    6,
-    3,
     1,
-    2,
+    6,
+    3,
+    4,
     5,
-    4
+    2
    ],
    [
     4,
-    6,
-    3,
-    1,
-    2,
-    5
-   ],
-   [
-    1,
-    2,
     5,
-    4,
+    2,
+    1,
     6,
     3
    ],
    [
-    3,
-    1,
     2,
-    5,
+    1,
+    6,
+    3,
     4,
+    5
+   ],
+   [
+    3,
+    4,
+    5,
+    2,
+    1,
     6
    ],
    [
-    5,
-    4,
     6,
     3,
+    4,
+    5,
+    2,
+    1
+   ],
+   [
+    5,
+    2,
     1,
-    2
+    6,
+    3,
+    4
    ]
   ]
  }
