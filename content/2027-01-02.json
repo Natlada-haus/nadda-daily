@@ -1,0 +1,565 @@
+{
+ "issue_no": 82,
+ "tagline": "รถไฟฟ้า 45 บาทเริ่มแล้ว · นายกฯ วางเป้าปี 2027 · PM2.5 พุ่ง 49 จังหวัด · เกล็ดความรู้: ธาตุเหล็ก · เมนูคอนโด: ผัดผักโขมไข่เต้าหู้",
+ "thailand": [
+  {
+   "lead": true,
+   "title": "Bangkok rail fares capped at 45 baht from Jan 1",
+   "th": "ตั้งแต่ 1 ม.ค. 2027 ค่าโดยสารรถไฟฟ้าทุกสายในกรุงเทพฯ และปริมณฑลจ่ายไม่เกิน 45 บาทต่อเที่ยว (เดิม 17–65 บาทตามสายและระยะทาง) เพื่อลดค่าครองชีพและให้ต่อรถข้ามสายสะดวกขึ้น",
+   "en": "A common fare of no more than 45 baht per trip on all Greater Bangkok electric train lines took effect on 1 January 2027, down from 17–65 baht depending on line and distance.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3321334/bangkok-rail-fares-to-be-capped-at-b45-from-jan-1"
+  },
+  {
+   "title": "PM Anutin pledges stability, reforms and investment for 2027",
+   "th": "นายกฯ อนุทิน กล่าวปราศรัยปีใหม่ ตั้งเป้าปี 2027 เสริมความมั่นคง เร่งปรับโครงสร้างเศรษฐกิจและพลังงาน ดึงการลงทุน และยกระดับคุณภาพชีวิต พร้อมขอบคุณคนไทยที่ร่วมฝ่าปีที่ไม่แน่นอน",
+   "en": "In his New Year address, PM Anutin Charnvirakul pledged economic restructuring, an energy transition, more investment and better living standards.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/politics/40075293"
+  },
+  {
+   "title": "New Year road toll reaches 109 deaths in three days",
+   "th": "3 วันแรกของช่วงรณรงค์ลดอุบัติเหตุปีใหม่ (29–31 ธ.ค.) เกิดอุบัติเหตุ 532 ครั้ง เสียชีวิต 109 ราย บาดเจ็บ 502 ราย สาเหตุหลักคือขับเร็ว ใครเดินทางกลับช่วงนี้ขับช้าๆ นะครับ",
+   "en": "532 crashes killed 109 people and injured 502 in the first three days of the New Year safety campaign, with speeding the leading cause.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40075304"
+  },
+  {
+   "title": "PM2.5 tops 100 in Bangkok as smog hits 49 provinces",
+   "th": "วันปีใหม่ ค่าฝุ่น PM2.5 ที่ปทุมวันพุ่งถึง 100.4 มคก./ลบ.ม. ค่าเฉลี่ยทั้งกรุงเทพฯ 73.9 และ 49 จังหวัดเกินค่ามาตรฐาน มีอากาศเย็นลงช่วง 2–5 ม.ค.",
+   "en": "Pathum Wan hit 100.4 µg/m³ on New Year's Day, with 49 provinces above the safe limit ahead of a 2–5 January cold front.",
+   "source": "thai.news",
+   "url": "https://thai.news/news/thailand/thailand-new-year-2027-cold-spell-pm25-red-alert"
+  },
+  {
+   "title": "AI will heighten fake news threat, agency cautions",
+   "th": "ศูนย์ต่อต้านข่าวปลอมเตือนว่าปี 2027 AI จะถูกใช้สร้างภาพ เสียง และคลิปปลอมแอบอ้างคนดังมากขึ้น กระทรวงดีอีแนะให้ตรวจแหล่งที่มาก่อนแชร์",
+   "en": "The Anti-Fake News Centre expects AI-made images, audio and videos impersonating prominent figures to be a major disinformation risk in 2027.",
+   "source": "Bangkok Post",
+   "url": "https://www.bangkokpost.com/thailand/general/3380474/ai-will-heighten-fake-news-threat-agency-cautions"
+  }
+ ],
+ "world": [
+  {
+   "title": "US raises tariffs on Canadian cars to 35%, adds 15% copper levy",
+   "th": "ทรัมป์ลงนามขึ้นภาษีรถยนต์และชิ้นส่วนจากแคนาดาจาก 25% เป็น 35% มีผลในหนึ่งสัปดาห์ และเก็บภาษีทองแดงนำเข้า 15% ตั้งแต่ 1 ม.ค. นายกฯ แคนาดาบอกว่าไม่มีเหตุผลรองรับ",
+   "en": "Trump raised tariffs on Canadian vehicles and parts to 35% and imposed a 15% tariff on refined copper imports; Canada's PM Mark Carney called it 'entirely unjustified'.",
+   "source": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-january-1-2027"
+  },
+  {
+   "title": "Oil jumps as Trump weighs renewed strikes on Iran",
+   "th": "มีรายงานว่าทรัมป์หารือทีมความมั่นคงเรื่องกลับมาโจมตีอิหร่าน หลังการเจรจาติดขัดและเรือสินค้าในช่องแคบฮอร์มุซถูกโจมตี ราคาน้ำมันเบรนท์ขึ้นกว่า 6%",
+   "en": "Trump reportedly discussed resuming major combat operations against Iran; Brent crude rose more than 6% to about $89 a barrel.",
+   "source": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-january-1-2027"
+  },
+  {
+   "title": "US signs aviation safety reforms after Potomac crash",
+   "th": "ครอบครัวผู้เสียชีวิต 67 รายจากเหตุเครื่องบินชนกลางอากาศเหนือแม่น้ำโปโตแมคปี 2025 ผลักดันจนประธานาธิบดีลงนามกฎหมายปฏิรูปความปลอดภัยการบินสัปดาห์นี้",
+   "en": "Families of the 67 people killed in the 2025 Potomac midair collision saw their advocacy end in aviation safety reforms signed into law this week.",
+   "source": "AP via Inquirer",
+   "url": "https://www.inquirer.com/wires/ap/ap-top-headlines-305-pm-est-20270101.html"
+  }
+ ],
+ "social": [
+  {
+   "title": "TikTok January trends: intro song, ins & outs, Quitter's Day",
+   "th": "เทรนด์ต้นปีบน TikTok: 'My 2027 intro song' ให้แอปสุ่มเพลงเปิดปี, ลิสต์ Ins and Outs 2027, '2027 is the new 2017' และวัน Quitter's Day 8 ม.ค. (วันที่คนเลิกทำตามปณิธาน)",
+   "why": "ทำคอนเทนต์ต้นปีให้แบรนด์ได้ทันที เช่น Ins & Outs ของแบรนด์ หรือโพสต์ให้กำลังใจวันที่ 8 ม.ค.",
+   "source": "Trend Rundown",
+   "url": "https://trendrundown.com/x/tiktok-trends-january-2027"
+  },
+  {
+   "title": "YouTube collaborations to show on channel tabs from January",
+   "th": "ตั้งแต่ ม.ค. วิดีโอที่ทำร่วมกัน (collab สูงสุด 10 ช่อง) จะขึ้นในแท็บ Videos/Shorts/Live ของทุกช่องที่ร่วม แต่รายได้ยังเป็นของช่องที่อัปโหลด",
+   "why": "ถ้าทำงานกับครีเอเตอร์ ต้องตกลงให้ชัดว่าใครอัปโหลด ใครกดยอมรับ collab และรายงานผลยังไง",
+   "source": "The Sauce (SocialDay)",
+   "url": "https://socialday.live/features/social-media-news-this-week-snapchats-teen-safety-deal-tiktoks-age-change-and-youtube-collaborations"
+  },
+  {
+   "title": "YouTube's December rollouts: dynamic thumbnails, video banners",
+   "th": "YouTube สรุปของใหม่เดือน ธ.ค.: 2026 Recap, อัปภาพปกได้สูงสุด 3 แบบต่อคลิป (dynamic thumbnails), แบนเนอร์ช่องเป็นวิดีโอ และกล้อง+teleprompter ใน YouTube Create",
+   "why": "ลองทดสอบภาพปกหลายแบบเพื่อดูว่าแบบไหนคนคลิกมากกว่า โดยไม่ต้องทำคลิปใหม่",
+   "source": "Neal Mohan on X",
+   "url": "https://x.com/nealmohan/status/2135475276155121972"
+  },
+  {
+   "title": "TikTok raises Malaysia's minimum account age to 16",
+   "th": "ตั้งแต่ 1 ม.ค. 2027 TikTok ในมาเลเซียต้องอายุ 16 ปีขึ้นไป บัญชีอายุ 13–15 จะถูกระงับทยอยถึง 31 มี.ค.",
+   "why": "ถ้าทำแคมเปญหรือใช้ครีเอเตอร์ในมาเลเซีย กลุ่มผู้ชมวัยรุ่นจะเล็กลง ต้องปรับเป้าการเข้าถึง",
+   "source": "The Sauce (SocialDay)",
+   "url": "https://socialday.live/features/social-media-news-this-week-snapchats-teen-safety-deal-tiktoks-age-change-and-youtube-collaborations"
+  },
+  {
+   "title": "Snapchat agrees stronger teen protections in the US",
+   "th": "Snap ตกลงกับอัยการรัฐในสหรัฐฯ (30 ธ.ค.) จำกัดเวลาใช้งาน มีช่วงเงียบ คุมการแนะนำคอนเทนต์ และปิดจำนวนรีแอคชันบนโพสต์วัยรุ่นเป็นค่าเริ่มต้น",
+   "why": "เทรนด์ทั่วโลกคือคุมเนื้อหาวัยรุ่นเข้มขึ้น วัดผลควรใช้ข้อมูลแคมเปญจริง ไม่ใช่ยอดไลก์ที่อาจถูกซ่อน",
+   "source": "The Sauce (SocialDay)",
+   "url": "https://socialday.live/features/social-media-news-this-week-snapchats-teen-safety-deal-tiktoks-age-change-and-youtube-collaborations"
+  }
+ ],
+ "health": {
+  "topic": "กินธาตุเหล็กให้ร่างกายดูดซึมได้ดี",
+  "body": "ผู้หญิงวัย 19–50 ปีต้องการธาตุเหล็กราว 18 มก./วัน เหล็กจากเนื้อสัตว์ ปลา ไก่ และตับ (heme) ดูดซึมได้ดีกว่าเหล็กจากพืช เช่น ผักใบเขียวเข้ม ถั่ว เต้าหู้ (non-heme)",
+  "tips": [
+   "กินเหล็กจากพืชคู่กับวิตามินซี เช่น ส้ม ฝรั่ง มะเขือเทศ พริกหวาน จะช่วยให้ดูดซึมได้มากขึ้น",
+   "จับคู่ผักกับเนื้อสัตว์/ไข่ในมื้อเดียวกัน ช่วยดึงเหล็กจากผักได้ดีขึ้น",
+   "เลี่ยงชา กาแฟ และนมพร้อมมื้อที่เน้นธาตุเหล็ก ดื่มห่างมื้ออาหารสัก 1–2 ชม.",
+   "อย่ากินอาหารเสริมธาตุเหล็กเองเกินขนาด และเก็บให้พ้นมือเด็ก"
+  ],
+  "note": "ถ้ามีโรคประจำตัวหรือกำลังรักษาภาวะโลหิตจาง ควรปรึกษาแพทย์ก่อนกินอาหารเสริม",
+  "sources": [
+   {
+    "source": "NIH Office of Dietary Supplements",
+    "url": "https://ods.od.nih.gov/factsheets/Iron-Consumer/"
+   },
+   {
+    "source": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/diseases-conditions/iron-deficiency-anemia/symptoms-causes/syc-20355034"
+   },
+   {
+    "source": "WHO – Anaemia",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+   }
+  ]
+ },
+ "recipe": {
+  "name": "ผัดผักโขมไข่เต้าหู้ + ฝรั่ง",
+  "time": "15 นาที · กระทะไฟฟ้า/เตาแม่เหล็กไฟฟ้า",
+  "ingredients": [
+   "ผักโขมหรือผักบุ้ง 1 ถุง (ล้าง หั่นท่อน)",
+   "ไข่ไก่ 2 ฟอง",
+   "เต้าหู้แข็งหรือเต้าหู้ไข่ 1 หลอด (หั่นชิ้น)",
+   "กระเทียมสับ 1 ช้อนชา",
+   "น้ำมัน 1 ช้อนโต๊ะ · ซอสหอยนางรม/ซีอิ๊วขาวเล็กน้อย",
+   "ฝรั่งหรือส้ม 1 ลูก กินตบท้าย"
+  ],
+  "steps": [
+   "ตั้งกระทะใส่น้ำมัน เจียวกระเทียมพอหอม ใส่เต้าหู้ทอดให้ผิวเหลือง",
+   "ตอกไข่ลงไป ยีให้สุกเป็นชิ้น",
+   "ใส่ผักโขม ผัดไฟแรงเร็วๆ 1–2 นาที ปรุงด้วยซอสนิดหน่อย",
+   "ตักกินกับข้าวสวยจากหม้อหุงข้าว แล้วกินฝรั่งหรือส้มตาม"
+  ],
+  "benefit": "ผักใบเขียว ไข่ และเต้าหู้ให้ธาตุเหล็ก ส่วนวิตามินซีจากฝรั่ง/ส้มช่วยให้ดูดซึมเหล็กได้ดีขึ้น (เข้ากับเกล็ดความรู้วันนี้)"
+ },
+ "lifestyle": {
+  "title": "วันเสาร์สบายๆ ต้นปี",
+  "body": "วันนี้เสาร์แรกของปีครับพี่นัท 🌤️ ลมเย็นเริ่มมาช่วง 2–5 ม.ค. แต่ฝุ่นยังสูง ออกไปข้างนอกใส่หน้ากากไว้ก่อน ถ้าจะออกกำลังกาย เดินเล่นเบาๆ หรือโยคะในห้องก็พอ และกินข้าวก่อนออกกำลังกายนะครับ",
+  "note": "PM2.5: thai.news (1 Jan 2027)"
+ },
+ "word": {
+  "word": "absorb",
+  "pos": "verb",
+  "ipa": "/əbˈzɔːb/",
+  "th": "ดูดซึม",
+  "def": "to take in a liquid, gas, or substance, especially into the body.",
+  "ex": "Vitamin C helps your body absorb iron from vegetables."
+ },
+ "english": {
+  "title": "At the Train Station",
+  "dialogue": [
+   [
+    "Nadda",
+    "Excuse me, how much is it to Siam now?"
+   ],
+   [
+    "Staff",
+    "Since January 1st, the fare is capped at 45 baht."
+   ],
+   [
+    "Nadda",
+    "Even if I change lines?"
+   ],
+   [
+    "Staff",
+    "Yes, that's the point. Transfers are cheaper now."
+   ],
+   [
+    "Nadda",
+    "That's a nice start to the year. Thanks!"
+   ],
+   [
+    "Staff",
+    "You're welcome. Have a good trip!"
+   ]
+  ],
+  "vocab": [
+   [
+    "fare",
+    "ค่าโดยสาร"
+   ],
+   [
+    "capped at",
+    "จำกัดไว้ไม่เกิน"
+   ],
+   [
+    "change lines",
+    "เปลี่ยนสาย"
+   ],
+   [
+    "transfer",
+    "การต่อรถ"
+   ]
+  ],
+  "tip": {
+   "instead": "How much money to go Siam?",
+   "better": "How much is it to Siam?",
+   "why": "ถามค่าโดยสารแบบสั้นและเป็นธรรมชาติ ใช้ 'How much is it to + ที่หมาย'"
+  }
+ },
+ "know": [
+  {
+   "title": "เหล็ก heme กับ non-heme ต่างกันยังไง",
+   "body": "heme มาจากเนื้อสัตว์ ร่างกายดูดซึมได้ดีกว่า ส่วน non-heme มาจากพืชและอาหารเสริมเหล็ก ดูดซึมได้น้อยกว่า จึงควรกินคู่วิตามินซีครับ"
+  },
+  {
+   "title": "Quitter's Day คืออะไร",
+   "body": "วันศุกร์ที่สองของเดือนมกราคม ซึ่งเป็นช่วงที่คนจำนวนมากเริ่มเลิกทำตามปณิธานปีใหม่ ปีนี้ตรงกับ 8 ม.ค. เป็นจังหวะดีให้แบรนด์โพสต์ให้กำลังใจครับ"
+  }
+ ],
+ "on_this_day": [
+  {
+   "year": "1492",
+   "text": "Granada surrendered, ending Muslim rule in the Iberian peninsula."
+  },
+  {
+   "year": "1959",
+   "text": "The Soviet probe Luna 1 launched, the first spacecraft to reach the Moon's vicinity."
+  }
+ ],
+ "three_things": [
+  "ข่าวไทย: รถไฟฟ้าไม่เกิน 45 บาทเริ่มแล้ว, นายกฯ วางเป้าปี 2027, ฝุ่น PM2.5 เกิน 49 จังหวัด",
+  "ข่าวโลก: สหรัฐฯ ขึ้นภาษีรถแคนาดา 35%, น้ำมันพุ่งจากข่าวอิหร่าน",
+  "สุขภาพ: กินเหล็กคู่วิตามินซี + ลองเมนูผัดผักโขมไข่เต้าหู้"
+ ],
+ "date": "2027-01-02",
+ "weather": {
+  "max": 34,
+  "min": 26,
+  "rain": 0,
+  "uv": 7,
+  "cond": "Overcast",
+  "humidity": 52,
+  "source": "Open-Meteo",
+  "fetched": "06:29"
+ },
+ "wordsearch": {
+  "grid": [
+   "GBLKATIMSC",
+   "UGONRTJKPL",
+   "AFARETRAIN",
+   "VPFLGTREND",
+   "AFNTOFUIAV",
+   "VYUCVLSACN",
+   "ABSORBWRHK",
+   "WVNLRIRONK",
+   "ROLKCMGTIM",
+   "UJBLEBIOVF"
+  ],
+  "words": [
+   {
+    "word": "SPINACH",
+    "cells": [
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "ABSORB",
+    "cells": [
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "word": "TRAIN",
+    "cells": [
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "GUAVA",
+    "cells": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ]
+   },
+   {
+    "word": "TREND",
+    "cells": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ]
+    ]
+   },
+   {
+    "word": "IRON",
+    "cells": [
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ]
+   },
+   {
+    "word": "FARE",
+    "cells": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "word": "TOFU",
+    "cells": [
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ "sudoku": {
+  "puzzle": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    2,
+    6,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    4,
+    5,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "solution": [
+   [
+    2,
+    6,
+    1,
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    4,
+    5,
+    2,
+    6,
+    1
+   ],
+   [
+    4,
+    5,
+    2,
+    6,
+    1,
+    3
+   ],
+   [
+    6,
+    1,
+    3,
+    4,
+    5,
+    2
+   ],
+   [
+    5,
+    2,
+    6,
+    1,
+    3,
+    4
+   ],
+   [
+    1,
+    3,
+    4,
+    5,
+    2,
+    6
+   ]
+  ]
+ }
+}

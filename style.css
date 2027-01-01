@@ -61,3 +61,6 @@ footer{border-top:2px solid var(--rule);margin-top:10px;padding-top:6px;font-siz
  .answers .flip{transform:rotate(180deg)!important}
 }
 .social .why{font-size:14px;margin:3px 0;padding-left:8px;border-left:2px solid var(--rule)}.social .why b{font-weight:600}
+
+.tips{margin:.3em 0 .6em 1.2em;padding:0}.tips li{margin:.25em 0;line-height:1.5}
+.health h3,.recipe h3{margin-top:.2em}

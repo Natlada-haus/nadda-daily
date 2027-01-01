@@ -27,6 +27,8 @@ load().then(d => {
    <div class="col">
     <section><h2>Thailand Today <small>ข่าวไทย</small></h2>${d.thailand.map(brief).join('')}</section>
     <section><h2>Lifestyle <small>${esc(d.lifestyle.note||'')}</small></h2><h3>${esc(d.lifestyle.title)}</h3><p lang="th">${esc(d.lifestyle.body)}</p></section>
+    ${d.health?`<section class="health"><h2>เกล็ดความรู้สุขภาพ <small>Health</small></h2><h3>${esc(d.health.topic)}</h3><p lang="th">${esc(d.health.body)}</p><ul class="tips">${d.health.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>${d.health.note?`<p class="why">⚕️ ${esc(d.health.note)}</p>`:''}<p class="src">— ${d.health.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a>`).join(' · ')}</p></section>`:''}
+    ${d.recipe?`<section class="recipe"><h2>เมนูง่ายๆ ทำที่คอนโด <small>${esc(d.recipe.time||'')}</small></h2><h3>${esc(d.recipe.name)}</h3><p><b>วัตถุดิบ</b></p><ul class="tips">${d.recipe.ingredients.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p><b>วิธีทำ</b></p><ol class="tips">${d.recipe.steps.map(t=>`<li>${esc(t)}</li>`).join('')}</ol><p class="why"><b>ดีต่อร่างกาย ·</b> ${esc(d.recipe.benefit)}</p></section>`:''}
    </div>
    <div class="col">
     <section><h2>The World in Brief <small>ต่างประเทศ</small></h2>${d.world.map(brief).join('')}</section>
